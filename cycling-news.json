@@ -1,11 +1,292 @@
 {
-  "updatedAt": "2026-12-11T03:32:58.695Z",
+  "updatedAt": "2026-12-11T20:57:03.015Z",
   "disciplines": {
     "road": [
       {
-        "title": "New to Escape Collective? - Escape Collective",
-        "pubDate": "Thu, 10 Dec 2026 23:01:39 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1UZ2VaWFozbFo4ckFYQUNRY05DTDNWWXA3ajQtdU91SlAycnVEeVhoRE5zUzdDQU9EMlllbE1wNGFsM00?oc=5",
+        "title": "Fewer races, more money and new rules? UCI's 2030 vision could transform professional cycling",
+        "pubDate": "Fri, 11 Dec 2026 21:02:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/fewer-races-more-money-and-new-rules-ucis-2030-vision-could-transform-professional-cycling",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "'It's a dangerous situation' - Red Bull boss calls for budget cap in pro cycling after Picnic PostNL licence refusal",
+        "pubDate": "Fri, 11 Dec 2026 19:50:22 +0000",
+        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/its-a-dangerous-situation-red-bull-boss-calls-for-budget-cap-in-pro-cycling-after-picnic-postnl-licence-refusal/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Evenepoel will make his San Remo debut and return to Flanders next year - Escape Collective",
+        "pubDate": "Fri, 11 Dec 2026 19:33:24 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd3lhQU9fLTBRYnFTQjZsZnJhNDBYOVhnNE1ZM0NVQU9vNkxtVkNIUGxHQ3NlVVU2OWsyZjB4VGFmMjhqZF9nbU9GVW1DUXU0ZWhRRlNGbTg0SXlJcm5FSlc0bm5RQzNYdWVUaGNLV21NLVBSdTNLcU1rdzFhWmg3ZVpHSmRiV2ktVEZ6Z1NicmRNQk1sWVI1WTRMUWZmYkZMT1pr?oc=5",
+        "source": "Escape Collective",
+        "sourceUrl": "https://escapecollective.com"
+      },
+      {
+        "title": "'Maybe it's better to step a little bit back' Florian Lipowitz to race Giro d'Italia as part of Red Bull's three-leader approach",
+        "pubDate": "Fri, 11 Dec 2026 18:57:32 +0000",
+        "link": "https://www.cyclingnews.com/pro-cycling/training-camps/maybe-its-better-to-step-a-little-bit-back-florian-lipowitz-to-take-a-stab-at-the-giro-d-italia-as-part-of-red-bulls-three-leader-approach/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"No, I haven't been hiding\" - Jonas Vingegaard addresses lengthy absence after Tour de France heartbreak",
+        "pubDate": "Fri, 11 Dec 2026 18:14:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/no-i-havent-been-hiding-jonas-vingegaard-addresses-lengthy-absence-after-tour-de-france-heartbreak",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"Dictatorship of the creature\" - World Tour team boss sums up Tadej Pogacar's dominance and how it affects teams",
+        "pubDate": "Fri, 11 Dec 2026 17:25:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/dictatorship-of-the-creature-world-tour-team-boss-sums-up-tadej-pogacars-dominance-and-how-it-affects-teams",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Red Bull's not-so-secret weapon '100 percent ready' for World Tour debut - Lorenzo Finn locks in first 2027 race",
+        "pubDate": "Fri, 11 Dec 2026 17:17:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/red-bulls-not-so-secret-weapon-100-percent-ready-for-world-tour-debut-lorenzo-finn-locks-in-2027-debut-race",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Picnic decries 'shock' decision as UCI makes WorldTour license denial official - Escape Collective",
+        "pubDate": "Fri, 11 Dec 2026 16:05:58 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ2tHb1kxN0lGeDZCVUNCNE0zbTlib3VqLUlzeGNtRlpTV2IwUkFzSnZ0Y2tyYVRhaEtpRnB3NDR1S3lhclFxbVJQT0JkM3hFWDNSOXZOVlctaDVKWk92NzlIWnZMd2UyNjEzS1Z5eUItN2NjMHBNcnBBRU12eXFlWEhnSnVZemtSLU9ESXRocUFESV92emdZd0NTbkhwTEVibmpVS2pqMzRtZw?oc=5",
+        "source": "Escape Collective",
+        "sourceUrl": "https://escapecollective.com"
+      },
+      {
+        "title": "After his sensational Vuelta a Espana triumph - Enric Mas confirms his biggest goal for 2027 season",
+        "pubDate": "Fri, 11 Dec 2026 16:52:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/after-his-sensational-vuelta-a-espana-triumph-enric-mas-confirms-his-biggest-goal-for-2027-season",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"You don’t have to expect a surprise this time\" - Remco Evenepoel bats away Paris-Roubaix debut... For now at least",
+        "pubDate": "Fri, 11 Dec 2026 16:32:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/you-dont-have-to-expect-a-surprise-this-time-remco-evenepoel-bats-away-paris-roubaix-debut-for-now-at-least",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Trek recalls 8,700 bikes due to 'manufacturing defect', tells people to 'immediately stop riding'",
+        "pubDate": "Fri, 11 Dec 2026 15:30:07 +0000",
+        "link": "https://www.cyclingweekly.com/news/trek-recalls-8-700-bikes-due-to-manufacturing-defect-tells-people-to-immediately-stop-riding",
+        "source": "Cycling Weekly",
+        "sourceUrl": ""
+      },
+      {
+        "title": "A new list of the best cities to cycle in has been released, with one bizarre British location scoring very highly",
+        "pubDate": "Fri, 11 Dec 2026 15:29:07 +0000",
+        "link": "https://www.cyclingweekly.com/news/a-new-list-of-the-best-cities-to-cycle-in-had-been-released-with-one-bizarre-british-location-scoring-very-highly",
+        "source": "Cycling Weekly",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Former Tour de France winner Nibali sends Tadej Pogacar warning - Highlights massive Paul Seixas potential",
+        "pubDate": "Fri, 11 Dec 2026 16:13:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/former-tour-de-france-vicenzo-nibali-winner-sends-tadej-pogacar-warning-notes-massive-paul-seixas-potential",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "'The status quo is not an option' – UCI issues roadmap for professional cycling reform over next four years",
+        "pubDate": "Fri, 11 Dec 2026 15:08:33 +0000",
+        "link": "https://www.cyclingnews.com/pro-cycling/rules/the-status-quo-is-not-an-option-uci-issues-roadmap-for-professional-cycling-reform-over-next-four-years/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Financial data revealed at the UCI's WorldTour seminar highlight the need for change - Escape Collective",
+        "pubDate": "Fri, 11 Dec 2026 15:07:55 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS2NrTjRzMndoVVZrZEhWdVVRd0NMQTZYUUliYjQ5bmtRY0tlajVHYkNtX0NvVVkzNUhRN3F3NVJVSmtCWG9aVk1PS2s3ZHBPZlFiWkR1VTFRRlNYSHBrTkJTVGw0V2c3ZkJSWjk3bjBEWDl2MmNia0tsWFZaZjlWRnhfcGhsQ1M4OFVLd0FEN2VpcW9HTGtmVk5NaTMzS1ZWcGZRMHlCWmRaYmt2bVdpVXVUcw?oc=5",
+        "source": "Escape Collective",
+        "sourceUrl": "https://escapecollective.com"
+      },
+      {
+        "title": "Red Bull set out three Giro d'Italia leaders - Florian Lipowitz to headline line-up with Pellizzari and Hindley",
+        "pubDate": "Fri, 11 Dec 2026 15:24:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/red-bull-set-out-three-giro-ditalia-leaders-florian-lipowitz-to-headline-line-up-with-pellizzari-and-hindley",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "All 2027 World Tour, Pro Teams and automatic wild cards as UCI deny Picnic PostNL licence",
+        "pubDate": "Fri, 11 Dec 2026 15:00:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/all-2027-world-tour-and-pro-teams-and-automatic-wild-cards-as-uci-deny-picnic-postnl-licence",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "December is overwhelming, go for the bike ride",
+        "pubDate": "Fri, 11 Dec 2026 13:51:33 +0000",
+        "link": "https://www.cyclingweekly.com/news/december-is-overwhelming-go-for-the-bike-ride",
+        "source": "Cycling Weekly",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Remco Evenepoel confirms 2027 schedule - Red Bull leader set for Tour de France, Milano-Sanremo debut and Tour of Flanders return",
+        "pubDate": "Fri, 11 Dec 2026 14:12:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/remco-evenepoel-confirms-2027-schedule-red-bull-leader-set-for-tour-de-france-milano-sanremo-debut-and-tour-of-flanders-return",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "He's raced against Sagan and Van Avermaet - Belgian classics specialist confirms retirement in 2027; future DS role",
+        "pubDate": "Fri, 11 Dec 2026 14:00:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/hes-raced-against-sagan-and-van-avermaet-belgian-classics-specialist-confirms-retirement-in-2027-future-ds-role",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "SD Worx-Protime debut colourful new Sportful kit for 2027",
+        "pubDate": "Fri, 11 Dec 2026 12:51:45 +0000",
+        "link": "https://www.cyclingnews.com/pro-cycling/womens-cycling/sd-worx-protime-debut-with-sportful-for-a-refreshed-2027-kit/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Remco Evenepoel to make Milan-San Remo debut in 2027 as he expands Classics calendar ahead of Tour de France bid",
+        "pubDate": "Fri, 11 Dec 2026 12:42:48 +0000",
+        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/remco-evenepoel-to-make-milan-san-remo-debut-in-2027-as-he-expands-classics-calendar-ahead-of-tour-de-france-bid/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "'Renewal discussions have been slowed yet remain ongoing' – AlUla's future in cycling remains up in the air as Jayco GreenEdge appear on UCI 2027 registration list - Cyclingnews",
+        "pubDate": "Fri, 11 Dec 2026 12:42:23 GMT",
+        "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOc3cwWGVGZXhrMjlQR2FKUk95ZDdqR0gzODNxVHpLSkI5U0lib3Y4WUxCTEFna05DU1NlVVN1dWl1Q0pTaUlCZXV2UnFFRVpQMmJXZWxaUThpY2pzRWp4dWthZkNUSFhmLVdEazFSdGo5UnpxV3lrdzV4bUw3MTN6c0JjeTJwb3dMM2FzbWMxSG5oT01hMkZCcWdKY2hnTWtqcnZtVHN6b0d1dzk0VTR0a1F3TFBKT0pxQzNzdnF0dnIxM1JRSmhfcFZQa0preXNmcm1KU2gtX0t6SjJlSHR6M2N1UXIySGV2dXFNb1REWnhuWnN4U3hTQVVmcU9WM0J4aVRoWA?oc=5",
+        "source": "Cyclingnews",
+        "sourceUrl": "https://www.cyclingnews.com",
+        "type": "transfers"
+      },
+      {
+        "title": "'All the pressure definitely comes from me' – Oscar Onley on getting back to his best, his relationship with Dave Brailsford, and how Ineos should manage their newest super talent",
+        "pubDate": "Fri, 11 Dec 2026 12:12:00 +0000",
+        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/all-the-pressure-definitely-comes-from-me-oscar-onley-on-getting-back-to-his-best-his-relationship-with-dave-brailsford-and-how-ineos-should-manage-their-newest-super-talent/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "The 2026 winter market threatens to make victims - Four riders who remain out of contract as of now",
+        "pubDate": "Fri, 11 Dec 2026 13:09:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/the-2026-winter-market-threatens-to-make-victims-four-riders-who-remain-out-of-contract-as-of-now",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Guiding Isaac del Toro through the Alpe d'Huez was a 2026 highlight, Tadej Pogacar admits",
+        "pubDate": "Fri, 11 Dec 2026 12:53:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/guiding-isaac-del-toro-through-the-alpe-dhuez-was-a-2026-highlight-tadej-pogacar-admits",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "'It's best that it's over' – French rider retires after horror crash and hospital 'hell'",
+        "pubDate": "Fri, 11 Dec 2026 11:51:26 +0000",
+        "link": "https://www.cyclingweekly.com/news/french-rider-retires-after-horror-crash-and-hospital-hell",
+        "source": "Cycling Weekly",
+        "sourceUrl": ""
+      },
+      {
+        "title": "German time trial specialist could become Netcompany INEOS' final signing of 2026",
+        "pubDate": "Fri, 11 Dec 2026 12:30:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/german-time-trial-specialist-could-become-netcompany-ineos-final-signing-of-2026",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "'Renewal discussions have been slowed yet remain ongoing' – AlUla's future in cycling remains up in the air as Jayco GreenEdge appear on UCI 2027 registration list",
+        "pubDate": "Fri, 11 Dec 2026 11:21:28 +0000",
+        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/ucis-list-of-confirmed-2027-worldtour-teams-appears-to-confirm-alulas-exit-from-cycling-sponsorship-with-jayco-greenedge/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"His emergence cost me my spot in the Tour\" - Paul Seixas' Tour de France debut did not favour all in Decathlon",
+        "pubDate": "Fri, 11 Dec 2026 11:50:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/his-emergence-cost-me-my-spot-in-the-tour-paul-seixas-tour-de-france-debut-did-not-favour-all-in-decathlon",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "CONFIRMED: Picnic PostNL challenges the UCI and takes its World Tour licence dispute to the CAS",
+        "pubDate": "Fri, 11 Dec 2026 11:38:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/confirmed-picnic-postnl-challenges-the-uci-and-takes-its-world-tour-licence-dispute-to-the-cas",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Picnic-PostNL begin legal battle with UCI after 'shock' rejection of WorldTour licences for 2027",
+        "pubDate": "Fri, 11 Dec 2026 10:13:59 +0000",
+        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/picnic-postnl-begin-legal-battle-with-uci-after-shock-rejection-of-worldtour-licences-for-2027/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Picnic PostNL Fights WorldTour Demotion With CAS Appeal - Outside Magazine",
+        "pubDate": "Fri, 11 Dec 2026 10:02:58 GMT",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVVVU3cm1tdHByMkFEWnBqYkVUQ1ZPRDYxRlY3RDVabWVyaXBSZG9pU3RhZ0JSa0VtZ3NfMVJpdVAyN0w3VmUxWnNHLUdDNGZyOHNFRDRfa1lidG5ZSmJ3Um1RSFVubGtmN2Rla3NHVURQdmhUcV9QUUo0YWpNa00?oc=5",
+        "source": "VELO",
+        "sourceUrl": "https://velo.outsideonline.com"
+      },
+      {
+        "title": "Why Giulio Ciccone Wanted Out of Lidl-Trek’s Super Team Project - Outside Magazine",
+        "pubDate": "Fri, 11 Dec 2026 09:52:58 GMT",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaFFxVUxOSkhtV05JY29ZVWsxeXBITEFuRnRtWkVNUUxvMkxTak5hNzVHXzNQYmMzd21qcmdpQVRYa0FXUlJuQlpRazJfczJQQ05wU25BY3l0WFNVVnNReDlGeU9xMjdIN3hmQ0J6R3Jla0hMZEppTm9LLUVQc3pWYlNsZU9TYkFURVE4NjNn?oc=5",
+        "source": "VELO",
+        "sourceUrl": "https://velo.outsideonline.com"
+      },
+      {
+        "title": "The former Movistar Team rider who could raise Netcompany INEOS’ level and open new doors in 2027",
+        "pubDate": "Fri, 11 Dec 2026 10:24:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/the-former-movistar-team-rider-who-could-raise-netcompany-ineoss-level-and-open-new-doors-in-2027",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"I’m still here, still alive\" - French rider forced to retire following extensive injuries at Tour of Oman crash",
+        "pubDate": "Fri, 11 Dec 2026 10:08:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/im-still-here-still-alive-french-rider-forced-to-retire-following-extensive-injuries-at-tour-of-oman-crash",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Financial struggles, geopolitical tensions and cancelled races - Cycling faces a worrying start to 2027",
+        "pubDate": "Fri, 11 Dec 2026 09:41:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/financial-struggles-geopolitical-tensions-and-cancelled-races-cycling-faces-a-worrying-start-to-2027",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "UCI confirms rejection of Picnic-PostNL's WorldTour licences",
+        "pubDate": "Fri, 11 Dec 2026 08:38:44 +0000",
+        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/uci-confirms-rejection-of-picnic-postnls-worldtour-licenses/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "The UCI Gala was a two-hour fever dream - Escape Collective",
+        "pubDate": "Fri, 11 Dec 2026 07:51:17 GMT",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ILUFoblBWTkVrVzdQQnhpSVVTbXZqYVhxNWNyVE5BdjUwdmFramRDelVIX0lLWFdGbWhwU2Y0Z3RMdEFqZHA0M2pJWjRkUHdYV3NEUE0wSUl2bzBqX1NGQWlBcnJvN3IxWlRSSHlHaGhtNnAyQ2RtMg?oc=5",
+        "source": "Escape Collective",
+        "sourceUrl": "https://escapecollective.com"
+      },
+      {
+        "title": "Matthew Riccitello's rapid rise - Why Decathlon's Grand Tour ambitions could extend beyond Paul Seixas",
+        "pubDate": "Fri, 11 Dec 2026 06:00:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/matthew-riccitellos-rapid-rise-why-decathlons-grand-tour-ambitions-could-extend-beyond-paul-seixas",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "A few of my favourite things 2026: Alex Hunt - Escape Collective",
+        "pubDate": "Fri, 11 Dec 2026 00:30:17 GMT",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5nQms1RG1PcXhPOHhzNmdLZDExS0hxcUg5RTZ2eVRmWkFINnBvNHI1MlVPZmtXaWFYeGpKX2NBWlV0bF8yY1lZQ1BHNWNYSFo4RUxfeFRfUXdQeGNvNlJ3V2dKbVpHdERaQzcwMkZOS3lTLW9kU21tZmdjQ1IyQQ?oc=5",
         "source": "Escape Collective",
         "sourceUrl": "https://escapecollective.com"
       },
@@ -15,20 +296,6 @@
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS09pSlJxVEdCM0h6Tnc1UnE2NGdrZDhGcXBZUDRLT3g0SzBEWXdWTG1keGFpc1EtWlRERV9xai16OGVJM0tiUGgtNkV6VG0wR0ZhaTlKcWpEVVJYOHNxRUxCeFB2N1FxRFJiR1JwVFVTR2VlckFnaldMV0lUXzdMWEtmaVJFSGhTa2c4U3pRM1NZaG5H?oc=5",
         "source": "Escape Collective",
         "sourceUrl": "https://escapecollective.com"
-      },
-      {
-        "title": "Emergency at Team Picnic PostNL - Dutch team reportedly left without a World Tour license 22 days before 2027",
-        "pubDate": "Thu, 10 Dec 2026 23:25:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/emergency-at-team-picnic-postnl-dutch-team-reportedly-left-without-a-world-tour-license-22-days-before-2027",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Picnic-PostNL teams reportedly denied WorldTour licences for 2027",
-        "pubDate": "Thu, 10 Dec 2026 21:13:16 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/picnic-postnl-teams-reportedly-denied-worldtour-licences-for-2027/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
       },
       {
         "title": "Specialized Gravel 'more equipped than ever' with addition of former WorldTour pro Brent Bookwalter as coach for five-rider team",
@@ -52,27 +319,6 @@
         "sourceUrl": "https://velo.outsideonline.com"
       },
       {
-        "title": "“So cool and relaxed, yet full gas racing”: Lotte Kopecky to open 2027 season at Tour Down Under",
-        "pubDate": "Thu, 10 Dec 2026 20:18:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/so-cool-and-relaxed-yet-full-gas-racing-lotte-kopecky-to-open-2027-season-at-tour-down-under",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "“He would prefer the Giro and the Worlds”: Paul Seixas' 2027 plans reportedly cause tension at Decathlon",
-        "pubDate": "Thu, 10 Dec 2026 19:33:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/he-would-prefer-the-giro-and-the-worlds-paul-seixas-2027-plans-reportedly-cause-tension-at-decathlon",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "“He rides too few cross races”: Former pro questions Van Aert's preparation for World Championships",
-        "pubDate": "Thu, 10 Dec 2026 19:15:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/he-rides-too-few-cross-races-former-pro-questions-van-aerts-preparation-for-world-championships",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
         "title": "All automatic qualifiers say 'yes' to another chance to unseat champions Keegan Swenson and Sofia Gomez Villafañe for top spots in 2027 Life Time Grand Prix",
         "pubDate": "Thu, 10 Dec 2026 18:05:00 +0000",
         "link": "https://www.cyclingnews.com/pro-cycling/racing/all-automatic-qualifiers-say-yes-to-another-chance-to-unseat-champions-keegan-swenson-and-sofia-gomez-villafane-for-top-spots-in-2027-life-time-grand-prix/",
@@ -87,38 +333,10 @@
         "sourceUrl": ""
       },
       {
-        "title": "Tadej Pogacar eyes Tour de France history in 2027 - But Miguel Indurain has one concern after Vuelta crash",
-        "pubDate": "Thu, 10 Dec 2026 18:19:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/tadej-pogacar-eyes-tour-de-france-history-in-2027-but-miguel-indurain-has-one-concern-after-vuelta-crash",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "\"It wouldn't be good for the sport\" - Mathieu van der Poel warned against Worlds-only cyclocross return",
-        "pubDate": "Thu, 10 Dec 2026 17:44:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/it-wouldnt-be-good-for-the-sport-mathieu-van-der-poel-warned-against-worlds-only-cyclocross-return",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
         "title": "'We are like puppets in a circus sometimes' – Tom Pidcock would support rider strike if safety issues continue, says Pogačar could be vital in fight for change",
         "pubDate": "Thu, 10 Dec 2026 16:25:09 +0000",
         "link": "https://www.cyclingnews.com/pro-cycling/safety/we-are-like-puppets-in-a-circus-sometimes-tom-pidcock-would-support-rider-strike-if-safety-issues-continue-says-pogacar-could-be-vital-in-fight-for-change/",
         "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Lidl-Trek blow as U23 European champion Hector Alvarez suffers fracture right as he steps up to World Tour",
-        "pubDate": "Thu, 10 Dec 2026 17:07:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/lidl-trek-blow-as-u23-european-champion-hector-alvarez-suffers-fracture-right-as-he-steps-up-to-world-tour",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Tom Pidcock's rallying cycling safety call to action includes Tadej Pogacar and more rider strikes",
-        "pubDate": "Thu, 10 Dec 2026 16:41:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/tom-pidcocks-rallying-cycling-safety-call-for-action-includes-tadej-pogacar-and-more-strikes-in-emotional-admission",
-        "source": "CyclingUpToDate",
         "sourceUrl": ""
       },
       {
@@ -129,13 +347,6 @@
         "sourceUrl": ""
       },
       {
-        "title": "\"It wasn’t my team anymore\" - Giulio Ciccone couldn't recognise Lidl-Trek as he left for Pinarello Q36.5",
-        "pubDate": "Thu, 10 Dec 2026 16:15:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/it-wasnt-my-team-anymore-giulio-ciccone-couldnt-recognise-lidl-trek-as-he-left-for-pinarello-q365",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
         "title": "'Not every child who comes to Maindy is going to be the next Geraint Thomas, and that's absolutely fine' – Meet Maindy Flyers, Cycling Weekly's club of the year",
         "pubDate": "Thu, 10 Dec 2026 14:55:52 +0000",
         "link": "https://www.cyclingweekly.com/news/meet-maindy-flyers-cycling-weeklys-club-of-the-year",
@@ -143,52 +354,10 @@
         "sourceUrl": ""
       },
       {
-        "title": "Riding alongside Tadej Pogacar has only made Isaac del Toro hungrier for success heading into 2027",
-        "pubDate": "Thu, 10 Dec 2026 15:28:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/uae-sensation-isaac-del-toro-is-living-in-a-cloud-but-sets-his-sights-even-higher-in-2027",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Could Tadej Pogacar ride all three Grand Tours in the same season? - His answer leaves something for the imagination",
-        "pubDate": "Thu, 10 Dec 2026 15:07:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/could-tadej-pogacar-ride-all-three-grand-tours-uae-riders-answer-leaves-something-for-the-imagination",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Years of heartbreak finally rewarded - Wout van Aert's Paris-Roubaix victory reduced Jonas Vingegaard to tears",
-        "pubDate": "Thu, 10 Dec 2026 14:44:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/when-i-saw-wout-cross-the-finish-line-i-started-crying-myself-emotional-vingegaard-moved-by-van-aerts-paris-roubaix-glory",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "“I’ve been surprising myself all year” - Paul Seixas reflects on his breakthrough into cycling’s elite",
-        "pubDate": "Thu, 10 Dec 2026 13:58:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/ive-been-surprising-myself-all-year-paul-seixas-reflects-on-his-breakthrough-into-cyclings-elite",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
         "title": "Soudal-Safety Jogger celebrate 25th anniversary with 2027 kit",
         "pubDate": "Thu, 10 Dec 2026 12:49:53 +0000",
         "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/soudal-safety-jogger-celebrate-25th-anniversary-with-2027-kit/",
         "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "“A little less time trialing would have suited me better” - Enric Mas agrees with Jonas Vingegaard and laments the 2027 Tour de France route",
-        "pubDate": "Thu, 10 Dec 2026 13:31:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/a-little-less-time-trialing-would-have-suited-me-better-enric-mas-agrees-with-jonas-vingegaard-and-laments-the-2027-tour-de-france-route",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "\"As long as those superstars are still racing...\" - Paris-Roubaix dreams admittedly distant for Soren Waerenskjold",
-        "pubDate": "Thu, 10 Dec 2026 13:14:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/as-long-as-those-superstars-are-still-racing-paris-roubaix-dreams-admittedly-distant-for-sorewn-waerenskjold",
-        "source": "CyclingUpToDate",
         "sourceUrl": ""
       },
       {
@@ -203,13 +372,6 @@
         "pubDate": "Thu, 10 Dec 2026 11:39:18 +0000",
         "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/not-everything-is-perfect-yet-but-we-are-managing-tadej-pogacar-issues-training-update-ahead-of-racing-return-in-2027/",
         "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Alpecin have cyclocross' best in their roster, but do not allow everyone to race - \"Somehow they're always against it\"",
-        "pubDate": "Thu, 10 Dec 2026 12:35:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/alpecin-have-cyclocross-best-in-their-roster-but-do-not-allow-everyone-to-race-somehow-theyre-always-against-it",
-        "source": "CyclingUpToDate",
         "sourceUrl": ""
       },
       {
@@ -234,38 +396,10 @@
         "sourceUrl": ""
       },
       {
-        "title": "He beat Tom Pidcock twice - But Lotto don't expect to keep its new super talent against 'teams of €60 million'",
-        "pubDate": "Thu, 10 Dec 2026 12:00:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/he-beat-tom-pidcock-twice-but-lotto-dont-expect-to-keep-its-new-super-talent-against-teams-of-eur60-million",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "24% gradient, concrete and almost 10 kilometers in length - 2027 Vuelta might reveal 'new Angliru'",
-        "pubDate": "Thu, 10 Dec 2026 11:36:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/24-gradient-concrete-and-almost-10-kilometers-in-length-2027-vuelta-might-reveal-new-angliru",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "\"At the moment, we don't have that kind of budget\" - Uno-X boss assesses team's chances of signing Jonas Vingegaard",
-        "pubDate": "Thu, 10 Dec 2026 11:11:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/at-the-moment-we-dont-have-that-kind-of-budget-uno-x-boss-assesses-teams-chances-of-signing-jonas-vingegaard",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
         "title": "From four skull fractures to new pro dream: how this British teenager rediscovered the joy of bike riding",
         "pubDate": "Thu, 10 Dec 2026 10:00:00 +0000",
         "link": "https://www.cyclingweekly.com/news/from-four-skull-fractures-to-new-pro-dream",
         "source": "Cycling Weekly",
-        "sourceUrl": ""
-      },
-      {
-        "title": "“Not everything is perfect” - Tadej Pogacar updates injury status and leaves the door open to breaking the Coll de Rates record",
-        "pubDate": "Thu, 10 Dec 2026 10:31:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/not-everything-is-perfect-tadej-pogacar-updates-injury-status-and-leaves-the-door-open-to-breaking-the-coll-de-rates-record",
-        "source": "CyclingUpToDate",
         "sourceUrl": ""
       },
       {
@@ -288,143 +422,100 @@
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTldiOEZjbVdMR3hHbXdaMzNUektlSHM2RFl4X0FBVS1sMG1oOTdqcTF3eXMzT2QxLUFXLVU3Y1pfc2dtZTBIMVNiS1RCbm5jd3d0Rzg4azJKZ0VOSlZ6NnRqUDdYOWUzcWtGcVg2b2l4MjM2cEVqT2dzMVhFajNhZkc4X0dXMUcxZENDcDVIckZsdS1IQW1z?oc=5",
         "source": "Escape Collective",
         "sourceUrl": "https://escapecollective.com"
-      },
-      {
-        "title": "'Can I ever be good again?' - Road and track champion Chloé Dygert targets LA Olympic Games with career revival in US and new coach",
-        "pubDate": "Wed, 09 Dec 2026 19:36:35 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/womens-cycling/can-i-ever-be-good-again-road-and-track-champion-chloe-dygert-targets-la-olympic-games-with-career-revival-in-us-and-new-coach/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "DIY fuelling: How to make your own energy drinks - Escape Collective",
-        "pubDate": "Wed, 09 Dec 2026 17:34:28 GMT",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRFJVcUhwQjBlQWJ5cVdlQTVtVkRBS2M4bzloOUx2Wk9DZ0RqMVBWdFlJZjJpQkdqckJUdmNFZnBYYmxTeVg5b0VoUkh1T0tNYlVrVzhjcUpTRWdDZGIxRzNLMnpKbEJueTZ0QnRPQ0cwSDVQY0xpNXNfNUI3Zm9FTFVnVQ?oc=5",
-        "source": "Escape Collective",
-        "sourceUrl": "https://escapecollective.com"
-      },
-      {
-        "title": "Tadej Pogačar bike fetches $25,600 at auction in honour of Finlay Tarling",
-        "pubDate": "Wed, 09 Dec 2026 16:29:16 +0000",
-        "link": "https://www.cyclingweekly.com/news/tadej-pogacar-bike-fetches-usd25-600-at-auction-in-honour-of-finlay-tarling",
-        "source": "Cycling Weekly",
-        "sourceUrl": ""
-      },
-      {
-        "title": "'We will return in 2028' – Long-standing early season one-day race cancelled amid financial difficulties",
-        "pubDate": "Wed, 09 Dec 2026 15:50:52 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/racing/we-will-return-in-2028-long-standing-early-season-one-day-race-cancelled-amid-financial-difficulties/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "'We can win differently, we can innovate' – FDJ United-Suez dominated in 2026, but their biggest goal for 2027 isn't what you think",
-        "pubDate": "Wed, 09 Dec 2026 13:04:40 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/womens-cycling/we-can-win-differently-we-can-innovate-fdj-united-suez-dominated-in-2026-but-their-biggest-goal-for-2027-isnt-what-you-think/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Former World Hour Record holder joins backroom staff at Australian squad GreenEdge Cycling",
-        "pubDate": "Wed, 09 Dec 2026 12:19:27 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/former-world-hour-record-holder-joins-backroom-staff-at-australian-squad-greenedge-cycling/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Former World Hour Record holder joins backroom staff at Australian squad GreenEdge Cycling - Cyclingnews",
-        "pubDate": "Wed, 09 Dec 2026 12:19:27 GMT",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeERsWW5OTnc1WG5pRnNvWE9xczM5dElrdTJ1bUFwSnFDcUNMYUw5WEV1ZFNoUm9Mb0FJOUMtSVpjMkd2NkZESFhlclFEM3RjR1o4Wnd5RGo2VWtWbHVxZkY2Y0p3aFBwZEVXQ0hiNEU1OVlTSWlLeGlvaFFSMGFRYWVCOWVsMDF2cHVObjY3SmRoXzZ5MzBGN2Y2RnktUUxTUk1BdkZRN1RrdTRoZ2ZRTEVCd3lBdUZmNmc3ZlFLREc0cm1aTWFYd294UUtKMGstampUU2Y3VFplYlJI?oc=5",
-        "source": "Cyclingnews",
-        "sourceUrl": "https://www.cyclingnews.com",
-        "type": "transfers"
-      },
-      {
-        "title": "UAE Team Emirates-XRG reveal new look for 2027 featuring marble and gold colour scheme",
-        "pubDate": "Wed, 09 Dec 2026 10:11:06 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/uae-team-emirates-xrg-reveal-new-look-for-2027-featuring-marble-and-gold-colour-scheme/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "'It's a little bit like a full circle moment' – How the UCI Cyclo-cross World Cup returned to the UK, and why Glasgow could be crucial for the future of the British scene",
-        "pubDate": "Wed, 09 Dec 2026 09:44:09 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/racing/its-a-little-bit-like-a-full-circle-moment-how-the-uci-cyclo-cross-world-cup-returned-to-the-uk-and-why-glasgow-could-be-crucial-for-the-future-of-the-british-scene/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "'I can't really be making those mistakes anymore' – Tom Pidcock admits he must be more clinical in 2027 as he reveals provisional race plans",
-        "pubDate": "Wed, 09 Dec 2026 09:18:13 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/racing/i-cant-really-be-making-those-mistakes-anymore-tom-pidcock-admits-he-must-be-more-clinical-in-2027-as-he-reveals-provisional-race-plans/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "'I want to inspire people that struggle' – couple who broke round-the-world record win Cycling Weekly award",
-        "pubDate": "Wed, 09 Dec 2026 09:08:24 +0000",
-        "link": "https://www.cyclingweekly.com/news/i-want-to-inspire-people-that-struggle-couple-who-broke-round-the-world-record-win-cycling-weekly-award",
-        "source": "Cycling Weekly",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Remember the Tiny Kid Who Went Viral at the 2021 Tour of Britain? He's Become a Teen Dominator. - Outside Magazine",
-        "pubDate": "Wed, 09 Dec 2026 08:13:24 GMT",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUcyNmNKdHZ1WmxENmtuVTZGOVlZOW03Um9mVGVZSDduWGh4QTZaZHVsNGVVMWpEcDlvNGRtZGtpc2dxTF95NkhuaTh3bmFUS3lES0hTWGJZV0Q0SGpNNHRveDhqQUxEZUVIeXFtX2hQX0dZbE5ZYV9SaFJCN2lNc3BVWnhUWVBFWlptVFpLZTB1SlAyejVFd3ExT0tGbEtFXzFzMzVUQQ?oc=5",
-        "source": "VELO",
-        "sourceUrl": "https://velo.outsideonline.com"
-      },
-      {
-        "title": "Vingegaard, Evenepoel and Seixas Gambled Against Pogačar. It Paid Off, Sort Of - Outside Magazine",
-        "pubDate": "Wed, 09 Dec 2026 07:52:23 GMT",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdVNhV3VkT3BoVFhxUm1lVkQwQlowWDNmOUNGZldJUFFUZ29MRnlvUUVzQzdDeHJZdmFfSWplT3paWEFJNWNKX29pTTc3QUFWTzdicnByaDRnNzJlc0FFM0dORGwtR0p6cWN1VmtPeTNGZ1d1N2pUZ3JhSjRaZU5mUGd0NlJiWERhOGtOZ3lOdUt2cTBZSHotbks3QXozTzBYQm9icDE5SQ?oc=5",
-        "source": "VELO",
-        "sourceUrl": "https://velo.outsideonline.com"
-      },
-      {
-        "title": "Pinarello Q36.5 Drops SRAM for Campagnolo, and It's All Business - Outside Magazine",
-        "pubDate": "Wed, 09 Dec 2026 00:38:20 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQXJVcWJocmNLdld2M2hJNXJkZ0lsbUozdm9ZOGRvM0tXVDJ0NDU4ZWdhSGVMdFdUakp5cXlVaEEwN1hRelI2UzY5UjhULWRqakNZWlFWSTlQcGp0SUtZUzloZU9RZDJLRVhQRHE1WE5Kb0xDZDFpaE9CcjgxQVoyRk5LZnA1bmNWbDRB?oc=5",
-        "source": "VELO",
-        "sourceUrl": "https://velo.outsideonline.com"
-      },
-      {
-        "title": "Rapha has no CEO. Meet the car and tractor dealer running it anyway - Escape Collective",
-        "pubDate": "Tue, 08 Dec 2026 22:00:07 GMT",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb0dJa2s1cFJ5cDJSbktqSFV4YjZoanZ1TEVXV2k4S3VyVDRKLXJXanUtYzM2Ml9lSWlqdHZoLVIxXzFjaUNnZURneFdHTTJvWGpRSmRNaDViVGdSalNubjAxSXdveDVmSkRRRkxoWUpMc2xuZnl6bzY2YS1ia0VuNHV2STV2Z1RyVjhhdFNNWm1pUV82VFBqbkNGbWQ?oc=5",
-        "source": "Escape Collective",
-        "sourceUrl": "https://escapecollective.com"
-      },
-      {
-        "title": "The UCI missed its promised date to announce 2027 team registrations - here's why that is worrying",
-        "pubDate": "Tue, 08 Dec 2026 21:10:05 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/the-uci-missed-its-promised-date-to-announce-2027-team-registrations-heres-why-that-is-worrying/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Pinarello-Q36.5 ditch SRAM and Zipp for Campagnolo and Partington to align with owner’s 'business relationships'",
-        "pubDate": "Tue, 08 Dec 2026 20:18:33 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/racing/pinarello-q36-5-ditch-sram-and-zipp-for-campagnolo-and-partington-to-align-with-owners-business-relationships/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Wheel Talk Newsletter: Good news in December? - Escape Collective",
-        "pubDate": "Tue, 08 Dec 2026 18:50:06 GMT",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kYmlMQ1NiQ2ZGNUZOVkNmV3hjRHJ5cXVEeWxJYnd1cTY4MUktTGxJQWxBcHVUUk9uNkgySFd5YW1Ga3RCaW85bjRlNXZxdk9EbXh5ZDdiNUptc1pJM3BUTXhjRXIwNzllUl8wTzJFNVh3eHp3eHVRUFE1emg2Zw?oc=5",
-        "source": "Escape Collective",
-        "sourceUrl": "https://escapecollective.com"
-      },
-      {
-        "title": "'A truly mountainous route' revealed for 2027 UCI Gravel World Championships in Haute-Savoie",
-        "pubDate": "Tue, 08 Dec 2026 18:33:44 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/racing/a-truly-mountainous-route-revealed-for-2027-uci-gravel-world-championships-in-haute-savoie/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
       }
     ],
     "mtb": [
+      {
+        "title": "Trek Remedy 7 - Vital Bike of the Day December 2026 - Mountain Biking Pictures - Vital MTB",
+        "pubDate": "Fri, 11 Dec 2026 09:44:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU2ZqeTNJMGtBajFvY0wyTzF2Q19GcXhYWWc0aGZwRHRpR2RVMlZJQUVhX2V5WTRWMjBoUGoyb1Z4WDQ1ZS1LOHRsekViendwLUN0YzVJdVRDN0tsRjVya0ZaYy05amo5akFxNVN6Zm1kV0pIeDZ4TzNtRHlmWWtCdDlsd3k4ZVZxWjlJ?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
+        "title": "10 Things I Loved in 2026: Dario DiGiulio",
+        "pubDate": "Fri, 11 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/10-things-i-loved-in-2026-dario-digiulio.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Poll: Did You Ride Anything New This Year That Blew Your Mind?",
+        "pubDate": "Fri, 11 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/poll-did-you-ride-anything-new-this-year-that-blew-your-mind.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Vittoria Says 32\" Wheels Could Be 9 Watts Faster With 12% More Cornering Grip",
+        "pubDate": "Fri, 11 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/vittoria-says-32-wheels-could-be-9-watts-faster-with-12-more-cornering-grip.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Saracen &amp; Genesis Bikes Worth £114,000 Stolen from Shipping Container",
+        "pubDate": "Fri, 11 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/saracen-and-genesis-bikes-worth-114000-stolen-from-shipping-container.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Illegal Mountain Bike Trail Closed Over Fears of Fatal Accident",
+        "pubDate": "Fri, 11 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/illegal-mountain-bike-trail-closed-over-fears-of-fatal-accident.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Trek Recalls Over 8,000 Marlin Bikes Over Headtube Cracking Risk",
+        "pubDate": "Fri, 11 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/trek-recalls-over-8000-marlin-bikes-over-headtube-cracking-risk.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Nukeproof Axess Racing Signs Junior Elliot 'Chubb' Smith",
+        "pubDate": "Fri, 11 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/nukeproof-axess-racing-signs-junior-elliot-chubb-smith-release-11122027-5pm-gmt--9am-pst.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
+      {
+        "title": "What’s the Best Energy Gel For You? This Guide Will Help You Decide.",
+        "pubDate": "Fri, 11 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/whats-the-best-energy-gel-for-you-this-guide-will-help-you-decide.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Wilier Ends Sponsorship of XC World Cup Team After Five Seasons",
+        "pubDate": "Fri, 11 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/wilier-ends-sponsorship-of-xc-world-cup-team.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Video: Friday Fails #433",
+        "pubDate": "Fri, 11 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/video-friday-fails-433.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Industry Digest: More US Tariff Uncertainty, Shimano Increase Stake in KMC &amp; More",
+        "pubDate": "Fri, 11 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/industry-digest-more-us-tariff-uncertainty-shimano-increase-stake-in-kmc-and-more.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Video: Max Langille Gets Creative in 'Big Maxy'",
+        "pubDate": "Fri, 11 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/video-max-langille-gets-creative-in-big-maxy.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
       {
         "title": "Mondraker will end its XC mountain bike race team - Escape Collective",
         "pubDate": "Thu, 10 Dec 2026 18:14:36 GMT",
@@ -433,14 +524,7 @@
         "sourceUrl": "https://escapecollective.com"
       },
       {
-        "title": "MASTERMIND - WILLIAM ROBERT - iceman2058 - Mountain Biking Videos - Vital MTB",
-        "pubDate": "Thu, 10 Dec 2026 18:02:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55SHExZGlzZTlsbHBSQWszYjVIbFlYNlN5SmowV3NCZS1abjFtS1ZUczA0X2NFVk9zbmptTGktUmxmNzROUHJxdVNsWDN3TThfV1ljN2ZYR29fdkw5OXduMzB4RVlQdllBM3k5ZkM3ODF0UQ?oc=5",
-        "source": "Vital MTB",
-        "sourceUrl": "https://www.vitalmtb.com"
-      },
-      {
-        "title": "RockShox Issues Global Recall for Certain MY27 Zeb Forks",
+        "title": "Riders with Affected MY27 Zeb Forks Can Now Go to a SRAM Retailer to Have Them Fixed As RockShox Issues Global Recall",
         "pubDate": "Thu, 10 Dec 2026 00:00:00 PST",
         "link": "https://www.pinkbike.com/news/rockshox-issues-global-recall-for-certain-my27-zeb-forks.html?trk=rss",
         "source": "Pinkbike",
@@ -496,13 +580,6 @@
         "sourceUrl": ""
       },
       {
-        "title": "Video: Jack Moir &amp; Hudson Tarling Tear Up Omeo in 'Coming Home' Ep. 1",
-        "pubDate": "Thu, 10 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/video-jack-moir-and-hudson-tarling-tear-up-omeo-in-coming-home-ep-1.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
-      },
-      {
         "title": "Team Rumor Leaks & Dak's Geometry and Suspension Numbers Revealed - Vital's B Practice Podcast - Vital MTB",
         "pubDate": "Thu, 10 Dec 2026 02:15:00 GMT",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbE41elJMeEdnQWFHRVdOejdlWjYyVWpDRUk2VlVQSWYxcmtxdDdkZTJLcVZqc1o5cGpJMk1IdGVLZkZMcG9hUmRnbFBWWlhKdDU2d1IwbnFrd3N6c1JvVDRsQl9DZTNmRkM0TWJzdmsxYmFrU1kyUlRiOWtvdndSNW1INXNmT1B1Sy03Q2llcEp3Tnp0TE1WcHRnYXJEeEdpZnU0ai1fVm9RQzFSdWxtNXQzcnV2RHRTS1hKdUUtcw?oc=5",
@@ -531,60 +608,11 @@
         "sourceUrl": "https://www.vitalmtb.com"
       },
       {
-        "title": "Video: Orbea FMD Racing Releases Trailer for 'How We Roll Season 5'",
-        "pubDate": "Wed, 9 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/video-orbea-fmd-racing-releases-trailer-for-how-we-roll-season-5.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
-      },
-      {
-        "title": "17 High-Value Mountain Bike Gear Picks, Hacks, and Habits",
-        "pubDate": "Wed, 9 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/on-value-pedaling-your-hard-earned-treasure-into-mountain-bike-gold.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
-      },
-      {
-        "title": "The New EXT ERA 36 Fork is Lighter &amp; Has Hydraulic Bottom-Out Control",
-        "pubDate": "Wed, 9 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/ext-releases-new-fork-era-36.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Why Every New Road Bike Is 'The Fastest Ever'",
-        "pubDate": "Wed, 9 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/why-every-new-road-bike-is-the-fastest-ever.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Video: Eliott Lapotre Rides Wild Wooden Features in 'Lost Paradise 4'",
-        "pubDate": "Wed, 9 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/video-eliott-lapotre-rides-wild-wooden-features-in-lost-paradise-4.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Video: William Robert is All Style in 'Mastermind'",
-        "pubDate": "Wed, 9 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/video-william-robert-is-all-style-in-mastermind.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
-      },
-      {
-        "title": "First Look: The Scott Voltage LE is Their Most Powerful eMTB to Date",
-        "pubDate": "Wed, 9 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/first-look-the-scott-voltage-le-is-their-most-powerful-emtb-to-date.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Bicycle Retailer: Industry Not Overly Concerned About PCB Shortage (Yet)",
-        "pubDate": "Wed, 9 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/bicycle-retailer-industry-not-overly-concerned-about-pcb-shortage-yet.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
+        "title": "Switch Up | Kaos Seagrave - iceman2058 - Mountain Biking Videos - Vital MTB",
+        "pubDate": "Wed, 09 Dec 2026 11:52:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTllSS1ZHQkFUeFYtdlRjN2I4SWttWlNyZkp3aEhZenNSYW9IY19uWFlpYmZsSnJZV1hIaXNZaTFtOTlGUTRaWVJRTTRkMGNvel91eXF4ajlueUxmN1RzdmtMdHZLZDdOTnJv?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
       },
       {
         "title": "Alex Blanar Has a Bad Habit - Vital MTB",
@@ -601,40 +629,11 @@
         "sourceUrl": "https://www.vitalmtb.com"
       },
       {
-        "title": "The Limited Edition Goobz-E Is The EpitomE of Boutique",
-        "pubDate": "Tue, 8 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/the-goobz-3d-printed-titanium-boutique-emtb.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
-      },
-      {
-        "title": "The Aggressive Front Tires Pinkbike Editors Actually Choose to Run",
-        "pubDate": "Tue, 8 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/the-aggressive-front-tires-pinkbike-editors-actually-choose-to-run.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
-      },
-      {
-        "title": "7 of the Best Online Deals This Week",
-        "pubDate": "Tue, 8 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/7-of-the-best-online-deals-this-week.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
-      },
-      {
         "title": "How Far We've Come: PIT BITS EWS La Thuile, 2014 Throwback - Vital MTB",
         "pubDate": "Mon, 07 Dec 2026 17:35:00 GMT",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdlBYQ0ZDU0ZtSUNFX3NoazlFTi1mZDY5MExXbVVxLUs3SVRoaDhQTllyWWVDN2JpOElXNlFPZklOWWY1SlRuaHlka1VWcXJiNFlhX0RvajdqZlhseHdsZVNFZUhaOC12RlFGSWxnX0NPWi1YRlBLNi1qb2JGM2JvdGJnNHYySlctbERaN0ttYkczQVE?oc=5",
         "source": "Vital MTB",
         "sourceUrl": "https://www.vitalmtb.com"
-      },
-      {
-        "title": "Samara Maxwell & Greta Seiwald Join Decathlon CMA CGM Road Team - Pinkbike",
-        "pubDate": "Mon, 07 Dec 2026 12:04:34 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObXJ4UDBkTzhmTnluNmRodUktQzduYWFrMmJHU2tOZmVFeHlURzBwdWtZUDMySE1Ld3djcFZMNlhSWkV4cXJtM0RGNDNneHlaYkNVc2FkekJDaDFqODFFMXlMOVA5WEQ1bzcxbllnc1NldWpwblQ5T0ROLWQ4UXNpVzFXdzVnVDZSb01RWkFkTDhRaF9Mb1hZTzJGdG10eTM3QWc?oc=5",
-        "source": "Pinkbike",
-        "sourceUrl": "https://www.pinkbike.com",
-        "type": "transfers"
       },
       {
         "title": "RESULTS: Leogang Downhill World Cup Elite Qualifying - Vital MTB",
@@ -651,27 +650,27 @@
         "sourceUrl": "https://www.vitalmtb.com"
       },
       {
+        "title": "Neko Mulally Explains His Custom 32-Inch-Wheeled DH Bike - Vital MTB",
+        "pubDate": "Sat, 05 Dec 2026 21:25:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcU5QN0l4NWlnZmZNWmlQZThnOVBMWmhTSndDUzZJZjR3V1NOOFZXRmVZaHBDOU84VWxqRmxjcmtoSHVCNmN0T1FqVk41X3pMamtDdzdjZE5xeEdIWlM2YlZXMTF3TVVFOHY5ekdzQUkyWVlkOVg2eWdyOVZXWFlPXzJMUG12WEFESG0zWXZqNkNuM21TbjlnWjdtTDkxUQ?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
         "title": "Escape Collective’s 2026 Mountain Bike World Series awards - Escape Collective",
         "pubDate": "Sat, 05 Dec 2026 11:42:34 GMT",
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmoyLWNMeVhpekdnMEgzSFYzT2stUWtWS2Z3YWhmYTg4bHlaMnd2N1o1dXRSb0F3WklxeDRCaVV3dVVISFZETk5HUlZncjhETWdMRHQ1N3lyYXJUa2NrSldtSC1mOFRuVzdiM190ejBRWEhkYkdLSDZzMWlKRFJOZ3AzeXNHMV9BcjMyNDFfMzM?oc=5",
         "source": "Escape Collective",
         "sourceUrl": "https://escapecollective.com"
-      },
-      {
-        "title": "Asa, Gwin, Anna, Neko Tearing Up Utah - Frameworks TRP Tour - sspomer - Mountain Biking Videos - Vital MTB",
-        "pubDate": "Fri, 04 Dec 2026 18:45:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOS1jbzN0MlppeGpBajV5dzFPdDN6bWJ1VkZyYzZXUjM1Q3hQZjdQc3hTV1o3MDN0WEJJWkoxeU4zSzlEcVlvVTRENmpranJ3TU5qanNxUzRQQjRjRHZ4RXA0R3JoQzA0TWlrV1pYLUUwRW9OSXM4Tm43MGx4SVJqZU9zYURzNUhua0F6ZFZTbGdzbnBy?oc=5",
-        "source": "Vital MTB",
-        "sourceUrl": "https://www.vitalmtb.com"
       }
     ],
     "cyclocross": [
       {
-        "title": "2026 National Championships Archives - Cyclocross Magazine - Cyclocross and Gravel News, Races, Bikes, Media - Cyclocross Magazine",
-        "pubDate": "Thu, 10 Dec 2026 20:24:11 GMT",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PS0IxcEhfTUZYRnBGSVVzeEZZSFN6Sjk5UndRRjZqODVueHJ6clNxaE5MSVVHRlJDMVhicE5sZlpycEZBOHQyamFwVEprVkxNZjFkc0hJQ2txR0s3ZGVxNVpwREJKZjZsdTZFVHg5azg?oc=5",
+        "title": "2026 USA Cycling Cyclocross National Championships Results – Fayetteville, Arkansas – Masters Men 60-64, 65-69, 70-74, 75-79, 80-84",
+        "pubDate": "Thu, 10 Dec 2026 19:01:15 +0000",
+        "link": "https://www.cxmagazine.com/2026-cyclocross-national-championships-masters-results-fayetteville-men-60-84?utm_source=rss&utm_medium=rss&utm_campaign=2026-cyclocross-national-championships-masters-results-fayetteville-men-60-84",
         "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
+        "sourceUrl": ""
       },
       {
         "title": "“He rides too few cross races”: Former pro questions Van Aert's preparation for World Championships",
@@ -695,11 +694,11 @@
         "sourceUrl": ""
       },
       {
-        "title": "2026 UCI Cyclocross World Cup Glasgow Start Lists – Glasgow, Scotland – Elite Women, Elite Men - Cyclocross Magazine",
-        "pubDate": "Thu, 10 Dec 2026 07:48:07 GMT",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY2ZuVk9UQ3BDV1hmQjhGVnN3S2tCLXNxOG8xekIwNXlLTjlUOFcyUTBCSzN3MndENEJOcXFrbjFHNWZqak1TNVhJeGptS29FSG9nZV90ZUpXbXFDT1FNTmp0OUJDZ3BWZl9sU3pSLVZ2N3phXzdyWTBWMGhOM094ZVIwR1VhM19HaWRGZU1KSmJlQXFWakxCc01KWFNQQV8yTlZkUEF0TURuTVozcktMc0FhbHh4UQ?oc=5",
+        "title": "2026 UCI Cyclocross World Cup Glasgow Start Lists – Glasgow, Scotland – Elite Women, Elite Men",
+        "pubDate": "Thu, 10 Dec 2026 07:44:11 +0000",
+        "link": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-glasgow-start-lists-glasgow-scotland-elite-women-elite-men?utm_source=rss&utm_medium=rss&utm_campaign=2026-uci-cyclocross-world-cup-glasgow-start-lists-glasgow-scotland-elite-women-elite-men",
         "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
+        "sourceUrl": ""
       },
       {
         "title": "\"I cried the whole evening\": Belgian Champion reveals a scare caused by heart rate peaks of 235 bpm during a race",
@@ -744,25 +743,11 @@
         "sourceUrl": ""
       },
       {
-        "title": "Results Ciclocross Del Ponte 2026 - Women Elite - Cyclocross24.com",
-        "pubDate": "Mon, 07 Dec 2026 20:52:42 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpZk9TV2tVTV93NTNiUXhKSnQzVlgwSFpsUEptSERsS1E2QTJyZjNvb1BzTUI4ODZsa1pCT2hsUnF5MnJFZXZySElYcEE?oc=5",
-        "source": "Cyclocross24",
-        "sourceUrl": "https://cyclocross24.com"
-      },
-      {
-        "title": "America wants cyclocross back, but does cyclocross want to return the the US? - World Cup organisers weigh-in",
-        "pubDate": "Mon, 07 Dec 2026 15:11:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/america-wants-cyclocross-back-but-does-cyclocross-want-to-return-the-the-us-world-cup-organisers-weigh-in",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Telenet Superprestige Ruddervoorde 2026 Results – Ruddervoorde, Belgium – Elite Women, Elite Men - Cyclocross Magazine",
-        "pubDate": "Mon, 07 Dec 2026 01:00:16 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLUN1LTc2d09wRFcyclhtNHRzLXhkSmJLMDJ0TGttM0xaN3MzdVZvTkdYejFRSlVQdXg1MXRKX0drYkJUZVRDcTVMQURGTGY3Ujl5LUdEdnNVX2lSWU9tMXRkY2M5MGYwNWlHaXctc1NoMDlSMHdkckJ5WmgwVk5qVnliSk9iTlc4eUFTVGI1MUlCUVJ3UkRlMzkyQTk3UnRJVGRfZjA2MXJFU3RiSmZxX2M3NjFZMWlf?oc=5",
+        "title": "Telenet Superprestige Ruddervoorde 2026 Results – Ruddervoorde, Belgium – Elite Women, Elite Men",
+        "pubDate": "Mon, 07 Dec 2026 00:57:52 +0000",
+        "link": "https://www.cxmagazine.com/telenet-superprestige-ruddervoorde-2026-results-ruddervoorde-belgium-elite-women-elite-men?utm_source=rss&utm_medium=rss&utm_campaign=telenet-superprestige-ruddervoorde-2026-results-ruddervoorde-belgium-elite-women-elite-men",
         "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
+        "sourceUrl": ""
       },
       {
         "title": "Results NoLimited Cup #6 - Selce 2026 - Women Elite - Cyclocross24.com",
@@ -779,9 +764,16 @@
         "sourceUrl": "https://cyclocross24.com"
       },
       {
-        "title": "Superprestige Ruddervoorde 2026 - Men Elite (C1) - Cyclocross24.com",
+        "title": "Results Superprestige Ruddervoorde 2026 - Women Elite - Cyclocross24.com",
         "pubDate": "Sun, 06 Dec 2026 08:00:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LOGM1TE9NUGxLMmZ2YjlnMFJzaGVIUEF4NlVrZ1N0aldzUl9YM3FxcWxCa1p6Yk44RFJMQ2IteDUzdlZIV0d3V1dMM04?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtbWhZMFE4YTVkWUpPOW1pa0pRLWdCYkNjSkIxVDlVWFNXVFJvZFhtZjRXS0liZ2lTNVl4d2c0eUtqSEk5UFAzWkRrWFM?oc=5",
+        "source": "Cyclocross24",
+        "sourceUrl": "https://cyclocross24.com"
+      },
+      {
+        "title": "Results Ciclocross del Brenta 2026 - Women Elite - Cyclocross24.com",
+        "pubDate": "Sun, 06 Dec 2026 08:00:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ld0NOaVVKZVNVbjh4dVRjTXNLQURhbEV5U0N3NEg3eF9OeXNxbmRMX29seV9YLXVRdVVJc2NhcC1FZlhLMmo4VmJEX0k?oc=5",
         "source": "Cyclocross24",
         "sourceUrl": "https://cyclocross24.com"
       },
@@ -800,9 +792,16 @@
         "sourceUrl": "https://cyclocross24.com"
       },
       {
-        "title": "Results Janev Cup #6 - Kolín 2026 - Men Junior - Cyclocross24.com",
+        "title": "Results Janev Cup #6 - Kolín 2026 - Cyclocross24.com",
         "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BVUNZWEhKMW9NUkp3RDlvdTh0emcwd29mVHFFeUNhTlBuazZBWUNybzNuM2Nwb2prN21LR3VXQkRaU2xpVDUyZzlqZ2g?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01X01ZTjJzd3ZZQmpGcFRiNWpSd0NXaExaTi1tTkJvcjhLY1JzT3VvdF9uU1Y0NzRjRzFqZlU3R0dpM3F4SVRCNUJyeUY?oc=5",
+        "source": "Cyclocross24",
+        "sourceUrl": "https://cyclocross24.com"
+      },
+      {
+        "title": "CX Wloszakowice - Czesc i Chwała Zwyciezcom 2026 - Men Elite (C2) - Cyclocross24.com",
+        "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xVmpWZXNWUlYtQlZPS2w1UWVKR0s3MXNjY3M5Zm43QlIyXzZBbk44dVdiWTMtdm5yMjE0aXJ1M0RzdjhodXdJQWVMRW4?oc=5",
         "source": "Cyclocross24",
         "sourceUrl": "https://cyclocross24.com"
       },
@@ -814,25 +813,11 @@
         "sourceUrl": "https://cyclocross24.com"
       },
       {
-        "title": "Results Janev Cup #6 - Kolín 2026 - Cyclocross24.com",
-        "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01X01ZTjJzd3ZZQmpGcFRiNWpSd0NXaExaTi1tTkJvcjhLY1JzT3VvdF9uU1Y0NzRjRzFqZlU3R0dpM3F4SVRCNUJyeUY?oc=5",
-        "source": "Cyclocross24",
-        "sourceUrl": "https://cyclocross24.com"
-      },
-      {
-        "title": "Photo Gallery: 2026 World Cup Tábor – Elite Men - Cyclocross Magazine",
-        "pubDate": "Sat, 05 Dec 2026 00:13:15 GMT",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fOFVwTHlVbWdjeEZXUkxGRWtRQUJLa1hTQ256MHNpQk1HNXU4bzY4UDg3N1p3UWpHZlpLVlVWVVEtVU52dHdyd3YxVHUwbU1tYS1SZUU5b0JoRXBKbkx3UEJGYWlwM1hfT1RRdXpDWGZuT1JCSk9KanM2RQ?oc=5",
+        "title": "Photo Gallery: 2026 World Cup Tábor – Elite Men",
+        "pubDate": "Sat, 05 Dec 2026 00:11:46 +0000",
+        "link": "https://www.cxmagazine.com/photo-gallery-2026-world-cup-tabor-elite-men?utm_source=rss&utm_medium=rss&utm_campaign=photo-gallery-2026-world-cup-tabor-elite-men",
         "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
-      },
-      {
-        "title": "Results Luxembourg National Championships Cyclocross Schifflange 2027 - Women Junior - Cyclocross24.com",
-        "pubDate": "Fri, 04 Dec 2026 22:00:20 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDdGY4VjA1d1duR1FpYmN2TFJsUFFJc0ZDWUVGWUo4SzVUNjdVMHJXSGpqWGMxaVlCYU0zNTk5UXhUV19UZVItdHpaWnQ?oc=5",
-        "source": "Cyclocross24",
-        "sourceUrl": "https://cyclocross24.com"
+        "sourceUrl": ""
       }
     ],
     "gravel": [
@@ -893,32 +878,11 @@
         "sourceUrl": "https://www.bikeradar.com"
       },
       {
-        "title": "'It was bloody hard to catch him' – Luke Plapp conquers the gravel of The Horn after chasing down Harry Shannon on Mount Buffalo to take final stage and overall at Tour of Bright",
-        "pubDate": "Sun, 06 Dec 2026 08:01:40 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/racing/it-was-bloody-hard-to-catch-him-luke-plapp-conquers-the-gravel-of-the-horn-after-chasing-down-harry-shannon-on-mount-buffalo-to-take-final-stage-and-overall-at-tour-of-bright/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
         "title": "Beyond the Giro: Why the Dolomites is a growing gravel paradise - Cycling Weekly",
         "pubDate": "Sat, 05 Dec 2026 09:15:00 GMT",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWlpBUjU5eVYzTC0zZk1JRXNRalVEamlnOFJuUm1lLV9Uenhfd2s0d05iNWx5Rmc0SUN3d2FQUm10bVhibVVjTjk5cDhfZ3pQbGM1Ti1HNEZ5X2RScHExdTlvVkZ2eFZnWGQ0bnl3c0MxQ0VhWHprRTJLQkVLR2JkWUJaNF9RUDZXT09rM1haa3RuR3lYMThoeGNEcWthdGpT?oc=5",
         "source": "Cycling Weekly",
         "sourceUrl": "https://www.cyclingweekly.com"
-      },
-      {
-        "title": "This 32-Inch Carbon Gravel Bike Clears 60 mm Tires and Starts at 7 kg - Outside Magazine",
-        "pubDate": "Fri, 04 Dec 2026 17:16:28 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV1pLaDdxNWNFYVdMbXJIZUloa3dNalk2dmV4RVd5N1lRbWc5VnB5Zk84QmFVaS1LNWEtOEN5R1NJZTc2WVVFRVhSZVQtemtyblBRMW50bmJJTVA1UEFVZjNEVVFPM216aGhWNWZHVGRCa19udERRd0RmWmxsdFlFVkJyT0RQQzF1OWVlTTBWaFlzY19rRW51LTUzcjE2eWtET0c4?oc=5",
-        "source": "VELO",
-        "sourceUrl": "https://velo.outsideonline.com"
-      },
-      {
-        "title": "These Are the 100 Races That Define the 2027 US Gravel Calendar - Outside Magazine",
-        "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNEJ6SmtVSS1Vd2F0S0Zkb2VRcGtpVTJ2b0JGMjlZMmxZb0J3ZFZsMkt2c1J6OFByUDVfYk5FYjJEQVJfRVp4VU5rWm9QangyNWVuSm9DNnAwbGNyLVRZMzJOSXNKY1R4Zkw5OU51eVR0LUxnNXFDRE1vNkwwQV9yV0t2WnhnVGhHUEE?oc=5",
-        "source": "VELO",
-        "sourceUrl": "https://velo.outsideonline.com"
       }
     ]
   }
