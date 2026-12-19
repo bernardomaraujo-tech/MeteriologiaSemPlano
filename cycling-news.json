@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-18T22:50:14.095Z",
+  "updatedAt": "2026-12-19T02:14:36.838Z",
   "disciplines": {
     "road": [
+      {
+        "title": "Lotte Kopecky and Lorena Wiebes reveal their 2027 calendars: Is SD Worx ready to take back control?",
+        "pubDate": "Sat, 19 Dec 2026 00:31:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/lotte-kopecky-and-lorena-wiebes-reveal-their-2027-calendars-is-sd-worx-ready-to-take-back-control",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
       {
         "title": "\"Seeing what he has to deal with, it just impresses me even more\" - UAE's Vermaerke on Tadej Pogacar's popularity",
         "pubDate": "Fri, 18 Dec 2026 23:11:00 +0100",
@@ -196,13 +203,6 @@
         "pubDate": "Fri, 18 Dec 2026 11:44:51 +0000",
         "link": "https://www.cyclingnews.com/pro-cycling/training-camps/this-fire-feels-like-its-gone-out-stefan-kung-reveals-he-thought-about-leaving-the-sport-after-his-devastating-injury-during-the-2026-classics/",
         "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Alfredo Binda: Five Giro titles, three rainbow jerseys and a race that paid him to stay home",
-        "pubDate": "Fri, 18 Dec 2026 12:44:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/alfredo-binda-five-giro-titles-three-rainbow-jerseys-and-a-race-that-paid-him-to-stay-home",
-        "source": "CyclingUpToDate",
         "sourceUrl": ""
       },
       {
@@ -426,6 +426,28 @@
     ],
     "mtb": [
       {
+        "title": "Nukeproof Axess Racing Signs Kiwi Standout Addie Rutherfurd - Pinkbike",
+        "pubDate": "Fri, 18 Dec 2026 18:30:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTm9qaDF0NmVNbWVqNjdjNi1oMWd3aXBPdFp2VXZ2bFR1NFBLM3JUQ0IwS0xSbmFkZU9wdGNRaGNHd3k0QmlTQmNEVkk5UXRUYkxJalNETW91My1pOUpDZGowYUJCSHNQSU5MblNrWERtRHlnbDI1Q2lkOHE1X0NBVlhnazdHYldKVnlRWFR4dy1JSnZMdFdiYXBCR3ZvVV9sM2ZoenZjYXVFLXNldnhUUDZ3aGNJcVJnMlhlSVB3?oc=5",
+        "source": "Pinkbike",
+        "sourceUrl": "https://www.pinkbike.com",
+        "type": "transfers"
+      },
+      {
+        "title": "Nukeproof Mega x Blake Samson 'Zimblake' Special Edition - Vital MTB",
+        "pubDate": "Fri, 18 Dec 2026 17:58:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObGJTRm5yQmVNWnJMclNndlZjdjgwMVpRV25mRE1tUHBnUmgwS1pxWEJKUEVUTnFyMDRqVDRRMi1xZjVnWHpUVXM3cVdmRnZ3TGNkUlFROEVIUFAwOGprQ09wQnJrTllXRHhscHB5VmprTGQ1OFVYZG9HcWV2S2o3WlJkMnpzVy1jcVQ1clY4MC1wcXFLWFRXaklGazBDUUE?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
+        "title": "Video: Loic Bruni Is On a Comeback Mission",
+        "pubDate": "Fri, 18 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/video-loic-brunis-on-a-comeback-mission.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
+      {
         "title": "MUST WATCH: Brage Vestavik in 'Norse Shore'",
         "pubDate": "Fri, 18 Dec 2026 00:00:00 PST",
         "link": "https://www.pinkbike.com/news/video-brage-vestavik-in-norse-shore.html?trk=rss",
@@ -510,6 +532,20 @@
         "sourceUrl": ""
       },
       {
+        "title": "Mountain Bikes, Reviews, Videos, Races - Vital MTB",
+        "pubDate": "Thu, 17 Dec 2026 13:04:40 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5hd2hKWVdzQS15Tk9KakhjRUJGbTNyNzZqcjAtZGdtOFZ0REpDNEhSZWxqdThybUpBdGo4NzJsMkVuRmFUb2tKcG13?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
+        "title": "Egerie Prototype Alps Trail bike - Vital MTB",
+        "pubDate": "Thu, 17 Dec 2026 11:04:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX2xsRjRPUl9neVNSU1hOYnY1bzRXbUduZmpMdElaaGoxSE02Q1kxX05LakdJQWVuLWg5WjlsRExHOHRub0dzakZMbmJ2Zm1Da2ZtVnpxTVNkTEdJMFhpbU5nbjBOYVc0emdUakxfQWJHaXRPNlBHdzZVd1M4cWFkUw?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
         "title": "Mountain Bike - UCI.org",
         "pubDate": "Thu, 17 Dec 2026 10:30:58 GMT",
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSDZzY2hnWVRWM0JYWTRIb2VWcFpHc0JjWTNXdEtjQ2FyNzZlZlVSa19Lc29NQThLX3JCUXFQdVpHTXZpZUdkX2k0YXRkYWlwa05wUTRIZl9lZGJKSDlJc1diRUduZVQ5TV84ek01QUxxZzNtTHl0bllVSG5sRTlnVlFZNEUzbGl1UlV6dzBvdWYwUjJiOWJQcHp3?oc=5",
@@ -566,11 +602,25 @@
         "sourceUrl": ""
       },
       {
-        "title": "Video: Kilian Bron Gets Rock Climbing Gear Out to Reach New Descents in 'The Only Way'",
-        "pubDate": "Thu, 17 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/video-kilian-bron-gets-rock-climbing-gear-out-to-reach-new-descents-in-the-only-way.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
+        "title": "Nicolai Launches Nicolai Experiences - Vital MTB",
+        "pubDate": "Wed, 16 Dec 2026 17:50:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdnFfNWgzMmIwY3JDNEVFc1BocUsxczBSd0hnWFgzSlRlbVFLRnIyNDA2dWswSzlqZjFSYTZhWVoxbjJYWnV3b2U1eVhCTzRqYmFhN05MVkwzQUlmZG1hYXEwVlZpQW9RaHdZVjVlQ2RCVmpLeTRsLWhTNUNiN0lYWEVjQXhxeUE?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
+        "title": "Who Threw Away the Most in 2026? - Vital MTB",
+        "pubDate": "Wed, 16 Dec 2026 17:41:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SVy1ZSDFoeTVwdldRWTRxeXRYMElBYnVDR3l2b05mTWU1c2dweGMtM1NfaEEwc3BBNXpMb0taSGczbW1xUmIyamFsdlZ1c1d5WnpzZ1VqZ1JfTTBKUlZVaXFYOVAyRUJNc3JqekZQZmQ3NXM?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
+        "title": "Commencal Meta SX V5 - Vital MTB",
+        "pubDate": "Wed, 16 Dec 2026 12:12:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XbFpvM3RaNnB4ZTlPRVFwRWVkbzlQVkNZTW5PMWRmaFRFWjh2ZzFoZUktek9lcGFOWEw4UnJ5RE1DdWpUNHNFRHZpZGt2OFdEUXVyQkc5YzRuU2NaVVdCcDhiWGF0U080RFBnZWgxdw?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
       },
       {
         "title": "Mountain Bike | RESULTS/1000 - UCI.org",
@@ -578,6 +628,48 @@
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOUN2OTdRR05BNkRrM0tzdGJ3ckNrSDkzby1Kam1WQ2dpeVVRaUo1VERUZXlBOTJjNHlDbmFuMXdOMGJvR3VFajd1OGs3NDlhaDZnMFpKSnNKYWdxWnU4TS1nTTFJTmJ5T3JzdG91bGxDc3FISXU0ckw2WEJmVncxRnp5RVN1YmxhU2VLdFo0NmVPUFk?oc=5",
         "source": "UCI",
         "sourceUrl": "https://www.uci.org"
+      },
+      {
+        "title": "Hill Awaits Presents 'INSTANT BLISS' - Vital MTB",
+        "pubDate": "Tue, 15 Dec 2026 21:35:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOHVZZ2NXTWJ0OXAxTTU5Vnk5aGp1ckhyc1Jmc1B1UmNQNGt1M19KNEs5cUJ5RWs3MVdHRmE4MUoxQU5SX3dqSWVDcThzUFNBVFl2eHpNM2NVQlpSVTI4YWZQZ1B5aHhvTkdudWhldXY1X2RaZmo1dlJlRkpleDhaNFAyUQ?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
+        "title": "Airdrop Edit MX v4 - Vital MTB",
+        "pubDate": "Tue, 15 Dec 2026 14:35:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNFJDNGhuQTlhcnZkamowcm9JUDAwMEp4YXJ1MUhSMUdHQzVoTHRWTndjdDdzcXNPcWNsbk15RFY1bzhwVnRaeG9nVXR2bFB6ZVJKNmlORE5abTd6ellUMU55QW5IT3JhaTdWald2ZmV5S0E0R3JZcFhJbHkyVV9UUXQ4OWJZdVctQUNIdzNoNVI0QQ?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
+        "title": "The Ride North Journals - Vital MTB",
+        "pubDate": "Tue, 15 Dec 2026 14:00:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNajBwRGlDamRranVHQmRDeFpJQ2d1WGlfMWVwVGY3Tk4tQnRTeHBfUmtpVDFmaW1SemR2NjUxZTJaTi1qT2VmWE11V1VRRVc5RlZsSVlCU0NvLWFtQTNBZVBfakRJRHhudWlpd2FmSFlkSEd0V3Z0TEcwUG5HWFZpeGFQZE9Jems?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
+        "title": "Kavenz VHP X - Vital MTB",
+        "pubDate": "Mon, 14 Dec 2026 09:34:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XYkJiN0s3eDlQNHg0NW4zNDl1NTdRMU1wZjUwd3ltRUVRRGZkVlNRZXgwV2t4aUd0dHVoYzBuWUFKeEpPblN5cG53YTFURTZzUVdzeEpHbnlOQW1ybjh5YmFMZw?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
+        "title": "ALL THE RAWS - 2026 World Cup Downhill Action - Vital MTB",
+        "pubDate": "Sat, 12 Dec 2026 19:32:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ1AwaDFRT2MtVmI5Rmo5WFhaTXg1TEUzTmYweTZxOU5EazNrSHlzX0NhVnRPVWxFNDdqQk9mNWQzWk1mRzFiLUlMWWtZbVRJbEU0dU1UeGM5SEV3cXFYLWdGMzUxV2xpM0pvTi03UzZkTS01TmlLRkthZXhVa29uQjVSQTN0cW8?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
+        "title": "886 Staff Rides: Yeti LT - Vital MTB",
+        "pubDate": "Sat, 12 Dec 2026 14:46:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pdVNiSGpIR2s4cXFtSGNrUlFPVW9lLVpNYjRrZXJDUWNRVnh5WkVoeWE2YTBYcDd0R2cxaHVKcnRFTGNmQW01cy1jZmtsZGRqZW8zQS1jejB6ei1qazJtWDhabDZmZnloNERONlpuamlFTm4w?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
       }
     ],
     "cyclocross": [
@@ -589,39 +681,11 @@
         "sourceUrl": ""
       },
       {
-        "title": "2026 UCI Cyclocross World Cup Koksijde Start Lists - Koksijde, Belgium - Junior Women, Junior Men, Men Under 23, Elite Women, Elite Men - Cyclocross Magazine",
-        "pubDate": "Fri, 18 Dec 2026 20:48:36 GMT",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLUZGNU91dGdIVXV0ZXNBRE5kU2UzYUZsQ2F3Zms2V1daaXlWWXVLenhGVEJieDk2alJUWnpjQWRvUkpSQmIxZjZzOGZvX19PLWxkNG5MSm0yZlhzLUNDX25FNk5TbE1JRnRPQkU0clFDRDhpUnUwQlQtcmxUeTU3bHQ3dWNSR2VuSkc3M21WM1hXRUExTVRQZ3NuM19FX2tqb1B5VHFSSVAwQjVRTGFOYjM5Y09DMlozd2pXMnBJRDFDNm85SlFNQW53N0xYU1hZMjBlNUtTVDRTdG4zaDlXc2JkNGVQem00?oc=5",
+        "title": "HG Cross Zilvermeercross 2026 Results – Mol, Belgium – Elite Women, Elite Men",
+        "pubDate": "Fri, 18 Dec 2026 17:55:16 +0000",
+        "link": "https://www.cxmagazine.com/hg-cross-zilvermeercross-2026-results-mol-belgium-elite-women-elite-men?utm_source=rss&utm_medium=rss&utm_campaign=hg-cross-zilvermeercross-2026-results-mol-belgium-elite-women-elite-men",
         "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
-      },
-      {
-        "title": "2026 UCI Cyclocross World Cup Antwerp Start Lists – Antwerp, Belgium – Elite Women, Elite Men - Cyclocross Magazine",
-        "pubDate": "Fri, 18 Dec 2026 20:18:21 GMT",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORWkxMjFTUGRQVzZuZG84SE1LeElPNFBFVUNDUV9MeWtycWRLSkZkWC1FR0d2dl9aS1F4alExTV9kdXotMlJGSjEzenozV1J4S3dzMUxqQ2Q4QVlBVHA2alhYTVk3ZTBNc0lnRDlwSUVsZ2dYLXZvdVRxVGJMNC1PT2xMckdFVXE1b2dsVjZVX0lJZndoMzNySlpJRlItMW1KZG1uazJ5TG45eWRLY0Y4Nmd1T2E?oc=5",
-        "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
-      },
-      {
-        "title": "HG Cross Zilvermeercross 2026 Results – Mol, Belgium – Elite Women, Elite Men - Cyclocross Magazine",
-        "pubDate": "Fri, 18 Dec 2026 17:57:50 GMT",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdzJtZktzRFVzTzR4U0hXNWhfaFRRdEFmRl8xd3NWNTh2S1NsaUtIeXdVSjdvNU1qYVFrZ2RiS2RRTENtaFhMTGRvQS1tYUdjSnZYZG9haktfMU9sTWpKWGxyeG4zZWRhbmZXZjU2WTN4OTZpTExDc0d5bm5EdUQyNjVUYUo2S1VFOVZ5dnNTQzdXOVlHR0VZeUtzQWdXMm8?oc=5",
-        "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
-      },
-      {
-        "title": "Naoya Sagara - Cyclocross24.com",
-        "pubDate": "Fri, 18 Dec 2026 17:55:32 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JM3NOMDhyRG43azNQWFBVMXltdkl1VUtfMXJXT1Q0cUhVRHdVOWliWUkwYm5taENBUWt3d205Z1NmMldXSThRQnhYRFF6eVFmRzhsX0t2VQ?oc=5",
-        "source": "Cyclocross24",
-        "sourceUrl": "https://cyclocross24.com"
-      },
-      {
-        "title": "Aziliz Sigalas - Cyclocross24.com",
-        "pubDate": "Fri, 18 Dec 2026 17:44:37 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DTmtHZ1dnMzFiTDYwWEdSYXlIZ19RVGswN1UyZTlaS0tOZ2EtVWNGTVpKX294Tng0dkJMcTZNVTVoWnBtZkdaVHgtZm0wZzRTRDZTVGZyZGV0Zw?oc=5",
-        "source": "Cyclocross24",
-        "sourceUrl": "https://cyclocross24.com"
+        "sourceUrl": ""
       },
       {
         "title": "Mathieu van der Poel and Wout van Aert cyclo-cross return at the UCI Cyclo-cross World Cup on Saturday: How to watch on live streams or TV channels",
@@ -687,25 +751,32 @@
         "sourceUrl": ""
       },
       {
-        "title": "cxnats2026 Archives - Cyclocross Magazine - Cyclocross and Gravel News, Races, Bikes, Media - Cyclocross Magazine",
-        "pubDate": "Tue, 15 Dec 2026 17:13:08 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MYThLMGhjSjBpNEo2X1pKMDhtMEVadmk4WUllNUFsdkFNQUNhOE5uUUthSE4wTzJKbDZxTEZEQnpZX3dJYmVRYmhfYU9GemlCWi1r?oc=5",
+        "title": "2026 USA Cycling Cyclocross National Championships Results – Fayetteville, Arkansas – Junior Women, Junior Men, Youth 6-10",
+        "pubDate": "Mon, 14 Dec 2026 00:17:50 +0000",
+        "link": "https://www.cxmagazine.com/2026-usa-cycling-cyclocross-national-championships-results-fayetteville-arkansas-junior-women-junior-men-youth-6-10?utm_source=rss&utm_medium=rss&utm_campaign=2026-usa-cycling-cyclocross-national-championships-results-fayetteville-arkansas-junior-women-junior-men-youth-6-10",
         "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
+        "sourceUrl": ""
       },
       {
-        "title": "2026 UCI Cyclocross World Cup Glasgow Results – Glasgow, Scotland – Elite Men - Cyclocross Magazine",
-        "pubDate": "Sun, 13 Dec 2026 16:06:48 GMT",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWnVTOGlpd0p2dDduSmZiYnVDVWtqbGd0LTFGVzhBUVdKbHpvVzMxVmFXY1hqdzlTZ2dzT3BkcF9PRktwR01GMUpmLUpNb09BMVkwU3dub3FKTUxONTdEd1RGNk1qX0JaREJMOW1KRGJBX0FNVTVjSGNaXzBWaWV2NHgzajFKbHJhU3R5SktpZGwxWUhrSXZubENhbEFrNmpH?oc=5",
+        "title": "2026 USA Cycling Cyclocross National Championships Results – Fayetteville, Arkansas – Masters Men 45-49, 50-54",
+        "pubDate": "Sun, 13 Dec 2026 17:28:00 +0000",
+        "link": "https://www.cxmagazine.com/2026-usa-cycling-cyclocross-national-championships-results-fayetteville-arkansas-masters-men-45-49-50-54?utm_source=rss&utm_medium=rss&utm_campaign=2026-usa-cycling-cyclocross-national-championships-results-fayetteville-arkansas-masters-men-45-49-50-54",
         "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
+        "sourceUrl": ""
       },
       {
-        "title": "2026 UCI Cyclocross World Cup Glasgow Results – Glasgow, Scotland – Elite Women - Cyclocross Magazine",
-        "pubDate": "Sun, 13 Dec 2026 14:51:43 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNEgtX1ZlT0xRYUh2TklDR25qVW5UVjIxUjdRd0k1VWVocFNjdzh6aThoSWVNRXJUN0h5OFBjVUNEdjJtLWFtUWVxTEdRdERGTDJRd216RC1Jc1pERU43M0FNWkVtMTRNNnJfYVpWUXpNZ1VMVU5fUDBuRXR6NmMwXzAtOTRDYWVQZ3AtVnZzS2QxSmhVU2UwLVZhaXlLbTlmLTY0?oc=5",
+        "title": "2026 UCI Cyclocross World Cup Glasgow Results – Glasgow, Scotland – Elite Men",
+        "pubDate": "Sun, 13 Dec 2026 16:06:14 +0000",
+        "link": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-glasgow-results-glasgow-scotland-elite-men?utm_source=rss&utm_medium=rss&utm_campaign=2026-uci-cyclocross-world-cup-glasgow-results-glasgow-scotland-elite-men",
         "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
+        "sourceUrl": ""
+      },
+      {
+        "title": "2026 UCI Cyclocross World Cup Glasgow Results – Glasgow, Scotland – Elite Women",
+        "pubDate": "Sun, 13 Dec 2026 14:47:17 +0000",
+        "link": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-glasgow-results-glasgow-scotland-elite-women?utm_source=rss&utm_medium=rss&utm_campaign=2026-uci-cyclocross-world-cup-glasgow-results-glasgow-scotland-elite-women",
+        "source": "Cyclocross Magazine",
+        "sourceUrl": ""
       },
       {
         "title": "Results Coupe de France Cyclo-Cross #6 - Saint-Prouant 2026 - Men Elite - Cyclocross24.com",
@@ -736,18 +807,32 @@
         "sourceUrl": "https://cyclocross24.com"
       },
       {
-        "title": "2026 USA Cycling Cyclocross National Championships Results – Fayetteville, Arkansas – Elite Men - Cyclocross Magazine",
-        "pubDate": "Sun, 13 Dec 2026 04:24:27 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ2Y4Z1U4TXY1dFhpV1ljN3pHWU5mRE5MWVl4bWw5dW93UzJhcmdNNzFpaVVGRGM2X29QekVqVkhkeENlYm5fdmNmaFFWVzRGTHk4V0NieDRLWVNUWklnSkRoaDN6TG5hNlJGUDhkREUxZHNmOVVaRUItanQ1MmViczhZNy1EaFI1LTlua3ZOb1JJZ0dsR0ZHS3ZQRDZXWmduUFlOOWtpNHVtM09qeWJ2Z1pjMEtpRzNi?oc=5",
-        "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
+        "title": "Hayato Maki - Cyclocross24.com",
+        "pubDate": "Sun, 13 Dec 2026 08:00:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wdkpUcHdDNXMwdkVWaHZsNVE5ZmQ4SFVub1FzVjc3cDlnWFRIYVpjNkpESnRnemY0U3dnU0JBdU5MWS1HMElFWDdpZS1Cb3NOMHF4ZHB3?oc=5",
+        "source": "Cyclocross24",
+        "sourceUrl": "https://cyclocross24.com"
       },
       {
-        "title": "2026 National Championships Archives - Cyclocross Magazine - Cyclocross and Gravel News, Races, Bikes, Media - Cyclocross Magazine",
-        "pubDate": "Sat, 12 Dec 2026 19:02:22 GMT",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PS0IxcEhfTUZYRnBGSVVzeEZZSFN6Sjk5UndRRjZqODVueHJ6clNxaE5MSVVHRlJDMVhicE5sZlpycEZBOHQyamFwVEprVkxNZjFkc0hJQ2txR0s3ZGVxNVpwREJKZjZsdTZFVHg5azg?oc=5",
+        "title": "2026 USA Cycling Cyclocross National Championships Results – Fayetteville, Arkansas – Elite Men",
+        "pubDate": "Sun, 13 Dec 2026 02:01:54 +0000",
+        "link": "https://www.cxmagazine.com/2026-usa-cycling-cyclocross-national-championships-results-fayetteville-arkansas-elite-men?utm_source=rss&utm_medium=rss&utm_campaign=2026-usa-cycling-cyclocross-national-championships-results-fayetteville-arkansas-elite-men",
         "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
+        "sourceUrl": ""
+      },
+      {
+        "title": "2026 USA Cycling Cyclocross National Championships Results – Fayetteville, Arkansas – Junior Men 17-18",
+        "pubDate": "Sun, 13 Dec 2026 02:00:51 +0000",
+        "link": "https://www.cxmagazine.com/2026-usa-cycling-cyclocross-national-championships-results-fayetteville-arkansas-junior-men-17-18?utm_source=rss&utm_medium=rss&utm_campaign=2026-usa-cycling-cyclocross-national-championships-results-fayetteville-arkansas-junior-men-17-18",
+        "source": "Cyclocross Magazine",
+        "sourceUrl": ""
+      },
+      {
+        "title": "2026 USA Cycling Cyclocross National Championships Results – Fayetteville, Arkansas – Junior Women 17-18",
+        "pubDate": "Sun, 13 Dec 2026 02:00:05 +0000",
+        "link": "https://www.cxmagazine.com/2026-usa-cycling-cyclocross-national-championships-results-fayetteville-arkansas-junior-women-17-18?utm_source=rss&utm_medium=rss&utm_campaign=2026-usa-cycling-cyclocross-national-championships-results-fayetteville-arkansas-junior-women-17-18",
+        "source": "Cyclocross Magazine",
+        "sourceUrl": ""
       },
       {
         "title": "Results Coupe de France Cyclo-Cross #5 - Saint-Prouant 2026 - Women Junior - Cyclocross24.com",
@@ -762,13 +847,6 @@
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8wQzhoSUR0a0JhVm9GN3dtSVZSRF80QzJkMzlQenJJalFNdnVET2JfMXBUUElrZlk0SlpGOHNHbDBEb3pZUnpJamtrYXc?oc=5",
         "source": "Cyclocross24",
         "sourceUrl": "https://cyclocross24.com"
-      },
-      {
-        "title": "2026 USA Cycling Cyclocross National Championships Results – Fayetteville, Arkansas – U23 Men - Cyclocross Magazine",
-        "pubDate": "Sat, 12 Dec 2026 00:52:56 GMT",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTVpMbmJWdEUwQktyYVFkeVJweUxCUXV3Zlo3WVpSQ2pZdGhBM2p1c2pQVTZ1U0E2Q3psdXpaNGczUVVMQmhwUnJ1cVVZeWN3ZlZEdU5LQWs0TTVLUDFhekVRY19hUjZCRFhKTC1OOE01MTN0T05CUzVSN0l1cklKOVhUanFFV09QSWEwUnpGRUF3dFJFZVRhekE5RHV6OGh0dWlId2Itdm81T0VUdTVOYWRtMEU3Zw?oc=5",
-        "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
       }
     ],
     "gravel": [
