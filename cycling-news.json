@@ -1,7 +1,28 @@
 {
-  "updatedAt": "2026-12-21T02:10:07.100Z",
+  "updatedAt": "2026-12-21T08:58:41.264Z",
   "disciplines": {
     "road": [
+      {
+        "title": "Mathieu van der Poel planned his cyclocross calendar via WhatsApp just days before his return, reveals Christoph Roodhooft",
+        "pubDate": "Mon, 21 Dec 2026 09:54:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/mathieu-van-der-poel-planned-his-cyclocross-calendar-via-whatsapp-just-days-before-his-return-reveals-christoph-roodhooft",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"At six watts per kilo, we're already on the limit\" – Marc Soler explains what makes Tadej Pogacar so superior",
+        "pubDate": "Mon, 21 Dec 2026 09:15:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/at-six-watts-per-kilo-were-already-on-the-limit-marc-soler-explains-what-makes-tadej-pogacar-so-superior",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "From INEOS reports to retirement rumours - The 18 World Tour names that remain without a contract for 2027",
+        "pubDate": "Mon, 21 Dec 2026 06:00:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/from-ineos-reports-to-retirement-rumours-the-18-world-tour-names-that-remain-without-a-contract-for-2027",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
       {
         "title": "Soudal's 2027 roster is finally taking shape – But one major talent is missing",
         "pubDate": "Mon, 21 Dec 2026 00:36:00 +0100",
@@ -181,27 +202,6 @@
         "title": "From junior rival of Paul Seixas to professional winner: INEOS' American climber is ready to prove his worth elsewhere",
         "pubDate": "Sun, 20 Dec 2026 06:00:00 +0100",
         "link": "https://cyclinguptodate.com/cycling/from-junior-rival-of-paul-seixas-to-professional-winner-ineos-american-climber-is-ready-to-prove-his-worth-elsewhere",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "UAE coach teases Pogacar's rivals that after his injury, he could \"reach an even higher level\"",
-        "pubDate": "Sun, 20 Dec 2026 01:12:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/uae-coach-teases-pogacars-rivals-that-after-his-injury-he-could-reach-an-even-higher-level",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "He nearly cracked the Tour de France top-10 on his debut. Now Yannis Voisard wants to challenge for the Vuelta GC",
-        "pubDate": "Sun, 20 Dec 2026 00:23:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/he-nearly-cracked-the-tour-de-france-top-10-on-his-debut-now-yannis-voisard-wants-to-challenge-for-the-vuelta-gc",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "One fatal crash, multiple incidents, but almost no punishment: Is UCI failing to protect cyclists?",
-        "pubDate": "Sat, 19 Dec 2026 23:38:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/one-fatal-crash-multiple-incidents-but-almost-no-punishment-is-uci-failing-to-protect-cyclists",
         "source": "CyclingUpToDate",
         "sourceUrl": ""
       },
@@ -659,6 +659,13 @@
     ],
     "cyclocross": [
       {
+        "title": "Mathieu van der Poel planned his cyclocross calendar via WhatsApp just days before his return, reveals Christoph Roodhooft",
+        "pubDate": "Mon, 21 Dec 2026 09:54:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/mathieu-van-der-poel-planned-his-cyclocross-calendar-via-whatsapp-just-days-before-his-return-reveals-christoph-roodhooft",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
         "title": "2026 UCI Cyclocross World Cup Koksijde Results – Koksijde, Belgium – Elite Men",
         "pubDate": "Sun, 20 Dec 2026 17:23:28 +0000",
         "link": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-koksijde-results-koksijde-belgium-elite-men?utm_source=rss&utm_medium=rss&utm_campaign=2026-uci-cyclocross-world-cup-koksijde-results-koksijde-belgium-elite-men",
@@ -897,6 +904,13 @@
         "sourceUrl": "https://cyclocross24.com"
       },
       {
+        "title": "Moeko Kamei - Cyclocross24.com",
+        "pubDate": "Fri, 18 Dec 2026 13:39:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42MGJ4MzQwWXQ1V0lycThLaG0yT2ZuTGlYTjBieDZkUERPVm1odVdVTnFvUFloM1JLREJtLXB4OHM4YVpDdU1fY1dheE0tNDMtdGdtODl3?oc=5",
+        "source": "Cyclocross24",
+        "sourceUrl": "https://cyclocross24.com"
+      },
+      {
         "title": "Fatherhood was expected to keep Mathieu van der Poel out of cyclocross – his father sees things differently",
         "pubDate": "Fri, 18 Dec 2026 09:43:00 +0100",
         "link": "https://cyclinguptodate.com/cyclocross/mathieu-van-der-poels-impending-fatherhood-may-actually-be-behind-cyclocross-return-reveals-father-adrie",
@@ -930,13 +944,6 @@
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAxS29uOXlXU0FzanI0cFl6OGFyblh3VURsRlFRalg1dXdpUkxjV205Qnp5UzJBeVQ3TS1uZjJSZldWaDV2bkdPcWIxYnk?oc=5",
         "source": "Cyclocross24",
         "sourceUrl": "https://cyclocross24.com"
-      },
-      {
-        "title": "Dorian Kaszuba - Cyclocross24.com",
-        "pubDate": "Wed, 16 Dec 2026 13:16:15 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FcWpZQXJEeFp6UzhSUl9xV295T3dCVFB1U1k5b19Yb2VTSkN1dzhhbFlZbW01dEVlNG54R2hWYmVsNU9qaEdOclc2LVVLTEpScnFYZzNLM1lBdw?oc=5",
-        "source": "Cyclocross24",
-        "sourceUrl": "https://cyclocross24.com"
       }
     ],
     "gravel": [
@@ -955,11 +962,11 @@
         "sourceUrl": "https://velo.outsideonline.com"
       },
       {
-        "title": "Bike Fitting is Personal: Custom Waltly Titanium Gravel Bike",
-        "pubDate": "Thu, 17 Dec 2026 19:36:54 +0000",
-        "link": "https://www.gravelcyclist.com/videos/bike-fitting-is-personal-custom-waltly-titanium-gravel-bike/",
+        "title": "Bike Fitting is Personal: Custom Waltly Titanium Gravel Bike - Gravel Cyclist",
+        "pubDate": "Thu, 17 Dec 2026 19:36:54 GMT",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcDBOR2xaMzNZS2ZCYUhmOTVHLTNKNFhsNjNfc1ZhNC1kc0FTcVhkTDJoVmpWVWdwb2VGckt4U1VxZ004ZkZTUnBmV1ItcUNFMFFjX290cXhYalRGcnpXYWt3Tk54U29aakRDQmF5SlhBX19nZmdUcDZPQnlISWlfZGtvT3QtVF9fYXJ6UU4wRFdqQW1VN1NUUzQ4c2FSdw?oc=5",
         "source": "Gravel Cyclist",
-        "sourceUrl": ""
+        "sourceUrl": "https://www.gravelcyclist.com"
       },
       {
         "title": "'Don't call us old' - Ted King, Alison Tetrick, Peter Stetina reflect on evolutions and revolutions of gravel through to emergence of 'an actual professional landscape'",
@@ -969,18 +976,18 @@
         "sourceUrl": ""
       },
       {
-        "title": "Grass Roots Cycling: 2026 Heartbreaker Cycling Invitational",
-        "pubDate": "Wed, 16 Dec 2026 19:46:20 +0000",
-        "link": "https://www.gravelcyclist.com/videos/grass-roots-cycling-2026-heartbreaker-cycling-invitational/",
+        "title": "Grass Roots Cycling: 2026 Heartbreaker Cycling Invitational - Gravel Cyclist",
+        "pubDate": "Wed, 16 Dec 2026 19:46:20 GMT",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM296SW9mU1lLei02S1pBSjdkTVBpTHJLdnF0aVg1ek9BajZ5Y28tU0JfSEZ6WGJLZ0dJVTYtbE12OXpLUGJnQ2NLTm1XU2ltS0k3bERCWHZ1WDdmaHJQX3hrdzNCZ2Rqd2FOYXlNNmNwbF91d3h1Zl9yMjQtVE1CR0JFZmRwd21VNUt4LUVZZndSQXBLemJFRE1Rczc?oc=5",
         "source": "Gravel Cyclist",
-        "sourceUrl": ""
+        "sourceUrl": "https://www.gravelcyclist.com"
       },
       {
-        "title": "Palmer Bicycles: Bespoke Carbon Tailored for Speed",
-        "pubDate": "Wed, 16 Dec 2026 18:46:29 +0000",
-        "link": "https://www.gravelcyclist.com/videos/palmer-bicycles-bespoke-carbon-tailored-for-speed/",
+        "title": "Palmer Bicycles: Bespoke Carbon Tailored for Speed - Gravel Cyclist",
+        "pubDate": "Wed, 16 Dec 2026 18:46:29 GMT",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkJrWDJXYjFuYWNocUdsc2F0cjFIbEFWekdfMEZVdkF6a0NmZFZVQkNPQU1hYU5qeHBfZmZPYVRrbGdQcjNVNUxCb1RpQUlLMUFOMjh3SkIxNmZvNm5XXzVjU2gwNVl5aVVXcEJhQWc3dHhIRzZTYzlLMlNHdFFlTkV6N3BvTUplOXFlZ18tTjA?oc=5",
         "source": "Gravel Cyclist",
-        "sourceUrl": ""
+        "sourceUrl": "https://www.gravelcyclist.com"
       },
       {
         "title": "Best gravel bikes in 2026: top-rated carbon, aluminium, titanium and steel gravel bikes reviewed - BikeRadar",
@@ -990,18 +997,18 @@
         "sourceUrl": "https://www.bikeradar.com"
       },
       {
-        "title": "Cycling Jacobs Ladder: Gravel Switchback Road in Tasmania, Australia",
-        "pubDate": "Mon, 14 Dec 2026 23:50:02 +0000",
-        "link": "https://www.gravelcyclist.com/videos/cycling-jacobs-ladder-gravel-switchback-road-in-tasmania-australia/",
+        "title": "Cycling Jacobs Ladder: Gravel Switchback Road in Tasmania, Australia - Gravel Cyclist",
+        "pubDate": "Mon, 14 Dec 2026 23:50:02 GMT",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOajd5VnRYQXVuNjJJLUFGSDloWEIwVG9CX1dNYm5fQl94SE9oNTMtcll0aUlKY3Y2b29UWVhyRmlVZlpCSzVlbnYzc3pTdWdhek54QlNNOHNnb1o5Q25vbnBTNkFOcnN0T2pMZnN0Nk1UVVV6cXhjNjRCZ2RtYV9XUXdSdzh0N3lQYmZsRXl0UXJZQWtaM2JUV1BCckk4Sk9FRU9fRmZJVQ?oc=5",
         "source": "Gravel Cyclist",
-        "sourceUrl": ""
+        "sourceUrl": "https://www.gravelcyclist.com"
       },
       {
-        "title": "Continental shares findings from Science of Performance study carried out in partnership with the German Sport University Cologne",
-        "pubDate": "Mon, 14 Dec 2026 17:24:36 +0000",
-        "link": "https://www.gravelcyclist.com/videos/continental-shares-findings-from-science-of-performance-study-carried-out-in-partnership-with-the-german-sport-university-cologne/",
+        "title": "Continental shares findings from Science of Performance study carried out in partnership with the German Sport University Cologne - Gravel Cyclist",
+        "pubDate": "Mon, 14 Dec 2026 17:24:36 GMT",
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWkc0RTZFWVhrZU1DNHVYVVpkdDZkZFR1RmpsNHRJQnhyalY5emoxNUQ3SS1aRGJIT2JBNzFvOTZOTU9PUGQ4T3EyeWlKQTBTaFlIZWRRTXJBUXBCRkxGYUVjbUhPVXBmQ0hBZ1Y2RzZGcVhXeVByaWloMVdDZXVkQmxxS0lmeVJoa2Q4T2Npd0toOVExTWNJR0dpUTNjbGY1ZVhtdzVCazFXMzJObGN5anZOaTlsWk1BMFNGMVlmVzVJWVE1bDBFZm9RUENITUVnbmFXc2dfWVRoeUFjWG9MZzNfc1BCajZkdUJVeTFWRzJoV1ZrUFFhWE4wcw?oc=5",
         "source": "Gravel Cyclist",
-        "sourceUrl": ""
+        "sourceUrl": "https://www.gravelcyclist.com"
       }
     ]
   }
