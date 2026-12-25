@@ -1,7 +1,56 @@
 {
-  "updatedAt": "2026-12-25T13:52:40.558Z",
+  "updatedAt": "2026-12-25T19:52:00.673Z",
   "disciplines": {
     "road": [
+      {
+        "title": "\"Why me? I’ll never know\" - The 17-year old Visma prospect who became paraplegic after a training crash",
+        "pubDate": "Fri, 25 Dec 2026 18:29:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/why-me-ill-never-know-the-17-year-old-visma-prospect-who-became-paraplegic-after-a-training-crash",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"For a few years, it really weighed heavily on me\" - He was once Chris Froome's main rival at the Tour de France, until he crashed back in 2016",
+        "pubDate": "Fri, 25 Dec 2026 18:00:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/for-a-few-years-it-really-weighed-heavily-on-me-he-was-once-chris-froomes-main-rival-at-the-tour-de-france-until-he-crashed-back-in-2016",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Superprestige Heusden-Zolder: Joran Wyseure extends overall series lead with Christmas Day victory in elite men's race",
+        "pubDate": "Fri, 25 Dec 2026 15:29:21 +0000",
+        "link": "https://www.cyclingnews.com/races/superprestige-heuseden-zolder-2026/elite-men/results/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Results Superprestige Heusden-Zolder 2026 - Wyseure extends cup lead; Van Alphen beats unlucky Puck Pieterse",
+        "pubDate": "Fri, 25 Dec 2026 16:09:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/results-superprestige-heusden-zolder-2026-wyseure-extends-cup-lead-van-alphen-beats-unlucky-puck-pieterse",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"Things just weren’t quite as sharp as they used to be\" - Quinten Hermans uses cyclocross to return to his best form",
+        "pubDate": "Fri, 25 Dec 2026 15:37:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/things-just-werent-quite-as-sharp-as-they-used-to-be-quinten-hermans-uses-cyclocross-to-return-to-his-best-form",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Superprestige Heusden-Zolder: Aniek van Alphen secures solo victory and overall series lead as Puck Pieterse navigates unlucky flat tire on return to cyclo-cross on Christmas Day",
+        "pubDate": "Fri, 25 Dec 2026 13:55:53 +0000",
+        "link": "https://www.cyclingnews.com/races/superprestige-heuseden-zolder-2026/elite-women/results/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Alpe d’Huez to Angliru: 4 Brutal Climbs That Proved Mountains Still Rule Cycling in 2026 - Outside Magazine",
+        "pubDate": "Fri, 25 Dec 2026 13:16:45 GMT",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONEpmU21OZ0lZNkpwVGhoVWFfUnF2NzhNdHM0dkY2eFBOUnByQ29NaEp3dmM4ZVhmcGRUcDI2MXprRS1wQS1WRTFmLVNlRGRoQS01UWlJTjl6X0R2VjZRME9fUmluYXl1UjlwTkdKeUVRbHoxaUh0aGUyQzREZmlGRkZfMEVpaE5pZnVkajlyY3M4dlRLSjVGUTFDLXNOd1BEczJIa2FvYlNzRV9KMjRz?oc=5",
+        "source": "VELO",
+        "sourceUrl": "https://velo.outsideonline.com"
+      },
       {
         "title": "\"As domestiques, we’re simply handed our schedule\" - Visma rider reflects on 2026; Tour de France non-selection",
         "pubDate": "Fri, 25 Dec 2026 13:14:00 +0100",
@@ -172,7 +221,7 @@
         "sourceUrl": ""
       },
       {
-        "title": "Bike Throws, DQs, and Photo Finishes: The 6 Wildest Sprints of 2026 - Outside Magazine",
+        "title": "Sprinting Isn’t Dying, It’s Changing: The 6 Wildest Sprints of 2026 - Outside Magazine",
         "pubDate": "Thu, 24 Dec 2026 11:27:04 GMT",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80YXhMVS1oTVBYMzJDQmhBVTBsV1o3UkhYa1RlOEtKZVhDQ3ZIMTk5aHdMek80anZTR0ptX3BDLW03SWFhVHgzNDhvSVdFa1RhR3kyaUd6Q0Z4YzJQVmlTNnJxeHdKRGFxV0d0VXdBWWt4ZHMwS2JiWUVWV1dXaFE?oc=5",
         "source": "VELO",
@@ -186,39 +235,11 @@
         "sourceUrl": ""
       },
       {
-        "title": "From Biathlon Olympic champion to Paul Seixas teammate in five months - \"It’s one of the craziest stories we’ve ever seen in sport\"",
-        "pubDate": "Thu, 24 Dec 2026 10:53:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/from-biathlon-olympic-champion-to-paul-seixas-teammate-in-five-months-its-one-of-the-craziest-stories-weve-ever-seen-in-sport",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "\"I’d have to push 400 watts to keep up, that’s impossible to sustain\" - UAE teammate on training with Tadej Pogacar",
-        "pubDate": "Thu, 24 Dec 2026 10:24:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/id-have-to-push-400-watts-to-keep-up-thats-impossible-to-sustain-uae-teammate-on-training-with-tadej-pogacar",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Red Bull - BORA - hansgrohe rider arrested in Andorra for driving under 2.8g/l of alcohol",
-        "pubDate": "Thu, 24 Dec 2026 09:59:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/red-bull-bora-hansgrohe-rider-arrested-in-andorra-for-driving-under-28gl-of-alcohol",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
         "title": "Giro, Tour, or Vuelta? Confirmed 2027 Schedules for Cycling's Top Riders - Outside Magazine",
         "pubDate": "Thu, 24 Dec 2026 05:22:04 GMT",
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTy1KQjZOSkpzYk9DaF9aLVFJODNwRGRJNjlNMVBQdHVDczZOYWl6YmtYclo1Q2V3bGV3SGFLdm9ySFFKU21QbDA5TUFzQ2xOTEVOX3V6dFlVUnRfMTNlOFJtYWhEUlJnd25aY3NHeVRkU21fNUtfeWxTckJSYlpwVkdRNW85LUlrcjhNQ3FxTFNXV0plRzBGWjhMYw?oc=5",
         "source": "VELO",
         "sourceUrl": "https://velo.outsideonline.com"
-      },
-      {
-        "title": "Vingegaard, Van Aert, Brennan... - Visma have already decided on their 2027 Tour de France roster",
-        "pubDate": "Thu, 24 Dec 2026 06:00:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/vingegaard-van-aert-brennan-visma-have-already-decided-on-their-2027-tour-de-france-roster",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
       },
       {
         "title": "'Crazy atmosphere gives you an extra shot of adrenaline' - Junior women's Pan-Am and US cyclo-cross champion mounts charge for world titles",
@@ -320,11 +341,25 @@
         "sourceUrl": "https://escapecollective.com"
       },
       {
+        "title": "NSN announces Rory Gravelle as first Fin Tarling scholarship recipient - Escape Collective",
+        "pubDate": "Tue, 22 Dec 2026 17:40:45 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjJ0M1ByWlBaTDBQQ2ViSVZBR09FcHVKMkdJS3oyQ01CZ2szSEJGQkdNU2cyeHYyX3dFYjIwT0Z0TXNOY2VQUUp3eHkydnpZZWdiRUFUQ18xZjFfMEgyZVNXTEJBN05KU2xGTmQ3MVdvNkk1Q3lLMDhaWmM5UVl0amg4NXBYMDhhWXF2RnFoZHIzNXJIVk52UF9Xd0dCMzZJMkE?oc=5",
+        "source": "Escape Collective",
+        "sourceUrl": "https://escapecollective.com"
+      },
+      {
         "title": "Built in the shadow of the French Alps, this Routens randonneur is as elegant as it is light",
         "pubDate": "Tue, 22 Dec 2026 15:55:23 +0000",
         "link": "https://www.cyclingweekly.com/news/built-in-the-shadow-of-the-french-alps-this-routens-randonneur-is-as-elegant-as-it-is-light",
         "source": "Cycling Weekly",
         "sourceUrl": ""
+      },
+      {
+        "title": "Which men's teams get better in 2027 – and which get worse? - Escape Collective",
+        "pubDate": "Tue, 22 Dec 2026 15:48:41 GMT",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNalRGWFNoRi1naWdEYnNoQnJLVHY4OUtFQVZPZ1p0ck00YmVUckZKOGNTejRkYlA0amdRVUs1SUlwTjk3bVZPRzFrU1E3YzdFeEhpNFJsX1pjMWdjdUdWMnFPS2xtbWxucVVCVXVEUTQzZE1BYUlFWmNuakw4TTZxTm1URUsxczkyN0tnT3FR?oc=5",
+        "source": "Escape Collective",
+        "sourceUrl": "https://escapecollective.com"
       },
       {
         "title": "X2O Trofee Hofstade: Gerben Kuypers stuns with powerful late-race attack to secure solo victory in elite men's race",
@@ -388,41 +423,6 @@
         "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/leaked-police-report-sheds-light-on-tadej-pogacars-transgressions-while-setting-coll-de-rates-climbing-record/",
         "source": "Cyclingnews",
         "sourceUrl": ""
-      },
-      {
-        "title": "Stop High-Carb Fueling like Pros: 5 Trends That Will Shape Performance in 2027 - Outside Magazine",
-        "pubDate": "Tue, 22 Dec 2026 07:40:58 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYmd6MDZkY3BXbUV0N1FWZjYycjlwLWVybHJYR3NJQnFwMTFBNnZYY1ZYMlJRU2pjVHJEb19za0N2cmRLWkRLLVV3VVNfQzhyTGtnVW5EY2g2ZVQwOGRKTVVpd0JQSFQ1XzZaYWJhZVEydWFsOUc1Q0Zfc0VtNGpHWXYtd1JXbEFIbHhtM3pPd2x3bl9fUk1vYnlmZ3F1LTZidjFJRGFtelM?oc=5",
-        "source": "VELO",
-        "sourceUrl": "https://velo.outsideonline.com"
-      },
-      {
-        "title": "Why this? Why now? Leadville champ Melisa Rollins on jumping to the WorldTour - Escape Collective",
-        "pubDate": "Mon, 21 Dec 2026 22:41:35 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMWFya05ONWNBb1poQzJpT1NlTlhHR3FtR3hWc2tWVDNJOHNGdkpUX0txb1N3c1AyX2RyYU8tUlBvZWZiT2cwby1RQUwteTFPZncyOV9BYlB4Z0gwLUt4SVJVNHFhZEhxcWpQRUR5VVlrQjdaVW9SbUlTSERZUTJ0NFdUdUlhdW8zdUJSZ1RQdGhvUUFVVnJxLVlBOTNsbVlBWW1FZ0g2R28?oc=5",
-        "source": "Escape Collective",
-        "sourceUrl": "https://escapecollective.com"
-      },
-      {
-        "title": "'That's the biggest goal: to show Europe how good I actually can be' – Sam Welsford talks ditching Ineos for Jayco, his 2027 goals, and whether he'll ever return to track",
-        "pubDate": "Mon, 21 Dec 2026 22:34:40 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/training-camps/thats-the-biggest-goal-to-show-europe-how-good-i-actually-can-be-sam-welsford-talks-ditching-ineos-for-jayco-his-2027-goals-and-whether-hell-ever-return-to-track/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Nino Seixas was at a UAE camp again - Escape Collective",
-        "pubDate": "Mon, 21 Dec 2026 17:53:13 GMT",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12cTFYWWYxNFBMUF82N1RZeVpRQUxjdGJNYU1GTE1wY1RBam1SQ0pacnp5S1I0aVZxZHZxWndWZWp1a2hmNTRFYUpUa2o2UlJwYW5LNXJZWWVDdkMyajdrOEx4RUhYOUJCMHNNcy1yeXV2dw?oc=5",
-        "source": "Escape Collective",
-        "sourceUrl": "https://escapecollective.com"
-      },
-      {
-        "title": "Stan Dewulf's Lotto debut derailed by scooter crash - Escape Collective",
-        "pubDate": "Mon, 21 Dec 2026 17:53:12 GMT",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWFFiZXUtVEdnS0NiTnM0NDk1cy1SdDZWZTBDSXYyV3dVQTJjMUgwTGE5UHVqZVkzcEx2UjM5YVRzeS1rZUdjZkt3RU1KMEpnY1ByN0JScUVLS0czbmFUcFA0WXozUTVnblJQb2ZVc0NJNFROMVNSaGhwWmFuUFpPR3ZWZjJYUE0?oc=5",
-        "source": "Escape Collective",
-        "sourceUrl": "https://escapecollective.com"
       }
     ],
     "mtb": [
@@ -432,6 +432,34 @@
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd3hhVE4yR3BEQXo5aVR1Skw2UVluQ2pHbWdsU001QmdQc1JiRHhhZ0RyZlIxWjF3dmpPUjMzU3Zka3VFazRGclVvX28wU0tpeExvaFdZR081elh5clFvSU1RYi1EZS1mSDUzVVlVZmZEM3gxZnRNZ2JxeFRIbU9iZFQ4bHcwOEZmdXVKVFN4SkVSQQ?oc=5",
         "source": "Vital MTB",
         "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
+        "title": "Transition Spur V2 - Custom BCBR Build - Vital MTB",
+        "pubDate": "Fri, 25 Dec 2026 08:40:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNEVxQWhLbXdFQXpLVEdlTG1ZVmdubktUZl8tZWVqTjE1aTRGUW0zMUFCY2xfY2Y5N0xuMzFkSVJENV95UU5kM2c4LUNyeE43dTUtQ29YSUN5RkRLR2VQdzZIUEpTUEl2ampxbTNHUzl6LW0waWk5b1N6Y3dPRWUzUVJ4VVo?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
+        "title": "Video: Friday Fails Mega Compilation",
+        "pubDate": "Fri, 25 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/video-friday-fails-mega-compilation.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Sketchy Skinnies &amp; Janky Jumps: An Ode to Mountain Biking's Under-Appreciated Spots",
+        "pubDate": "Fri, 25 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/skinnies-and-jumps-find-your-spot-mountain-biking.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Top 10 Pinkbike Podcast Episodes of 2026",
+        "pubDate": "Fri, 25 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/top-10-pinkbike-podcast-episodes-of-2026.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
       },
       {
         "title": "Video Round Up: 15 MTB Christmas Edits",
@@ -487,6 +515,13 @@
         "title": "What Just 1 Second Can Mean at a World Cup Downhill - Vital MTB",
         "pubDate": "Thu, 24 Dec 2026 02:11:00 GMT",
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONW40aFNXSUNKV3lzMnJRRnVhQ1R0al9sd1NCa2VHaENfeU9FbVVJdUJYaERHTXB6NHYtek5kck1zRWhOMnhHTERVWXhwYnVEdkVoeHdxSmp2dHY3WTFtcDZMRG1Ba0pFTzFfblFya1ljck14RnYyWGVYX1pTLU04Vk1kZDkwMWxOMjEyZElJRzY?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
+        "title": "2026 MTB Tech Rumors and Innovation - Longer and Slacker - The Hub - Mountain Biking Forums / Message Boards - Vital MTB",
+        "pubDate": "Wed, 23 Dec 2026 19:42:21 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzT1ZLU2QtWmdBZWdpMk9Xblctc2wzNlBIcVhXUHpLVUh3MHFxOTBteXJIY0MxSUdzWEYtbncxdmpERFQ2VXZGWjZFeVpfWFF0?oc=5",
         "source": "Vital MTB",
         "sourceUrl": "https://www.vitalmtb.com"
       },
@@ -568,9 +603,9 @@
         "sourceUrl": ""
       },
       {
-        "title": "Nerding out on Brakes shall we? Not another tech deraliment - The Hub - Mountain Biking Forums / Message Boards - Vital MTB",
-        "pubDate": "Tue, 22 Dec 2026 10:44:08 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3dMQ044WlVFWnI3alB5UEZlM2oxRnRhemtNRXhIQ1UzNFZ3QkdqU0tNLVhHUG80LWJjTkFFR0pJYTdCYWJ4djZtbGktVmdPZ0M0aXNERlJmcU5BcE5PamtscTh6Umw2NW9feTRJeUQ3Q3VYVXZ5MGM3dVVCUEhNWW1TdGEzUG9mbWNMVW5CUW0zMzhLUEtDSjBUdlhxbmluWEE?oc=5",
+        "title": "Eddie Reynolds Frown Tour - Vital MTB",
+        "pubDate": "Tue, 22 Dec 2026 21:04:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sMjhvMUl5N2lBY01kOUR6NWk2dGtlQmNmUzFveHpXTzBhZWpMTV9kR1RtRGxDYXBVOUltZkVfbDh2LUtabmhiaHU5a3RxREZWT25wQWlqWWpPVzRYNWxDbnhuejJLbmFJUXg4YV9USzR5Ym9lcEFmbWpkT0NGQQ?oc=5",
         "source": "Vital MTB",
         "sourceUrl": "https://www.vitalmtb.com"
       },
@@ -582,25 +617,11 @@
         "sourceUrl": ""
       },
       {
-        "title": "21 New Mountain Bikes and eMTBs That May Tempt You in 2027",
-        "pubDate": "Tue, 22 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/22-new-bikes-and-ebikes-that-may-tempt-you-in-2027.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
-      },
-      {
-        "title": "2026 Pinkbike Awards: Suspension Product of the Year",
-        "pubDate": "Tue, 22 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/2026-pinkbike-awards-suspension-product-of-the-year.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
-      },
-      {
-        "title": "6 of the Best Online Deals This Week",
-        "pubDate": "Tue, 22 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/6-of-the-best-online-deals-this-week.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
+        "title": "UNpaved Vertigo ST - Vital MTB",
+        "pubDate": "Mon, 21 Dec 2026 17:28:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCZTBvaERYcXF3aXpESGxETDYwMDRlenBjcGE0Z0xFRThfUy1MZEdza2JJbFZ5RnRsb0YtangzX0VVenViQzM3NTFjRlhpTFhrdnFEMTVjcE1SeU5Id0M0OW1tcTRYVm5tS196YkhZSQ?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
       },
       {
         "title": "TRIFECTA | 3 pumptracks, 1 simple roadtrip - nielsbensink - Mountain Biking Videos - Vital MTB",
@@ -636,36 +657,29 @@
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVlJqOTFWVUFsTE9Ta0hxNTFiNlF3alZtcC03aE8zQ1lweE5wUE1JTTlVbWo3aHF5ZE9RQTJKNk4tZUZmRThNbmo3TTM3dkNZZ0V6WjNtczU3bmR4OXlLdHNBMVpBRFk5Nml5V2dkdFZIZVZNbDNkME9ONUdxTzhEUHM3ZXcwSV9VWHdFdg?oc=5",
         "source": "Vital MTB",
         "sourceUrl": "https://www.vitalmtb.com"
-      },
-      {
-        "title": "Brage Doing Crazy Brage Things! Norse Shore - sspomer - Mountain Biking Videos - Vital MTB",
-        "pubDate": "Fri, 18 Dec 2026 19:12:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT0xNWkdsUFBRQWFrQkRsZjRvY1lucm1LQy00bkpJQy1pTGU1TVUtNUo3QmZLMlIxbmhSTkxEcGY3U0toajVQRVFhYVFHSjFHMDFsaGRsd2pLY2FrVFBVRTFldDdQbXN5ck1zZGNsS09ZQUtEY2VlU2I1RXNWc0FqWUdZQWpLVEtJ?oc=5",
-        "source": "Vital MTB",
-        "sourceUrl": "https://www.vitalmtb.com"
-      },
-      {
-        "title": "Nukeproof Axess Racing Signs Kiwi Standout Addie Rutherfurd - Axessracingofficial - Mountain Biking Videos - Vital MTB",
-        "pubDate": "Fri, 18 Dec 2026 18:30:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUzBFQnhaRWFQM1BNUVN2c1ZnNHR0S2F6Yy1QeEtVQ2dfQmZGNk9XZVhxTl8wOGk0UlBWZVMtTUZpS1BmZ2x2eEV2QUM4c3N1NE1ub3pBNjY3Zi1vekhJbHl1eFh5bXNXUnZJTXd6Q183ZlRMbjhROTMwWWVCZXBDckVJcTVReTNEUkd4aHlIMjdNdV84eEowdTVZV2NUVGs?oc=5",
-        "source": "Vital MTB",
-        "sourceUrl": "https://www.vitalmtb.com"
-      },
-      {
-        "title": "Nukeproof Mega x Blake Samson 'Zimblake' Special Edition - Vital MTB",
-        "pubDate": "Fri, 18 Dec 2026 17:58:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObGJTRm5yQmVNWnJMclNndlZjdjgwMVpRV25mRE1tUHBnUmgwS1pxWEJKUEVUTnFyMDRqVDRRMi1xZjVnWHpUVXM3cVdmRnZ3TGNkUlFROEVIUFAwOGprQ09wQnJrTllXRHhscHB5VmprTGQ1OFVYZG9HcWV2S2o3WlJkMnpzVy1jcVQ1clY4MC1wcXFLWFRXaklGazBDUUE?oc=5",
-        "source": "Vital MTB",
-        "sourceUrl": "https://www.vitalmtb.com"
       }
     ],
     "cyclocross": [
       {
-        "title": "Results Superprestige Heusden-Zolder 2026 - Men Junior - Cyclocross24.com",
-        "pubDate": "Fri, 25 Dec 2026 12:39:40 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLbFJpWlRhM195a0lubzloU29SNXp0WGJZMXJ5NndvOXR1OFo5Ujd5cUVtWnVHbVN0YmR0NGJOWFo3aHRVVXoyb05ZUGs?oc=5",
-        "source": "Cyclocross24",
-        "sourceUrl": "https://cyclocross24.com"
+        "title": "Results Superprestige Heusden-Zolder 2026 - Wyseure extends cup lead; Van Alphen beats unlucky Puck Pieterse",
+        "pubDate": "Fri, 25 Dec 2026 16:09:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/results-superprestige-heusden-zolder-2026-wyseure-extends-cup-lead-van-alphen-beats-unlucky-puck-pieterse",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"Things just weren’t quite as sharp as they used to be\" - Quinten Hermans uses cyclocross to return to his best form",
+        "pubDate": "Fri, 25 Dec 2026 15:37:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/things-just-werent-quite-as-sharp-as-they-used-to-be-quinten-hermans-uses-cyclocross-to-return-to-his-best-form",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Superprestige Heusden-Zolder: Aniek van Alphen secures solo victory and overall series lead as Puck Pieterse navigates unlucky flat tire on return to cyclo-cross on Christmas Day",
+        "pubDate": "Fri, 25 Dec 2026 13:55:53 +0000",
+        "link": "https://www.cyclingnews.com/races/superprestige-heuseden-zolder-2026/elite-women/results/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
       },
       {
         "title": "\"Is there anything that can stop him if he stays like this?\" - Can anyone challenge Mathieu van der Poel this cyclocross winter?",
@@ -673,13 +687,6 @@
         "link": "https://cyclinguptodate.com/cyclocross/is-there-anything-that-can-stop-him-if-he-stays-like-this-can-anyone-challenge-mathieu-van-der-poel-this-cyclocross-winter",
         "source": "CyclingUpToDate",
         "sourceUrl": ""
-      },
-      {
-        "title": "Results Superprestige Heusden-Zolder 2026 - Women Junior - Cyclocross24.com",
-        "pubDate": "Thu, 24 Dec 2026 21:14:57 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9idGNicllpXzBUOFVfT01laklJc2lCaWVfMGZrMjFpSTk5OWp5SlRKZEJXOGpreS1sT3RpWWNIdFVNdWNENElIQTVXYTA?oc=5",
-        "source": "Cyclocross24",
-        "sourceUrl": "https://cyclocross24.com"
       },
       {
         "title": "Startlist and where to watch in USA and UK - Namur Cyclocross World Cup 2026 favourites",
@@ -836,20 +843,6 @@
         "sourceUrl": ""
       },
       {
-        "title": "Wout van Aert has found his rhythm right away in strong second in Koksijde - \"Usually I need a few races\"",
-        "pubDate": "Sun, 20 Dec 2026 17:14:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/wout-van-aert-has-found-his-rhythm-right-away-in-strong-second-in-koksijde-usually-i-need-a-few-races",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "\"I tried to take him with me\" – Mathieu van der Poel reveals Del Grosso dilemma in dominant Koksijde win",
-        "pubDate": "Sun, 20 Dec 2026 16:41:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/i-tried-to-take-him-with-me-mathieu-van-der-poel-went-solo-in-koksijde-but-tried-to-help-tibor-del-grosso",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
         "title": "World Cup Koksijde: Unstoppable Mathieu van der Poel solos to second win in two days as Wout van Aert fights back to strong second",
         "pubDate": "Sun, 20 Dec 2026 15:22:55 +0000",
         "link": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-koksijde-2026/elite-men/results/",
@@ -864,16 +857,16 @@
         "sourceUrl": ""
       },
       {
-        "title": "Results Koksijde Cyclocross World Cup 2026 elite women's race - Sara Casasola wins four in a row with dominant display",
-        "pubDate": "Sun, 20 Dec 2026 14:30:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/results-koksijde-cyclocross-world-cup-2026-elite-womens-race-sara-casasola-wins-four-in-a-row-with-dominant-display",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
         "title": "Results UCI World Cup Koksijde 2026 - Men U23 - Cyclocross24.com",
         "pubDate": "Sun, 20 Dec 2026 08:00:00 GMT",
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBuUXVLaFhIVkpmRjZGYWdWRENaTURUVmswWWJKRFJMRExodUlid0w3NHozVk1qS2ZLSnRvOUp3alFhZ0taeFZBZTRJd2s?oc=5",
+        "source": "Cyclocross24",
+        "sourceUrl": "https://cyclocross24.com"
+      },
+      {
+        "title": "History Cyclocross San Pietro in Gu - Men Elite - Cyclocross24.com",
+        "pubDate": "Sun, 20 Dec 2026 01:01:57 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFcGE3S094dkk5Rl9JSWxxbzIteWFmNlBqQ0N3QkV6ZnJHMFltQmRRTU9FVEc5MXMySU1BRjl5RlhfdnE2NlpYVldLelpDV2RUVGU0OENZVU5VMDRqam8zNXRuR2FyVHlRRkE?oc=5",
         "source": "Cyclocross24",
         "sourceUrl": "https://cyclocross24.com"
       },
@@ -953,20 +946,6 @@
         "link": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-antwerp-start-lists-antwerp-belgium-elite-women-elite-men?utm_source=rss&utm_medium=rss&utm_campaign=2026-uci-cyclocross-world-cup-antwerp-start-lists-antwerp-belgium-elite-women-elite-men",
         "source": "Cyclocross Magazine",
         "sourceUrl": ""
-      },
-      {
-        "title": "Mathieu van der Poel and Wout van Aert cyclo-cross return at the UCI Cyclo-cross World Cup on Saturday: How to watch on live streams or TV channels",
-        "pubDate": "Fri, 18 Dec 2026 17:00:00 +0000",
-        "link": "https://www.cyclingnews.com/cycling-culture/streaming/watch-mathieu-van-der-poel-and-wout-van-aerts-cyclo-cross-return-uci-cyclo-cross-world-cup-live-streams-tv-channels/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "History Cyclocross Saitama - Women Junior - Cyclocross24.com",
-        "pubDate": "Fri, 18 Dec 2026 16:31:01 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VWHI4M0VaVk55dDZNb2NPeXluSFhfWnU5Z21sMmRsTW5oTU9yQ3pnSEp0QlE1aWRvVUl5QzdJVEdWVl9JNndHZkFHZzZURWV6aGFkY3dQSjFwVUFQUVE?oc=5",
-        "source": "Cyclocross24",
-        "sourceUrl": "https://cyclocross24.com"
       }
     ],
     "gravel": [
