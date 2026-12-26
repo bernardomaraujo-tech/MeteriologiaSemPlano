@@ -1,13 +1,27 @@
 {
-  "updatedAt": "2026-12-26T18:07:20.367Z",
+  "updatedAt": "2026-12-26T21:53:24.429Z",
   "disciplines": {
     "road": [
+      {
+        "title": "Live rider data, safety tracking, and on-bike footage available for the first time at 2027 Santos Tour Down Under",
+        "pubDate": "Sat, 26 Dec 2026 18:17:35 +0000",
+        "link": "https://www.cyclingnews.com/pro-cycling/live-rider-data-safety-tracking-and-on-bike-footage-available-for-the-first-time-at-2027-santos-tour-down-under/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
       {
         "title": "‘It was just about surviving’ - Wout van Aert on his fifth place at Gavere Cyclo-cross World Cup",
         "pubDate": "Sat, 26 Dec 2026 17:12:42 +0000",
         "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/it-was-just-about-surviving-wout-van-aert-on-his-fifth-place-at-gavere-cyclo-cross-world-cup/",
         "source": "Cyclingnews",
         "sourceUrl": ""
+      },
+      {
+        "title": "Dumb sidequests I didn't get around to in 2026 - Escape Collective",
+        "pubDate": "Sat, 26 Dec 2026 16:41:24 GMT",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGYzU2RudS1yRW9RdktqTFE3WWwydTVTb1VlUHlEWUFhdUNweVVfWFJPd0hhMlduUFJhNFBCbVNBVnREeEdudzRTRmZ6OHpLSDFzQkVwekxzNU56dUMzOHJ1YU9UTXBzM3NZeFJYWU41RjNIZTFpTHNPNkJ4aTlCaQ?oc=5",
+        "source": "Escape Collective",
+        "sourceUrl": "https://escapecollective.com"
       },
       {
         "title": "Race for Paul Seixas could be decided within days as Decathlon fight to fend off UAE and Lease a Bike",
@@ -106,6 +120,13 @@
         "link": "https://cyclinguptodate.com/cycling/the-goal-remains-exactly-the-same-gianni-vermeersch-uses-cyclocross-ahead-of-flanders-victory-goals-with-evenepoel",
         "source": "CyclingUpToDate",
         "sourceUrl": ""
+      },
+      {
+        "title": "Spin Cycle: It's the 2026 re-rewind part 2! - Escape Collective",
+        "pubDate": "Sat, 26 Dec 2026 09:26:05 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42ejh5RUpSNUw4M1ZtVWx3RUtlQUxSWkdxc3VSc1ZMZ2JFZlFqa2J0SS1ZZU5DYTZ1S1BxVGZGODBtUE01eG9HZEZNZzQwOGdkSEk5MC1aOFlnTUpGM3Zwb0ppTTE1T2thVnkwZm5WUXZGbUVUS01mbXlB?oc=5",
+        "source": "Escape Collective",
+        "sourceUrl": "https://escapecollective.com"
       },
       {
         "title": "\"With such a major team, everything around him is amplified\" - Have Visma developed a new Grand Tour winner? Ivan Basso thinks so",
@@ -402,27 +423,6 @@
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ocHI2djBiYTNfQ0dqdjlNWDBMUWk1SWFQQmZnQTdiZFVmdF9oc29uVm9KTThlb09MYzlmYnBXNzlCZ2RfWG9LZl9rTl8ycklaR0hreURZeXBlWEJpSTJ6SE93RXBFRW8zNVZUMlQzcUVfUFdzanc?oc=5",
         "source": "Escape Collective",
         "sourceUrl": "https://escapecollective.com"
-      },
-      {
-        "title": "My Strava Year in Sport made me feel like I don't cycle enough, but that disappointment will spur me on to do more next year",
-        "pubDate": "Tue, 22 Dec 2026 14:44:47 +0000",
-        "link": "https://www.cyclingweekly.com/news/my-strava-year-in-sport-made-me-feel-like-i-dont-cycle-enough-but-that-disappointment-will-spur-me-on-to-do-more-next-year",
-        "source": "Cycling Weekly",
-        "sourceUrl": ""
-      },
-      {
-        "title": "X2O Trofee Hofstade: Lucinda Brand grabs first win in over a month after tight battle in the sand with Alvarado and Bakker",
-        "pubDate": "Tue, 22 Dec 2026 13:40:05 +0000",
-        "link": "https://www.cyclingnews.com/races/x2o-trofee-hofstade-plage-cross-2026/elite-women/results/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "New Details Emerge on Why Police Ticketed Tadej Pogačar During KOM Attempt - Outside Magazine",
-        "pubDate": "Tue, 22 Dec 2026 13:30:58 GMT",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV3NSN1VlWWJVZTBjUEJxUXFCTnR4WFV5Z0xDYkZicXlIcTR5WkN2cnBnTkdxdDhXRS1kREM4dVppSWNTNV9LcTdRMUlqZkotV2dfcDZRYk9uSlVjV2xEZS01TzFVczZZU05XTklXVW9WMUthajBiWEpOX1JKOVhia1c1c29lMFVZMkoyYlZvX0ljTnowcEs2Z2hTYw?oc=5",
-        "source": "VELO",
-        "sourceUrl": "https://velo.outsideonline.com"
       }
     ],
     "mtb": [
@@ -439,6 +439,13 @@
         "link": "https://www.pinkbike.com/news/video-road-tripping-to-3-velosolutions-bc-pump-tracks-in-trifecta-with-niels-bensink.html?trk=rss",
         "source": "Pinkbike",
         "sourceUrl": ""
+      },
+      {
+        "title": "Things you loved this year - 2026 - The Hub - Mountain Biking Forums / Message Boards - Vital MTB",
+        "pubDate": "Sat, 26 Dec 2026 04:21:22 GMT",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xdGNha1FVVFZJSlA1Ylg5cWVwVk5iSlB6WWs3N3ZjYkxQSUV3WnFzQTZMbXlBRGVPY1c1Y21PV1BiS2psSktiLUN0bHlxcGlFQnpNdGFhaHZoUmhORFo5eEg5QkRlQllYZjMxaTJRenNGQXFDRjRDdg?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
       },
       {
         "title": "Transition Spur V2 - Vital MTB",
@@ -607,13 +614,6 @@
         "link": "https://www.pinkbike.com/news/how-much-does-a-world-cup-journalist-earn.html?trk=rss",
         "source": "Pinkbike",
         "sourceUrl": ""
-      },
-      {
-        "title": "Nerding out on Brakes shall we? Not another tech deraliment - The Hub - Mountain Biking Forums / Message Boards - Vital MTB",
-        "pubDate": "Wed, 23 Dec 2026 07:44:10 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3dMQ044WlVFWnI3alB5UEZlM2oxRnRhemtNRXhIQ1UzNFZ3QkdqU0tNLVhHUG80LWJjTkFFR0pJYTdCYWJ4djZtbGktVmdPZ0M0aXNERlJmcU5BcE5PamtscTh6Umw2NW9feTRJeUQ3Q3VYVXZ5MGM3dVVCUEhNWW1TdGEzUG9mbWNMVW5CUW0zMzhLUEtDSjBUdlhxbmluWEE?oc=5",
-        "source": "Vital MTB",
-        "sourceUrl": "https://www.vitalmtb.com"
       },
       {
         "title": "Eddie Reynolds Frown Tour - Vital MTB",
@@ -793,6 +793,13 @@
         "sourceUrl": ""
       },
       {
+        "title": "Results Superprestige Heusden-Zolder 2026 - Women Junior - Cyclocross24.com",
+        "pubDate": "Thu, 24 Dec 2026 21:14:57 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9idGNicllpXzBUOFVfT01laklJc2lCaWVfMGZrMjFpSTk5OWp5SlRKZEJXOGpreS1sT3RpWWNIdFVNdWNENElIQTVXYTA?oc=5",
+        "source": "Cyclocross24",
+        "sourceUrl": "https://cyclocross24.com"
+      },
+      {
         "title": "Startlist and where to watch in USA and UK - Namur Cyclocross World Cup 2026 favourites",
         "pubDate": "Thu, 24 Dec 2026 17:30:00 +0100",
         "link": "https://cyclinguptodate.com/cycling/startlist-and-where-to-watch-in-usa-and-uk-namur-cyclocross-world-cup-2026-favourites",
@@ -938,13 +945,6 @@
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44Wkt5S0NJa2NoSWd4dWNsc1hFdTAxNFNuWkJPd0dyV1JDNWR3ajN3MV80ZGVWYzUyVHhBdUZFcVkwVnNCU0V3dk5YbGFYQkVNWElYVk1QMkgxb3VVeW51VHROLUc?oc=5",
         "source": "UCI",
         "sourceUrl": "https://www.uci.org"
-      },
-      {
-        "title": "Belgian cyclo-cross champion Marion Norbert Riberolle sidelined again with 'cardiac arrhythmia'",
-        "pubDate": "Sat, 19 Dec 2026 18:09:25 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/womens-cycling/belgian-cyclo-cross-champion-marion-norbert-riberolle-sidelined-again-with-cardiac-arrhythmia/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
       }
     ],
     "gravel": [
