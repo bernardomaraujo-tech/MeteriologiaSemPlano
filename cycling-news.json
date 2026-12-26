@@ -1,7 +1,77 @@
 {
-  "updatedAt": "2026-12-26T13:10:48.782Z",
+  "updatedAt": "2026-12-26T18:07:20.367Z",
   "disciplines": {
     "road": [
+      {
+        "title": "‘It was just about surviving’ - Wout van Aert on his fifth place at Gavere Cyclo-cross World Cup",
+        "pubDate": "Sat, 26 Dec 2026 17:12:42 +0000",
+        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/it-was-just-about-surviving-wout-van-aert-on-his-fifth-place-at-gavere-cyclo-cross-world-cup/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Race for Paul Seixas could be decided within days as Decathlon fight to fend off UAE and Lease a Bike",
+        "pubDate": "Sat, 26 Dec 2026 17:37:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/race-for-paul-seixas-could-be-decided-within-days-as-decathlon-fight-to-fend-off-uae-and-lease-a-bike",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"He was better on a lot of sections\" - Mathieu van der Poel leans on experience to survive Thibau Nys' onslaught in Boxing Day thriller",
+        "pubDate": "Sat, 26 Dec 2026 17:03:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/he-was-better-on-a-lot-of-sections-mathieu-van-der-poel-leans-on-experience-to-survive-thibau-nys-onslaught-in-boxing-day-thriller",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"I took a bit of a gamble\" - Thibau Nys' risk doesn't pay off as European champion pushes Mathieu van der Poel all the way in Boxing Day belter",
+        "pubDate": "Sat, 26 Dec 2026 16:48:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/i-took-a-bit-of-a-gamble-thibau-nys-risk-doesnt-pay-off-as-european-champion-pushes-mathieu-van-der-poel-all-the-way-in-boxing-day-belter",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "World Cup Gavere: Mathieu van der Poel drops Thibau Nys in thrilling final lap battle to keep winning streak alive",
+        "pubDate": "Sat, 26 Dec 2026 15:31:23 +0000",
+        "link": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-gavere-2026/elite-men/results/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"It was a matter of survival\" - Wout van Aert fades to 5th after threatening to gatecrash Van der Poel and Nys' Boxing Day thriller",
+        "pubDate": "Sat, 26 Dec 2026 16:31:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/it-was-a-matter-of-survival-wout-van-aert-fades-to-5th-after-threatening-to-gatecrash-van-der-poel-and-nys-boxing-day-thriller",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "From \"far too strong\" to \"there's nothing you can do\" - Sara Casasola reaches Van der Poel levels of dominance as rivals fight for second in Gavere",
+        "pubDate": "Sat, 26 Dec 2026 15:18:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/from-far-too-strong-to-theres-nothing-you-can-do-sara-casasola-reaches-van-der-poel-levels-of-dominance-as-rivals-fight-for-second-in-gavere",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "World Cup Gavere: Another cyclo-cross masterclass nets Sara Casasola fifth straight victory, increases series overall lead",
+        "pubDate": "Sat, 26 Dec 2026 13:56:51 +0000",
+        "link": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-gavere-2026/elite-women/results/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"I don't usually trust what he says before the start\" - Wout van Aert wary of Van der Poel's mind games as world champion predicts cagey Boxing Day showdown in Gavere",
+        "pubDate": "Sat, 26 Dec 2026 14:56:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/i-dont-usually-trust-what-he-says-before-the-start-wout-van-aert-wary-of-van-der-poels-mind-games-as-world-champion-predicts-cagey-boxing-day-showdown-in-gavere",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Results Gavere Cyclocross World Cup 2026 - Sara Casasola delivers Boxing Day masterclass as Zoe Backstedt wins thrilling duel for 2nd against Lucinda Brand",
+        "pubDate": "Sat, 26 Dec 2026 14:38:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/results-gavere-cyclocross-world-cup-2026-sara-casasola-delivers-boxing-day-masterclass-as-zoe-backstedt-wins-thrilling-duel-for-2nd-against-lucinda-brand",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
       {
         "title": "\"Van der Poel’s victory was, in part, thanks to us\" - Paris victory at the Tour de France had a hand from Caja Rural",
         "pubDate": "Sat, 26 Dec 2026 13:31:00 +0100",
@@ -17,9 +87,9 @@
         "sourceUrl": ""
       },
       {
-        "title": "LIVE - Gavere World Cup 2026: Van der Poel vs Van Aert and Nys, Brand challenges in-form Casasola",
+        "title": "Results Gavere Cyclocross World Cup 2026 - Mathieu van der Poel survives crash and Thibau Nys onslaught to make it 27 wins in a row",
         "pubDate": "Sat, 26 Dec 2026 12:31:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/live-gavere-world-cup-2026-van-der-poel-vs-van-aert-and-nys-brand-challenges-in-form-casasola",
+        "link": "https://cyclinguptodate.com/cyclocross/results-gavere-cyclocross-world-cup-2026-mathieu-van-der-poel-survives-crash-and-thibau-nys-onslaught-to-make-it-27-wins-in-a-row",
         "source": "CyclingUpToDate",
         "sourceUrl": ""
       },
@@ -115,34 +185,6 @@
         "sourceUrl": ""
       },
       {
-        "title": "\"When children come along, I want to be home\" - Remco Evenepoel's deliberate choice on not becoming a parent yet",
-        "pubDate": "Fri, 25 Dec 2026 12:11:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/when-children-come-along-i-want-to-be-home-remco-evenepoels-deliberate-choice-on-not-becoming-a-parent-yet",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Tony Rominger: Four Grand Tour victories, two Hour Records and the one dream he never fulfilled",
-        "pubDate": "Fri, 25 Dec 2026 11:09:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/tony-rominger-four-grand-tour-victories-two-hour-records-and-the-one-dream-he-never-fulfilled",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Tadej Pogacar raced a 'wheelbarrow' neutral bike at Paris-Roubaix - Shimano explains how they cover for most riders",
-        "pubDate": "Fri, 25 Dec 2026 10:39:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/tadej-pogacar-raced-a-wheelbarrow-neutral-bike-at-paris-roubaix-shimano-explains-how-they-cover-for-most-riders",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "\"I feel like I have no limitations now\" - Lingering injuries no longer bothering Isaac del Toro into 2027",
-        "pubDate": "Fri, 25 Dec 2026 10:04:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/i-feel-like-i-have-no-limitations-now-lingering-injuries-no-longer-bothering-isaac-del-toro-into-2027",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
         "title": "The best photos of 2026 – The Cyclingnews team select the images that defined this season",
         "pubDate": "Fri, 25 Dec 2026 08:00:00 +0000",
         "link": "https://www.cyclingnews.com/pro-cycling/the-best-photos-of-2026-the-cyclingnews-team-select-the-images-that-defined-this-season/",
@@ -164,31 +206,10 @@
         "sourceUrl": ""
       },
       {
-        "title": "\"Is there anything that can stop him if he stays like this?\" - Can anyone challenge Mathieu van der Poel this cyclocross winter?",
-        "pubDate": "Fri, 25 Dec 2026 06:00:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/is-there-anything-that-can-stop-him-if-he-stays-like-this-can-anyone-challenge-mathieu-van-der-poel-this-cyclocross-winter",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
         "title": "'Fin wasn’t just an incredibly talented cyclist; he was also a really good friend' - 19-year-old Rory Gravelle named first recipient of scholarship to honour Finlay Tarling",
         "pubDate": "Thu, 24 Dec 2026 18:22:43 +0000",
         "link": "https://www.cyclingnews.com/pro-cycling/emerging-talents/fin-wasnt-just-an-incredibly-talented-cyclist-he-was-also-a-really-good-friend-19-year-old-rory-gravelle-named-first-recipient-of-scholarship-to-honour-finlay-tarling/",
         "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Startlist and where to watch in USA and UK - Namur Cyclocross World Cup 2026 favourites",
-        "pubDate": "Thu, 24 Dec 2026 17:30:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/startlist-and-where-to-watch-in-usa-and-uk-namur-cyclocross-world-cup-2026-favourites",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Startlist and where to watch in USA and UK - Gavere Cyclocross World Cup 2026 favourites",
-        "pubDate": "Thu, 24 Dec 2026 17:19:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/startlist-and-where-to-watch-in-usa-and-uk-gavere-cyclocross-world-cup-2026-favourites",
-        "source": "CyclingUpToDate",
         "sourceUrl": ""
       },
       {
@@ -402,34 +423,34 @@
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV3NSN1VlWWJVZTBjUEJxUXFCTnR4WFV5Z0xDYkZicXlIcTR5WkN2cnBnTkdxdDhXRS1kREM4dVppSWNTNV9LcTdRMUlqZkotV2dfcDZRYk9uSlVjV2xEZS01TzFVczZZU05XTklXVW9WMUthajBiWEpOX1JKOVhia1c1c29lMFVZMkoyYlZvX0ljTnowcEs2Z2hTYw?oc=5",
         "source": "VELO",
         "sourceUrl": "https://velo.outsideonline.com"
-      },
-      {
-        "title": "Gravel cycling was handed a blank sheet of paper and copied road racing's homework – Here's how I'd fix it before it's too late",
-        "pubDate": "Tue, 22 Dec 2026 12:43:13 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/racing/gravel-cycling-was-handed-a-blank-sheet-of-paper-and-copied-road-racings-homework-heres-how-id-fix-it-before-its-too-late/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "'I am heartbroken' – Irish Olympic cyclist has medals stolen from car",
-        "pubDate": "Tue, 22 Dec 2026 12:28:17 +0000",
-        "link": "https://www.cyclingweekly.com/news/i-am-heartbroken-irish-olympic-cyclist-has-medals-stolen-from-car",
-        "source": "Cycling Weekly",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Leaked police report sheds light on Tadej Pogačar's transgressions while setting Coll de Rates climbing record",
-        "pubDate": "Tue, 22 Dec 2026 11:27:42 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/leaked-police-report-sheds-light-on-tadej-pogacars-transgressions-while-setting-coll-de-rates-climbing-record/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
       }
     ],
     "mtb": [
       {
+        "title": "Top 15 Pinkbike Stories of 2026 - Booby-Trapped Trails, The Most Compliant Handlebars, Triangle Bike Wheels &amp; More",
+        "pubDate": "Sat, 26 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/top-15-pinkbike-stories-of-2026-booby-trapped-trails-the-most-compliant-handlebars-triangle-bike-wheels-and-more.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Video: Road Tripping to 3 of Velosolutions' BC Pump Tracks in 'Trifecta' with Niels Bensink",
+        "pubDate": "Sat, 26 Dec 2026 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/video-road-tripping-to-3-velosolutions-bc-pump-tracks-in-trifecta-with-niels-bensink.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
+      {
         "title": "Transition Spur V2 - Vital MTB",
         "pubDate": "Fri, 25 Dec 2026 08:47:00 GMT",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd3hhVE4yR3BEQXo5aVR1Skw2UVluQ2pHbWdsU001QmdQc1JiRHhhZ0RyZlIxWjF3dmpPUjMzU3Zka3VFazRGclVvX28wU0tpeExvaFdZR081elh5clFvSU1RYi1EZS1mSDUzVVlVZmZEM3gxZnRNZ2JxeFRIbU9iZFQ4bHcwOEZmdXVKVFN4SkVSQQ?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
+        "title": "Transition Spur V2 - Custom BCBR Build - Vital MTB",
+        "pubDate": "Fri, 25 Dec 2026 08:40:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNEVxQWhLbXdFQXpLVEdlTG1ZVmdubktUZl8tZWVqTjE1aTRGUW0zMUFCY2xfY2Y5N0xuMzFkSVJENV95UU5kM2c4LUNyeE43dTUtQ29YSUN5RkRLR2VQdzZIUEpTUEl2ampxbTNHUzl6LW0waWk5b1N6Y3dPRWUzUVJ4VVo?oc=5",
         "source": "Vital MTB",
         "sourceUrl": "https://www.vitalmtb.com"
       },
@@ -502,14 +523,6 @@
         "link": "https://www.pinkbike.com/news/video-what-could-go-wrong-ft-dillon-butcher.html?trk=rss",
         "source": "Pinkbike",
         "sourceUrl": ""
-      },
-      {
-        "title": "Racing Rumours: A Complete Timeline of 2026 MTB Team Moves - Pinkbike",
-        "pubDate": "Thu, 24 Dec 2026 08:00:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2ZtQ2FwTGlIZ2J4UWRzczB4bGwwVFNpNVJYbjBoS2lsc0s4V0V5WnczSTZlNmlrcjRKaFBuYUpYaHdoNzRzU1RILXFUWjdMRGd5aXRoMElTbUN0bHoxaGphR2dfQVNOQ2gyOE44YkNybGNCOW5vMENBcGJETWVMb3k1ajZzU0s3Z0FKa1VXbWp1ekF3bk9z?oc=5",
-        "source": "Pinkbike",
-        "sourceUrl": "https://www.pinkbike.com",
-        "type": "transfers"
       },
       {
         "title": "2026 MTB Tech Rumors and Innovation - Longer and Slacker - The Hub - Mountain Biking Forums / Message Boards - Vital MTB",
@@ -596,13 +609,6 @@
         "sourceUrl": ""
       },
       {
-        "title": "Video: Remy Metailler Attempts 'Salvation', A Legendary North Shore Trail",
-        "pubDate": "Wed, 23 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/video-remy-metailler-attempts-north-shore-legendary-trail-salvation.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
-      },
-      {
         "title": "Nerding out on Brakes shall we? Not another tech deraliment - The Hub - Mountain Biking Forums / Message Boards - Vital MTB",
         "pubDate": "Wed, 23 Dec 2026 07:44:10 GMT",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3dMQ044WlVFWnI3alB5UEZlM2oxRnRhemtNRXhIQ1UzNFZ3QkdqU0tNLVhHUG80LWJjTkFFR0pJYTdCYWJ4djZtbGktVmdPZ0M0aXNERlJmcU5BcE5PamtscTh6Umw2NW9feTRJeUQ3Q3VYVXZ5MGM3dVVCUEhNWW1TdGEzUG9mbWNMVW5CUW0zMzhLUEtDSjBUdlhxbmluWEE?oc=5",
@@ -624,13 +630,6 @@
         "sourceUrl": "https://www.vitalmtb.com"
       },
       {
-        "title": "Stop High-Carb Fueling like Pros: 5 Trends That Will Shape Performance in 2027",
-        "pubDate": "Tue, 22 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/stop-high-carb-fueling-like-pros-5-trends-that-will-shape-performance-in-2027.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
-      },
-      {
         "title": "UNpaved Vertigo ST - Vital MTB",
         "pubDate": "Mon, 21 Dec 2026 17:28:00 GMT",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCZTBvaERYcXF3aXpESGxETDYwMDRlenBjcGE0Z0xFRThfUy1MZEdza2JJbFZ5RnRsb0YtangzX0VVenViQzM3NTFjRlhpTFhrdnFEMTVjcE1SeU5Id0M0OW1tcTRYVm5tS196YkhZSQ?oc=5",
@@ -650,20 +649,90 @@
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMd3g4MC1OZVY5bXdUMDhWN1ZrTmVtWUxGM2w2OUxxcHBJeGpDdnVfaUJGOU4wN2syMWdLYjQ1eHJhUFdnTVJjckhOT2hiUTROcFFfYTlGM0ZZeGptckVlZW8taTVUckdneERFOHhzanM3Snl3U1AxQWMwUQ?oc=5",
         "source": "Vital MTB",
         "sourceUrl": "https://www.vitalmtb.com"
-      },
-      {
-        "title": "Japanese MTB ASMR - iceman2058 - Mountain Biking Videos - Vital MTB",
-        "pubDate": "Sat, 19 Dec 2026 15:11:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iUmNkWFM4SzQ1Ty10Z3JzNGdscDRRQ3NkcVJLb21oZTNBUWZpcGVLV1VlUlJtbVVkdlY3U3Nhc1o0aElNaGtRaXp2aWNmamhDOXlRd2hDSEVSWXlaN3IwT0RqNU9WRGc?oc=5",
-        "source": "Vital MTB",
-        "sourceUrl": "https://www.vitalmtb.com"
       }
     ],
     "cyclocross": [
       {
-        "title": "LIVE - Gavere World Cup 2026: Van der Poel vs Van Aert and Nys, Brand challenges in-form Casasola",
+        "title": "‘It was just about surviving’ - Wout van Aert on his fifth place at Gavere Cyclo-cross World Cup",
+        "pubDate": "Sat, 26 Dec 2026 17:12:42 +0000",
+        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/it-was-just-about-surviving-wout-van-aert-on-his-fifth-place-at-gavere-cyclo-cross-world-cup/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "2026 UCI Cyclocross World Cup Gavere Results – Gavere, Belgium – Elite Men",
+        "pubDate": "Sat, 26 Dec 2026 16:13:00 +0000",
+        "link": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-gavere-results-elite-men?utm_source=rss&utm_medium=rss&utm_campaign=2026-uci-cyclocross-world-cup-gavere-results-elite-men",
+        "source": "Cyclocross Magazine",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"He was better on a lot of sections\" - Mathieu van der Poel leans on experience to survive Thibau Nys' onslaught in Boxing Day thriller",
+        "pubDate": "Sat, 26 Dec 2026 17:03:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/he-was-better-on-a-lot-of-sections-mathieu-van-der-poel-leans-on-experience-to-survive-thibau-nys-onslaught-in-boxing-day-thriller",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"I took a bit of a gamble\" - Thibau Nys' risk doesn't pay off as European champion pushes Mathieu van der Poel all the way in Boxing Day belter",
+        "pubDate": "Sat, 26 Dec 2026 16:48:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/i-took-a-bit-of-a-gamble-thibau-nys-risk-doesnt-pay-off-as-european-champion-pushes-mathieu-van-der-poel-all-the-way-in-boxing-day-belter",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "World Cup Gavere: Mathieu van der Poel drops Thibau Nys in thrilling final lap battle to keep winning streak alive",
+        "pubDate": "Sat, 26 Dec 2026 15:31:23 +0000",
+        "link": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-gavere-2026/elite-men/results/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"It was a matter of survival\" - Wout van Aert fades to 5th after threatening to gatecrash Van der Poel and Nys' Boxing Day thriller",
+        "pubDate": "Sat, 26 Dec 2026 16:31:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/it-was-a-matter-of-survival-wout-van-aert-fades-to-5th-after-threatening-to-gatecrash-van-der-poel-and-nys-boxing-day-thriller",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "2026 UCI Cyclocross World Cup Gavere Results – Gavere, Belgium – Elite Women",
+        "pubDate": "Sat, 26 Dec 2026 15:16:48 +0000",
+        "link": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-gavere-results-elite-women?utm_source=rss&utm_medium=rss&utm_campaign=2026-uci-cyclocross-world-cup-gavere-results-elite-women",
+        "source": "Cyclocross Magazine",
+        "sourceUrl": ""
+      },
+      {
+        "title": "From \"far too strong\" to \"there's nothing you can do\" - Sara Casasola reaches Van der Poel levels of dominance as rivals fight for second in Gavere",
+        "pubDate": "Sat, 26 Dec 2026 15:18:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/from-far-too-strong-to-theres-nothing-you-can-do-sara-casasola-reaches-van-der-poel-levels-of-dominance-as-rivals-fight-for-second-in-gavere",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "World Cup Gavere: Another cyclo-cross masterclass nets Sara Casasola fifth straight victory, increases series overall lead",
+        "pubDate": "Sat, 26 Dec 2026 13:56:51 +0000",
+        "link": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-gavere-2026/elite-women/results/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"I don't usually trust what he says before the start\" - Wout van Aert wary of Van der Poel's mind games as world champion predicts cagey Boxing Day showdown in Gavere",
+        "pubDate": "Sat, 26 Dec 2026 14:56:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/i-dont-usually-trust-what-he-says-before-the-start-wout-van-aert-wary-of-van-der-poels-mind-games-as-world-champion-predicts-cagey-boxing-day-showdown-in-gavere",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Results Gavere Cyclocross World Cup 2026 - Sara Casasola delivers Boxing Day masterclass as Zoe Backstedt wins thrilling duel for 2nd against Lucinda Brand",
+        "pubDate": "Sat, 26 Dec 2026 14:38:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/results-gavere-cyclocross-world-cup-2026-sara-casasola-delivers-boxing-day-masterclass-as-zoe-backstedt-wins-thrilling-duel-for-2nd-against-lucinda-brand",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Results Gavere Cyclocross World Cup 2026 - Mathieu van der Poel survives crash and Thibau Nys onslaught to make it 27 wins in a row",
         "pubDate": "Sat, 26 Dec 2026 12:31:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/live-gavere-world-cup-2026-van-der-poel-vs-van-aert-and-nys-brand-challenges-in-form-casasola",
+        "link": "https://cyclinguptodate.com/cyclocross/results-gavere-cyclocross-world-cup-2026-mathieu-van-der-poel-survives-crash-and-thibau-nys-onslaught-to-make-it-27-wins-in-a-row",
         "source": "CyclingUpToDate",
         "sourceUrl": ""
       },
@@ -672,6 +741,27 @@
         "pubDate": "Sat, 26 Dec 2026 11:03:00 +0100",
         "link": "https://cyclinguptodate.com/cycling/the-goal-remains-exactly-the-same-gianni-vermeersch-uses-cyclocross-ahead-of-flanders-victory-goals-with-evenepoel",
         "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "2026 UCI Cyclocross World Cup Gavere Start List – Gavere, Belgium – Elite Men",
+        "pubDate": "Fri, 25 Dec 2026 20:00:31 +0000",
+        "link": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-gavere-start-list-gavere-belgium-elite-men?utm_source=rss&utm_medium=rss&utm_campaign=2026-uci-cyclocross-world-cup-gavere-start-list-gavere-belgium-elite-men",
+        "source": "Cyclocross Magazine",
+        "sourceUrl": ""
+      },
+      {
+        "title": "2026 UCI Cyclocross World Cup Gavere Start List – Gavere, Belgium – Elite Women",
+        "pubDate": "Fri, 25 Dec 2026 20:00:18 +0000",
+        "link": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-gavere-start-list-gavere-belgium-elite-women?utm_source=rss&utm_medium=rss&utm_campaign=2026-uci-cyclocross-world-cup-gavere-start-list-gavere-belgium-elite-women",
+        "source": "Cyclocross Magazine",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Telenet Superprestige 2026 Heusden-Zolder Cyclocross Results – Heusden-Zolder, Belgium – Elite Women, Elite Men, Junior Women, Junior Men",
+        "pubDate": "Fri, 25 Dec 2026 16:18:16 +0000",
+        "link": "https://www.cxmagazine.com/telenet-superprestige-2026-heusden-zolder-cyclocross-results?utm_source=rss&utm_medium=rss&utm_campaign=telenet-superprestige-2026-heusden-zolder-cyclocross-results",
+        "source": "Cyclocross Magazine",
         "sourceUrl": ""
       },
       {
@@ -738,6 +828,13 @@
         "sourceUrl": ""
       },
       {
+        "title": "X2O Badkamers Trofee 2026 Azencross Loenhout Cyclocross Results: Elite Men, Elite Women, Men U23 and Men Junior",
+        "pubDate": "Wed, 23 Dec 2026 16:27:24 +0000",
+        "link": "https://www.cxmagazine.com/2026-x2o-badkamers-trofee-azencross-loenhout-cyclocross-results-elite-men-elite-women-men-u23-men-junior?utm_source=rss&utm_medium=rss&utm_campaign=2026-x2o-badkamers-trofee-azencross-loenhout-cyclocross-results-elite-men-elite-women-men-u23-men-junior",
+        "source": "Cyclocross Magazine",
+        "sourceUrl": ""
+      },
+      {
         "title": "\"I had been caught in a downward spiral\" - Joris Nieuwenhuis goes from questioning his career to comeback victory",
         "pubDate": "Wed, 23 Dec 2026 16:53:00 +0100",
         "link": "https://cyclinguptodate.com/cyclocross/i-had-been-caught-in-a-downward-spiral-joris-nieuwenhuis-goes-from-questioning-his-career-to-comeback-victory",
@@ -794,52 +891,10 @@
         "sourceUrl": ""
       },
       {
-        "title": "Eight world titles and almost three years unbeaten - Is Mathieu van der Poel in cyclocross the most dominant cyclist of all time in any discipline?",
-        "pubDate": "Tue, 22 Dec 2026 06:00:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/eight-world-titles-and-almost-three-years-unbeaten-is-mathieu-van-der-poel-in-cyclocross-the-most-dominant-cyclist-of-all-time-in-any-discipline",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "\"Wout simply has a huge desire to race cyclocross\" - Belgian coach eases World Championship grid concerns as Van Aert expands winter calendar",
-        "pubDate": "Mon, 21 Dec 2026 17:07:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/wout-simply-has-a-huge-desire-to-race-cyclocross-belgian-coach-eases-world-championship-grid-concerns-as-van-aert-expands-winter-calendar",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "\"The reality will hit hard\" - Wout van Aert warned his second-row start could play into Mathieu van der Poel's hands in Gavere",
-        "pubDate": "Mon, 21 Dec 2026 15:07:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/the-reality-will-hit-hard-wout-van-aert-warned-his-second-row-start-could-play-into-mathieu-van-der-poels-hands-in-gavere",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
         "title": "Wout van Aert adds an extra Cyclo-cross World Cup to his calendar – and it's one that Mathieu van der Poel isn't racing",
         "pubDate": "Mon, 21 Dec 2026 13:22:07 +0000",
         "link": "https://www.cyclingnews.com/pro-cycling/racing/wout-van-aert-adds-an-extra-cyclo-cross-world-cup-to-his-calendar-and-its-one-that-mathieu-van-der-poel-isnt-racing/",
         "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Wout van Aert makes smart cyclocross calendar change with Mathieu van der Poel absent in Namur",
-        "pubDate": "Mon, 21 Dec 2026 13:15:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/wout-van-aert-makes-smart-cyclocross-calendar-change-with-mathieu-van-der-poel-absent-in-namur",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
-        "title": "2026 UCI Cyclocross World Cup Koksijde Results – Koksijde, Belgium – Elite Men",
-        "pubDate": "Sun, 20 Dec 2026 17:23:28 +0000",
-        "link": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-koksijde-results-koksijde-belgium-elite-men?utm_source=rss&utm_medium=rss&utm_campaign=2026-uci-cyclocross-world-cup-koksijde-results-koksijde-belgium-elite-men",
-        "source": "Cyclocross Magazine",
-        "sourceUrl": ""
-      },
-      {
-        "title": "2026 UCI Cyclocross World Cup Koksijde Results – Koksijde, Belgium – Elite Women",
-        "pubDate": "Sun, 20 Dec 2026 17:23:03 +0000",
-        "link": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-koksijde-results-koksijde-belgium-elite-women?utm_source=rss&utm_medium=rss&utm_campaign=2026-uci-cyclocross-world-cup-koksijde-results-koksijde-belgium-elite-women",
-        "source": "Cyclocross Magazine",
         "sourceUrl": ""
       },
       {
@@ -857,6 +912,13 @@
         "sourceUrl": ""
       },
       {
+        "title": "Results UCI World Cup Koksijde 2026 - Men Elite - Cyclocross24.com",
+        "pubDate": "Sun, 20 Dec 2026 08:00:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wTkZjcGprS3NrUzlYSl81aWdHeUc2YkNWTnBVTTd5Y2dWcDNoa2c3Vmt2amFXUXFOZWxTa0h4M3pWd1BNQWxBVW1BUlA?oc=5",
+        "source": "Cyclocross24",
+        "sourceUrl": "https://cyclocross24.com"
+      },
+      {
         "title": "Results UCI World Cup Koksijde 2026 - Men U23 - Cyclocross24.com",
         "pubDate": "Sun, 20 Dec 2026 08:00:00 GMT",
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBuUXVLaFhIVkpmRjZGYWdWRENaTURUVmswWWJKRFJMRExodUlid0w3NHozVk1qS2ZLSnRvOUp3alFhZ0taeFZBZTRJd2s?oc=5",
@@ -864,9 +926,9 @@
         "sourceUrl": "https://cyclocross24.com"
       },
       {
-        "title": "Results UCI World Cup Koksijde 2026 - Men Elite - Cyclocross24.com",
+        "title": "Results UCI World Cup Koksijde 2026 - Women Elite - Cyclocross24.com",
         "pubDate": "Sun, 20 Dec 2026 08:00:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wTkZjcGprS3NrUzlYSl81aWdHeUc2YkNWTnBVTTd5Y2dWcDNoa2c3Vmt2amFXUXFOZWxTa0h4M3pWd1BNQWxBVW1BUlA?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YdUE5bmJUQ1JnMHNYZ0xodEFLY1c3LUJMQkNkMFJnSjlZY011bFp2TVVScXNpeDBLdUhEMU1IZXE2dVdpX0dreC04UXI?oc=5",
         "source": "Cyclocross24",
         "sourceUrl": "https://cyclocross24.com"
       },
@@ -881,41 +943,6 @@
         "title": "Belgian cyclo-cross champion Marion Norbert Riberolle sidelined again with 'cardiac arrhythmia'",
         "pubDate": "Sat, 19 Dec 2026 18:09:25 +0000",
         "link": "https://www.cyclingnews.com/pro-cycling/womens-cycling/belgian-cyclo-cross-champion-marion-norbert-riberolle-sidelined-again-with-cardiac-arrhythmia/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "'Beyond my expectations' – Wout van Aert takes third on cyclo-cross return at Antwerp World Cup",
-        "pubDate": "Sat, 19 Dec 2026 16:52:19 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/beyond-my-expectations-wout-van-aert-takes-third-on-cyclo-cross-return-at-antwerp-world-cup/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "2026 UCI Cyclocross World Cup Antwerp Results – Antwerp, Belgium – Elite Men",
-        "pubDate": "Sat, 19 Dec 2026 16:08:58 +0000",
-        "link": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-antwerp-results-antwerp-belgium-elite-men?utm_source=rss&utm_medium=rss&utm_campaign=2026-uci-cyclocross-world-cup-antwerp-results-antwerp-belgium-elite-men",
-        "source": "Cyclocross Magazine",
-        "sourceUrl": ""
-      },
-      {
-        "title": "World Cup Antwerp: Mathieu van der Poel takes dominant solo win as Wout van Aert surges from fifth-row start to finish third",
-        "pubDate": "Sat, 19 Dec 2026 15:27:58 +0000",
-        "link": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-antwerpen-2026/elite-men/results/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "2026 UCI Cyclocross World Cup Antwerp Results – A Thriller – Antwerp, Belgium – Elite Women",
-        "pubDate": "Sat, 19 Dec 2026 15:04:29 +0000",
-        "link": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-antwerp-results-antwerp-belgium-elite-women?utm_source=rss&utm_medium=rss&utm_campaign=2026-uci-cyclocross-world-cup-antwerp-results-antwerp-belgium-elite-women",
-        "source": "Cyclocross Magazine",
-        "sourceUrl": ""
-      },
-      {
-        "title": "World Cup Antwerp: Sara Casasola wins epic duel with Lucinda Brand as elite women's race produces nail-biting finale",
-        "pubDate": "Sat, 19 Dec 2026 13:37:05 +0000",
-        "link": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-antwerpen-2026/elite-women/results/",
         "source": "Cyclingnews",
         "sourceUrl": ""
       }
@@ -990,13 +1017,6 @@
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMVd3OUpFajZpaEQ0NjNYdmZjZmFGNlRVTWFOS3FtcktXV2ducjNjUDhZWk4tRFBpei12SDVySnd6VGZ3ZmNmNHY3NXhtLTY4XzItUUw0MWlsc2xZR2NMQ3VkaVVnb3p6Ti1nRm9UTW1TTXJzb0ZZUWtoOVJna0pydUlxZVF6c3otQk5QUkgweFdPRXZva3lON2twUzBsX1gwUnlVZ21R?oc=5",
         "source": "Cycling Weekly",
         "sourceUrl": "https://www.cyclingweekly.com"
-      },
-      {
-        "title": "Zara launches new men’s-only winter cycling apparel collection for road and gravel",
-        "pubDate": "Sat, 19 Dec 2026 13:41:51 +0000",
-        "link": "https://www.cyclingnews.com/cycling-kit-accessories/clothing-shoes/zara-launches-new-mens-only-winter-cycling-apparel-collection-for-road-and-gravel/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
       }
     ]
   }
