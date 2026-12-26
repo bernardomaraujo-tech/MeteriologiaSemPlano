@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-26T00:03:08.664Z",
+  "updatedAt": "2026-12-26T05:57:23.005Z",
   "disciplines": {
     "road": [
+      {
+        "title": "Jonas Vingegaard is changing his approach to beat Tadej Pogacar – But is he fighting a losing battle?",
+        "pubDate": "Sat, 26 Dec 2026 06:00:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/jonas-vingegaard-is-changing-his-approach-to-beat-tadej-pogacar-but-is-he-fighting-a-losing-battle",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
       {
         "title": "\"Why me? I’ll never know\" - The 17-year old Visma prospect who became paraplegic after a training crash",
         "pubDate": "Fri, 25 Dec 2026 18:29:00 +0100",
@@ -228,13 +235,6 @@
         "sourceUrl": "https://velo.outsideonline.com"
       },
       {
-        "title": "\"I know what my job is\" - Adam Yates ready to back Tadej Pogacar up at the Tour de France",
-        "pubDate": "Thu, 24 Dec 2026 12:08:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/i-know-what-my-job-is-adam-yates-ready-to-back-tadej-pogacar-up-at-the-tour-de-france",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
         "title": "Giro, Tour, or Vuelta? Confirmed 2027 Schedules for Cycling's Top Riders - Outside Magazine",
         "pubDate": "Thu, 24 Dec 2026 05:22:04 GMT",
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTy1KQjZOSkpzYk9DaF9aLVFJODNwRGRJNjlNMVBQdHVDczZOYWl6YmtYclo1Q2V3bGV3SGFLdm9ySFFKU21QbDA5TUFzQ2xOTEVOX3V6dFlVUnRfMTNlOFJtYWhEUlJnd25aY3NHeVRkU21fNUtfeWxTckJSYlpwVkdRNW85LUlrcjhNQ3FxTFNXV0plRzBGWjhMYw?oc=5",
@@ -334,6 +334,20 @@
         "sourceUrl": ""
       },
       {
+        "title": "Tudor Pro Cycling Academy names 14-rider roster - Escape Collective",
+        "pubDate": "Tue, 22 Dec 2026 18:22:59 GMT",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUjM5T0t1eGJwejBpQkQ5RXlxb2d4UTdRc2ZuOEYyWndIUXI1aE04MklnbHQwWnBaLWZ3LWxSQzJlQVVmRDJncGZtQndDOFpoLTlsS1M1VlUzLVhOSDU4cDlsN3V6bVhMczVGTmhOWDZmeUF6TVlTYXo0VFhfVEE0UUlibw?oc=5",
+        "source": "Escape Collective",
+        "sourceUrl": "https://escapecollective.com"
+      },
+      {
+        "title": "NSN announces Rory Gravelle as first Fin Tarling scholarship recipient - Escape Collective",
+        "pubDate": "Tue, 22 Dec 2026 17:40:45 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjJ0M1ByWlBaTDBQQ2ViSVZBR09FcHVKMkdJS3oyQ01CZ2szSEJGQkdNU2cyeHYyX3dFYjIwT0Z0TXNOY2VQUUp3eHkydnpZZWdiRUFUQ18xZjFfMEgyZVNXTEJBN05KU2xGTmQ3MVdvNkk1Q3lLMDhaWmM5UVl0amg4NXBYMDhhWXF2RnFoZHIzNXJIVk52UF9Xd0dCMzZJMkE?oc=5",
+        "source": "Escape Collective",
+        "sourceUrl": "https://escapecollective.com"
+      },
+      {
         "title": "Built in the shadow of the French Alps, this Routens randonneur is as elegant as it is light",
         "pubDate": "Tue, 22 Dec 2026 15:55:23 +0000",
         "link": "https://www.cyclingweekly.com/news/built-in-the-shadow-of-the-french-alps-this-routens-randonneur-is-as-elegant-as-it-is-light",
@@ -341,11 +355,32 @@
         "sourceUrl": ""
       },
       {
+        "title": "Which men's teams get better in 2027 – and which get worse? - Escape Collective",
+        "pubDate": "Tue, 22 Dec 2026 15:48:41 GMT",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNalRGWFNoRi1naWdEYnNoQnJLVHY4OUtFQVZPZ1p0ck00YmVUckZKOGNTejRkYlA0amdRVUs1SUlwTjk3bVZPRzFrU1E3YzdFeEhpNFJsX1pjMWdjdUdWMnFPS2xtbWxucVVCVXVEUTQzZE1BYUlFWmNuakw4TTZxTm1URUsxczkyN0tnT3FR?oc=5",
+        "source": "Escape Collective",
+        "sourceUrl": "https://escapecollective.com"
+      },
+      {
         "title": "X2O Trofee Hofstade: Gerben Kuypers stuns with powerful late-race attack to secure solo victory in elite men's race",
         "pubDate": "Tue, 22 Dec 2026 15:25:51 +0000",
         "link": "https://www.cyclingnews.com/races/x2o-trofee-hofstade-plage-cross-2026/elite-men/results/",
         "source": "Cyclingnews",
         "sourceUrl": ""
+      },
+      {
+        "title": "Matteo Jorgenson will skip classics and Tour to chase Giro win - Escape Collective",
+        "pubDate": "Tue, 22 Dec 2026 15:22:54 GMT",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUdoT1UtWlByNkN1TWZkWTh3UU1KNWM3czhHT0wxMVR2VmczazZVOVh4VW96Y2ZNb3BBaWNhbGt1WUp6RGZpUkpDNFBybnRYV0pMcjU4TlU1eG52U2JNbDhJODZEMnhYYUM3U0VjSWhTOFNNT01rUndZQnJNald1NnpKTGFMZlUxd3BlaUhYdjVmTVpmSVNN?oc=5",
+        "source": "Escape Collective",
+        "sourceUrl": "https://escapecollective.com"
+      },
+      {
+        "title": "Pauline van Baarle's big goal: Flanders - Escape Collective",
+        "pubDate": "Tue, 22 Dec 2026 15:22:54 GMT",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ocHI2djBiYTNfQ0dqdjlNWDBMUWk1SWFQQmZnQTdiZFVmdF9oc29uVm9KTThlb09MYzlmYnBXNzlCZ2RfWG9LZl9rTl8ycklaR0hreURZeXBlWEJpSTJ6SE93RXBFRW8zNVZUMlQzcUVfUFdzanc?oc=5",
+        "source": "Escape Collective",
+        "sourceUrl": "https://escapecollective.com"
       },
       {
         "title": "My Strava Year in Sport made me feel like I don't cycle enough, but that disappointment will spur me on to do more next year",
@@ -388,41 +423,6 @@
         "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/leaked-police-report-sheds-light-on-tadej-pogacars-transgressions-while-setting-coll-de-rates-climbing-record/",
         "source": "Cyclingnews",
         "sourceUrl": ""
-      },
-      {
-        "title": "Matteo Jorgenson Finally Gets His Shot at Grand Tour Glory - Outside Magazine",
-        "pubDate": "Tue, 22 Dec 2026 08:00:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdXRSdXlvR1p3WnlBSVRkUTN6X2lKVGFOUS0yWHVab0gtQ1ZKN3RnbGs3dHNxVmtERjEzYkFsa2k5enlrS29JQTRpUlBkdGtOSG9vWHRqZDlNcmNPUjAtcmY1cl9aM0VoWTNCTzZrRTZaYWZoWWtrV1ZjRlFaS0lLcmR0cnNWeEZMS01zVTIwQnA4NUhNNFFNY3dPZGpJcjJ2MjRXTGhR?oc=5",
-        "source": "VELO",
-        "sourceUrl": "https://velo.outsideonline.com"
-      },
-      {
-        "title": "Stop High-Carb Fueling like Pros: 5 Trends That Will Shape Performance in 2027 - Outside Magazine",
-        "pubDate": "Tue, 22 Dec 2026 07:40:58 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYmd6MDZkY3BXbUV0N1FWZjYycjlwLWVybHJYR3NJQnFwMTFBNnZYY1ZYMlJRU2pjVHJEb19za0N2cmRLWkRLLVV3VVNfQzhyTGtnVW5EY2g2ZVQwOGRKTVVpd0JQSFQ1XzZaYWJhZVEydWFsOUc1Q0Zfc0VtNGpHWXYtd1JXbEFIbHhtM3pPd2x3bl9fUk1vYnlmZ3F1LTZidjFJRGFtelM?oc=5",
-        "source": "VELO",
-        "sourceUrl": "https://velo.outsideonline.com"
-      },
-      {
-        "title": "'That's the biggest goal: to show Europe how good I actually can be' – Sam Welsford talks ditching Ineos for Jayco, his 2027 goals, and whether he'll ever return to track",
-        "pubDate": "Mon, 21 Dec 2026 22:34:40 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/training-camps/thats-the-biggest-goal-to-show-europe-how-good-i-actually-can-be-sam-welsford-talks-ditching-ineos-for-jayco-his-2027-goals-and-whether-hell-ever-return-to-track/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Wout van Aert adds an extra Cyclo-cross World Cup to his calendar – and it's one that Mathieu van der Poel isn't racing",
-        "pubDate": "Mon, 21 Dec 2026 13:22:07 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/racing/wout-van-aert-adds-an-extra-cyclo-cross-world-cup-to-his-calendar-and-its-one-that-mathieu-van-der-poel-isnt-racing/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "Pogačar, Del Toro Stopped by Police for Speeding on a Training Ride - Outside Magazine",
-        "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUHZHdWZTd1BFM0k4NkxqZmFYM0xBTC1ldER1NG00ZFlBaE1yRlFOSnRJbXh5Ujdhemo2dFdTMGZXcGlJZmNiNkEzVlNua0tsY3BEN0MzQ2VfQ3N3Vm1qQ29JcnVVSk14WGJqUXd2c2dvaW9saDI0bl9lcFN6cWVENlZmbTVSZXctUDBRTnRacTlMN1I3U3NKQzJWbDNWVFZTQTZB?oc=5",
-        "source": "VELO",
-        "sourceUrl": "https://velo.outsideonline.com"
       }
     ],
     "mtb": [
@@ -864,13 +864,6 @@
         "sourceUrl": ""
       },
       {
-        "title": "Results UCI World Cup Koksijde 2026 - Men U23 - Cyclocross24.com",
-        "pubDate": "Sun, 20 Dec 2026 08:00:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBuUXVLaFhIVkpmRjZGYWdWRENaTURUVmswWWJKRFJMRExodUlid0w3NHozVk1qS2ZLSnRvOUp3alFhZ0taeFZBZTRJd2s?oc=5",
-        "source": "Cyclocross24",
-        "sourceUrl": "https://cyclocross24.com"
-      },
-      {
         "title": "Belgian cyclo-cross champion Marion Norbert Riberolle sidelined again with 'cardiac arrhythmia'",
         "pubDate": "Sat, 19 Dec 2026 18:09:25 +0000",
         "link": "https://www.cyclingnews.com/pro-cycling/womens-cycling/belgian-cyclo-cross-champion-marion-norbert-riberolle-sidelined-again-with-cardiac-arrhythmia/",
@@ -913,9 +906,9 @@
         "sourceUrl": ""
       },
       {
-        "title": "Results UCI World Cup Antwerpen 2026 - Women Elite - Cyclocross24.com",
+        "title": "Julius Schütte - Cyclocross24.com",
         "pubDate": "Sat, 19 Dec 2026 08:00:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SYjRHT05ZSl9vTnpYdHlibnh1NHg1cnNUalkyaEh2V2hzNGZXMEVrNXRzWTZJMVNBdUlOdWdRTi0ybHd4OURKd1FoRjc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12akQtSkxXbTI1eUJEalB5NG8wOTRjcHlyaE43eHVJU2RlRGlPUDAzUnlJTExyOEVSZnVJZ2MzSDU4b2p4cTBQU21sVVRBVEdGblctYnRaTVYyUQ?oc=5",
         "source": "Cyclocross24",
         "sourceUrl": "https://cyclocross24.com"
       },
@@ -925,16 +918,16 @@
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16M05hVFlBTTBjcHhTSFQ1RTlYYTd2anlJSndoQjZIc29CNnFnT3VSVEtlUHhVWE9tWm82WjdrYS13YzNsRF9ZMkhoZTlTM216YTg2Vy1vRGRZY2Z4Wm14VHd6Rzk?oc=5",
         "source": "UCI",
         "sourceUrl": "https://www.uci.org"
-      },
-      {
-        "title": "Lena Ruszkiewicz - Cyclocross24.com",
-        "pubDate": "Sat, 19 Dec 2026 03:35:17 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jMVRPVGFJTHNGemZSaTRFZElWbThMd1NvWkFHaGFfblEwcXJaa0dkVVFLLUw0aFZWSk9rSkU4UTg5R0g0d0pyX3NZS2RsSGZVWkZhNEZUY0d6cTM3?oc=5",
-        "source": "Cyclocross24",
-        "sourceUrl": "https://cyclocross24.com"
       }
     ],
     "gravel": [
+      {
+        "title": "Wondercross of Melbourne, Australia: More than a Brand, More than a Bike Shop",
+        "pubDate": "Sat, 26 Dec 2026 05:10:20 +0000",
+        "link": "https://www.gravelcyclist.com/videos/wondercross-of-melbourne-australia-more-than-a-brand-more-than-a-bike-shop/",
+        "source": "Gravel Cyclist",
+        "sourceUrl": ""
+      },
       {
         "title": "'Fin wasn’t just an incredibly talented cyclist; he was also a really good friend' - 19-year-old Rory Gravelle named first recipient of scholarship to honour Finlay Tarling",
         "pubDate": "Thu, 24 Dec 2026 18:22:43 +0000",
