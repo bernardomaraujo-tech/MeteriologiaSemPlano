@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-27T16:13:58.873Z",
+  "updatedAt": "2026-12-27T20:43:02.642Z",
   "disciplines": {
     "road": [
+      {
+        "title": "‘I still have a little work to do’ - Aubin Sparfel makes his mark with career-best fourth at Namur World Cup",
+        "pubDate": "Sun, 27 Dec 2026 18:02:46 +0000",
+        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-still-have-a-little-work-to-do-aubin-sparfel-makes-his-mark-with-career-best-fourth-at-namur-world-cup/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "\"The toughest weekend I've ever had\" - Tibor Del Grosso admits weak legs struck in Namur as he finishes second",
+        "pubDate": "Sun, 27 Dec 2026 18:12:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/the-toughest-weekend-ive-ever-had-tibor-del-grosso-admits-weak-legs-struck-in-namur-as-he-finishes-second",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "‘It's even more fun if you can compete to win’ - Wout van Aert on ending nearly two-year cyclo-cross win drought at Namur World Cup",
+        "pubDate": "Sun, 27 Dec 2026 16:54:33 +0000",
+        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/its-even-more-fun-if-you-can-compete-to-win-wout-van-aert-on-ending-nearly-two-year-cyclo-cross-win-drought-at-namur-world-cup/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Remco Evenepoel has Paris-Roubaix on his mind... But won't be at the start just yet - \"My career won’t last another 20 years\"",
+        "pubDate": "Sun, 27 Dec 2026 17:45:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/remco-evenepoel-has-paris-roubaix-on-his-mind-but-wont-be-at-the-start-just-yet-my-career-wont-last-another-20-years",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Namur Masterclass Lands First Cross Win in 2 Years for Van Aert - Outside Magazine",
+        "pubDate": "Sun, 27 Dec 2026 16:42:22 GMT",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON1ZuNUVGZThkc3NkUGZ4QUt4YTJJdE9idXBpVnFpSGhVX0NJeUJCRFlKSkEwZXZ6UlU1YVFNU0JSUTBKQ1lmejlUbmR0R3V5VnpYbHdGREdIbGhaT1gyUHVmcTU3SDFVZTFZR21Wd21MQWhzUU5xbzlBZldWTWpUNFJSdlk0M3d5S1lNdllXb0E?oc=5",
+        "source": "VELO",
+        "sourceUrl": "https://velo.outsideonline.com"
+      },
+      {
+        "title": "‘It was already a really long streak, so I can just be happy’ - Sara Carasola as five-race World Cup-winning run ends at Namur",
+        "pubDate": "Sun, 27 Dec 2026 16:31:42 +0000",
+        "link": "https://www.cyclingnews.com/pro-cycling/womens-cycling/it-was-already-a-really-long-streak-so-i-can-just-be-happy-sara-carasola-as-five-race-world-cup-winning-run-ends-at-namur/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
       {
         "title": "\"I had one lap where I struggled too much\" - Emiel Verstrynge went from leading in Namur to crashing twice",
         "pubDate": "Sun, 27 Dec 2026 17:05:00 +0100",
@@ -17,7 +59,7 @@
         "sourceUrl": ""
       },
       {
-        "title": "World Cup Namur: Wout van Aert recovers from crash and broken shoe to take solo victory",
+        "title": "World Cup Namur: Wout van Aert overcomes a crash and broken shoe to take solo victory",
         "pubDate": "Sun, 27 Dec 2026 15:24:02 +0000",
         "link": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-namur-2026/elite-men/results/",
         "source": "Cyclingnews",
@@ -71,20 +113,6 @@
         "link": "https://cyclinguptodate.com/cycling/your-name-and-legacy-will-live-on-tadej-pogacar-pays-emotional-tribute-to-ernesto-colnago",
         "source": "CyclingUpToDate",
         "sourceUrl": ""
-      },
-      {
-        "title": "New to Escape Collective? - Escape Collective",
-        "pubDate": "Sun, 27 Dec 2026 11:56:56 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1UZ2VaWFozbFo4ckFYQUNRY05DTDNWWXA3ajQtdU91SlAycnVEeVhoRE5zUzdDQU9EMlllbE1wNGFsM00?oc=5",
-        "source": "Escape Collective",
-        "sourceUrl": "https://escapecollective.com"
-      },
-      {
-        "title": "Cycling News, Reviews & Features - Escape Collective",
-        "pubDate": "Sun, 27 Dec 2026 11:40:55 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IYWpOVnBZWElyaTZ3MmxjLXR6SUN0VEpZMzZNUzVSN1pQR2c0TFBLQ1djaGxMTHRvMk5tdzNfTUJsa1l5ZzRrTFhtbVdiUQ?oc=5",
-        "source": "Escape Collective",
-        "sourceUrl": "https://escapecollective.com"
       },
       {
         "title": "\"We are probably heading towards a smaller league, like in Formula 1\" - Carlos Verona on cycling's future and Juan Ayuso's struggles",
@@ -234,13 +262,6 @@
         "sourceUrl": ""
       },
       {
-        "title": "From \"far too strong\" to \"there's nothing you can do\" - Sara Casasola reaches Van der Poel levels of dominance as rivals fight for second in Gavere",
-        "pubDate": "Sat, 26 Dec 2026 15:18:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/from-far-too-strong-to-theres-nothing-you-can-do-sara-casasola-reaches-van-der-poel-levels-of-dominance-as-rivals-fight-for-second-in-gavere",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
         "title": "World Cup Gavere: Another cyclo-cross masterclass nets Sara Casasola fifth straight victory, increases series overall lead",
         "pubDate": "Sat, 26 Dec 2026 13:56:51 +0000",
         "link": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-gavere-2026/elite-women/results/",
@@ -248,11 +269,11 @@
         "sourceUrl": ""
       },
       {
-        "title": "\"I don't usually trust what he says before the start\" - Wout van Aert wary of Van der Poel's mind games as world champion predicts cagey Boxing Day showdown in Gavere",
-        "pubDate": "Sat, 26 Dec 2026 14:56:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/i-dont-usually-trust-what-he-says-before-the-start-wout-van-aert-wary-of-van-der-poels-mind-games-as-world-champion-predicts-cagey-boxing-day-showdown-in-gavere",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
+        "title": "Spin Cycle: It's the 2026 re-rewind part 2! - Escape Collective",
+        "pubDate": "Sat, 26 Dec 2026 09:26:05 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42ejh5RUpSNUw4M1ZtVWx3RUtlQUxSWkdxc3VSc1ZMZ2JFZlFqa2J0SS1ZZU5DYTZ1S1BxVGZGODBtUE01eG9HZEZNZzQwOGdkSEk5MC1aOFlnTUpGM3Zwb0ppTTE1T2thVnkwZm5WUXZGbUVUS01mbXlB?oc=5",
+        "source": "Escape Collective",
+        "sourceUrl": "https://escapecollective.com"
       },
       {
         "title": "Superprestige Heusden-Zolder: Joran Wyseure extends overall series lead with Christmas Day victory in elite men's race",
@@ -283,16 +304,16 @@
         "sourceUrl": ""
       },
       {
-        "title": "What went wrong at Raleigh? Inside the downfall of the biggest bike maker in the world",
+        "title": "'Community is everything' – why café culture is the key to building successful bike shops in the internet age",
         "pubDate": "Fri, 25 Dec 2026 08:00:00 +0000",
-        "link": "https://www.cyclingweekly.com/news/what-went-wrong-at-raleigh-inside-the-downfall-of-the-biggest-bike-maker-in-the-world",
+        "link": "https://www.cyclingweekly.com/news/community-is-everything-a-friendly-blend-of-cafe-culture-and-cycling-expertise-is-propelling-pronto-bikes",
         "source": "Cycling Weekly",
         "sourceUrl": ""
       },
       {
-        "title": "'Community is everything' – why café culture is the key to building successful bike shops in the internet age",
+        "title": "What went wrong at Raleigh? Inside the downfall of the biggest bike maker in the world",
         "pubDate": "Fri, 25 Dec 2026 08:00:00 +0000",
-        "link": "https://www.cyclingweekly.com/news/community-is-everything-a-friendly-blend-of-cafe-culture-and-cycling-expertise-is-propelling-pronto-bikes",
+        "link": "https://www.cyclingweekly.com/news/what-went-wrong-at-raleigh-inside-the-downfall-of-the-biggest-bike-maker-in-the-world",
         "source": "Cycling Weekly",
         "sourceUrl": ""
       },
@@ -402,30 +423,16 @@
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSm1qN1BRZl9FQmg2Z3ZyX2tNU3NhUHByRUR3OWxORF9IdlNXS1NRY0xXUGt1UGxTbmY4MGdPczVPZVpvNHBtRGZkdU44b2VOTDY5aHlsTkFwWUo3R0JaaW0xa1ZiS2NwSWZWUXo5Y3hQdzh6T0hnVDlGZHQ0WG9PZXpSYlNMb0sycWNUVFFVbFJ2ZEZlRjlTXzFQTldxY2UxY3VIMENtUDEwM2FJa2VUSzdsUlhHZ3Nw?oc=5",
         "source": "Escape Collective",
         "sourceUrl": "https://escapecollective.com"
-      },
-      {
-        "title": "Luxury, melodrama, and a WorldTour vision – Reflections from Tudor Pro Cycling'straining camp as Cancellara's team try to balance long-term ambition with short-term pragmatism",
-        "pubDate": "Wed, 23 Dec 2026 15:59:23 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/training-camps/luxury-melodrama-and-a-worldtour-vision-reflections-from-tudor-pro-cyclings-training-camp-as-cancellaras-team-try-to-balance-long-term-ambition-with-short-term-pragmatism/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "X2O Trofee Loenhout: Joris Nieuwenhuis flawless through mud to secure elite men's victory",
-        "pubDate": "Wed, 23 Dec 2026 15:20:39 +0000",
-        "link": "https://www.cyclingnews.com/races/x2o-trofee-loenhout-azencross-2026/elite-men/results/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "‘I Don’t Train That Much’: Why Is Isaac Del Toro Holding Back? - Outside Magazine",
-        "pubDate": "Wed, 23 Dec 2026 14:57:03 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdzIxQWFJNlJ5bTFTdUh0ZG9tRmVJcHMwbUFPX2JURXFNLUQyOVBmcGdzTHBrdlNaMTB6VllCWEczaDNRSFNoZzlQNXpMaWhjUlNtYlJNbjdybjZUMEpwUnZwVnppSkRORDgzcU1zUHJiRktNWEhpZ1YzalZrQXBGMENDOElQbkFpNGxR?oc=5",
-        "source": "VELO",
-        "sourceUrl": "https://velo.outsideonline.com"
       }
     ],
     "mtb": [
+      {
+        "title": "Nukeproof Reactor v2 - Vital MTB",
+        "pubDate": "Sun, 27 Dec 2026 15:28:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OOW9RQlBzSWJVV0NsU3dxM2hFQkZadDVic2FrQnBqZUNQYUpSZW1ic1RWUXdGQzhWenRxS1dobVNZdVVFRUduUnF5MzJlUlF6NXZSRUR0RkhoalBiZHdhYlhLNDJZYk0wT0ZENXE0cV9yQUZiNzUta0V3?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
       {
         "title": "Slack Randoms: Axe-Shaped Bike Stems, World First Trike Triple Backflip &amp; More",
         "pubDate": "Sun, 27 Dec 2026 00:00:00 PST",
@@ -453,13 +460,6 @@
         "link": "https://www.pinkbike.com/news/elise-empey-parts-ways-with-atherton-racing-after-2-years.html?trk=rss",
         "source": "Pinkbike",
         "sourceUrl": ""
-      },
-      {
-        "title": "bulletbass man - Vital MTB",
-        "pubDate": "Sat, 26 Dec 2026 09:00:06 GMT",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84VG4zbTktR0QyM3B4ZVZ3ZXd1ZjRjVHB1QncxSllzak5renh3dWNnSC1RV3B2dldFc2xZVnVZcnJULW03eFVReWx4RGpBd09td0VpZ2cwMUZiNW5jb2kxSXl6NExWVjBDT1M4?oc=5",
-        "source": "Vital MTB",
-        "sourceUrl": "https://www.vitalmtb.com"
       },
       {
         "title": "Top 15 Pinkbike Stories of 2026 - Booby-Trapped Trails, The Most Compliant Handlebars, Triangle Bike Wheels &amp; More",
@@ -653,6 +653,20 @@
     ],
     "cyclocross": [
       {
+        "title": "\"The toughest weekend I've ever had\" - Tibor Del Grosso admits weak legs struck in Namur as he finishes second",
+        "pubDate": "Sun, 27 Dec 2026 18:12:00 +0100",
+        "link": "https://cyclinguptodate.com/cyclocross/the-toughest-weekend-ive-ever-had-tibor-del-grosso-admits-weak-legs-struck-in-namur-as-he-finishes-second",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "‘It's even more fun if you can compete to win’ - Wout van Aert on ending nearly two-year cyclo-cross win drought at Namur World Cup",
+        "pubDate": "Sun, 27 Dec 2026 16:54:33 +0000",
+        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/its-even-more-fun-if-you-can-compete-to-win-wout-van-aert-on-ending-nearly-two-year-cyclo-cross-win-drought-at-namur-world-cup/",
+        "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
         "title": "\"I had one lap where I struggled too much\" - Emiel Verstrynge went from leading in Namur to crashing twice",
         "pubDate": "Sun, 27 Dec 2026 17:05:00 +0100",
         "link": "https://cyclinguptodate.com/cyclocross/i-had-one-lap-where-i-struggled-too-much-emiel-verstrynge-went-from-leading-in-namur-to-crashing-twice",
@@ -667,7 +681,7 @@
         "sourceUrl": ""
       },
       {
-        "title": "World Cup Namur: Wout van Aert recovers from crash and broken shoe to take solo victory",
+        "title": "World Cup Namur: Wout van Aert overcomes a crash and broken shoe to take solo victory",
         "pubDate": "Sun, 27 Dec 2026 15:24:02 +0000",
         "link": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-namur-2026/elite-men/results/",
         "source": "Cyclingnews",
@@ -793,6 +807,13 @@
         "sourceUrl": ""
       },
       {
+        "title": "Start List - Cyclocross24.com",
+        "pubDate": "Sat, 26 Dec 2026 13:16:34 GMT",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzZEU1aUsxWGJITXRRM1FEYTUwUGJjME1YdTdxZnJtUVdCZHFlVFpEd1ZBVExycmZCQUU3X19FNngtVXZSZzhIU2JqYTVxRXkwVnVUcVdzRjBsWUwwMVRYblVLVWZ5VWhjZ05mbkhlVGZ4dTUzLXJz?oc=5",
+        "source": "Cyclocross24",
+        "sourceUrl": "https://cyclocross24.com"
+      },
+      {
         "title": "Results Gavere Cyclocross World Cup 2026 - Mathieu van der Poel survives crash and Thibau Nys onslaught to make it 27 wins in a row",
         "pubDate": "Sat, 26 Dec 2026 12:31:00 +0100",
         "link": "https://cyclinguptodate.com/cyclocross/results-gavere-cyclocross-world-cup-2026-mathieu-van-der-poel-survives-crash-and-thibau-nys-onslaught-to-make-it-27-wins-in-a-row",
@@ -895,13 +916,6 @@
         "pubDate": "Wed, 23 Dec 2026 16:27:24 +0000",
         "link": "https://www.cxmagazine.com/2026-x2o-badkamers-trofee-azencross-loenhout-cyclocross-results-elite-men-elite-women-men-u23-men-junior?utm_source=rss&utm_medium=rss&utm_campaign=2026-x2o-badkamers-trofee-azencross-loenhout-cyclocross-results-elite-men-elite-women-men-u23-men-junior",
         "source": "Cyclocross Magazine",
-        "sourceUrl": ""
-      },
-      {
-        "title": "\"I had been caught in a downward spiral\" - Joris Nieuwenhuis goes from questioning his career to comeback victory",
-        "pubDate": "Wed, 23 Dec 2026 16:53:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/i-had-been-caught-in-a-downward-spiral-joris-nieuwenhuis-goes-from-questioning-his-career-to-comeback-victory",
-        "source": "CyclingUpToDate",
         "sourceUrl": ""
       },
       {
