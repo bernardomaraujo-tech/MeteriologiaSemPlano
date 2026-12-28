@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-28T01:10:29.809Z",
+  "updatedAt": "2026-12-28T08:11:17.753Z",
   "disciplines": {
     "road": [
+      {
+        "title": "The seven defining moments of the 2026 cycling season: From Tadej Pogacar's Milano-Sanremo triumph to Paul Seixas' Il Lombardia victory",
+        "pubDate": "Mon, 28 Dec 2026 06:00:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/the-seven-defining-moments-of-the-2026-cycling-season-from-tadej-pogacars-milano-sanremo-triumph-to-paul-seixas-il-lombardia-victory",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
+      {
+        "title": "New to Escape Collective? - Escape Collective",
+        "pubDate": "Mon, 28 Dec 2026 03:29:54 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1UZ2VaWFozbFo4ckFYQUNRY05DTDNWWXA3ajQtdU91SlAycnVEeVhoRE5zUzdDQU9EMlllbE1wNGFsM00?oc=5",
+        "source": "Escape Collective",
+        "sourceUrl": "https://escapecollective.com"
+      },
       {
         "title": "No rest day, but a monster training session for Mathieu van der Poel: “A sweet smile at the coach wasn’t enough to secure a day off”",
         "pubDate": "Mon, 28 Dec 2026 01:20:00 +0100",
@@ -15,13 +29,6 @@
         "link": "https://cyclinguptodate.com/cycling/the-fourth-grand-tour-grows-in-size-uae-team-emirates-head-to-india-with-soler-vermaerke-and-ivo-oliveira",
         "source": "CyclingUpToDate",
         "sourceUrl": ""
-      },
-      {
-        "title": "New to Escape Collective? - Escape Collective",
-        "pubDate": "Sun, 27 Dec 2026 22:00:05 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1UZ2VaWFozbFo4ckFYQUNRY05DTDNWWXA3ajQtdU91SlAycnVEeVhoRE5zUzdDQU9EMlllbE1wNGFsM00?oc=5",
-        "source": "Escape Collective",
-        "sourceUrl": "https://escapecollective.com"
       },
       {
         "title": "‘I still have a little work to do’ - Aubin Sparfel makes his mark with career-best fourth at Namur World Cup",
@@ -248,13 +255,6 @@
         "sourceUrl": ""
       },
       {
-        "title": "\"He was better on a lot of sections\" - Mathieu van der Poel leans on experience to survive Thibau Nys' onslaught in Boxing Day thriller",
-        "pubDate": "Sat, 26 Dec 2026 17:03:00 +0100",
-        "link": "https://cyclinguptodate.com/cyclocross/he-was-better-on-a-lot-of-sections-mathieu-van-der-poel-leans-on-experience-to-survive-thibau-nys-onslaught-in-boxing-day-thriller",
-        "source": "CyclingUpToDate",
-        "sourceUrl": ""
-      },
-      {
         "title": "World Cup Gavere: Mathieu van der Poel drops Thibau Nys in thrilling final lap battle to keep winning streak alive",
         "pubDate": "Sat, 26 Dec 2026 15:31:23 +0000",
         "link": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-gavere-2026/elite-men/results/",
@@ -389,13 +389,6 @@
         "sourceUrl": "https://velo.outsideonline.com"
       },
       {
-        "title": "What does the vibecoding revolution mean for cycling apps? - Escape Collective",
-        "pubDate": "Wed, 23 Dec 2026 18:26:06 GMT",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZUtsY2VZOU1kbHFlcWhCVEZNRS1sNWdQQ2JfdzRBRVZCZWRzZV82UjVoYTVhcU5PbzJ4V3c0c2xBLU1tWU5idXkzNXlBbklTTTUzVV9wOGNPYWkyb2Zwbk1VY0VQZ0tfR2x4WVUyS1VmSmVxWWVNalJXU1lSNEdfcVFyaHJtZDdzUjVWbUJpTVE?oc=5",
-        "source": "Escape Collective",
-        "sourceUrl": "https://escapecollective.com"
-      },
-      {
         "title": "Two new coaches join Modern Adventure Factor Racing for season start in Colombia after 'debut season that exceeded expectations'",
         "pubDate": "Wed, 23 Dec 2026 17:37:53 +0000",
         "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/two-new-coaches-join-modern-adventure-factor-racing-for-season-start-in-colombia-after-debut-season-that-exceeded-expectations/",
@@ -423,6 +416,13 @@
         "link": "https://www.cyclingnews.com/pro-cycling/training-camps/luxury-melodrama-and-a-worldtour-vision-reflections-from-tudor-pro-cyclings-training-camp-as-cancellaras-team-try-to-balance-long-term-ambition-with-short-term-pragmatism/",
         "source": "Cyclingnews",
         "sourceUrl": ""
+      },
+      {
+        "title": "‘I Don’t Train That Much’: Why Is Isaac Del Toro Holding Back? - Outside Magazine",
+        "pubDate": "Wed, 23 Dec 2026 14:57:03 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdzIxQWFJNlJ5bTFTdUh0ZG9tRmVJcHMwbUFPX2JURXFNLUQyOVBmcGdzTHBrdlNaMTB6VllCWEczaDNRSFNoZzlQNXpMaWhjUlNtYlJNbjdybjZUMEpwUnZwVnppSkRORDgzcU1zUHJiRktNWEhpZ1YzalZrQXBGMENDOElQbkFpNGxR?oc=5",
+        "source": "VELO",
+        "sourceUrl": "https://velo.outsideonline.com"
       }
     ],
     "mtb": [
@@ -430,6 +430,13 @@
         "title": "Nukeproof Reactor v2 - Vital MTB",
         "pubDate": "Sun, 27 Dec 2026 15:28:00 GMT",
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OOW9RQlBzSWJVV0NsU3dxM2hFQkZadDVic2FrQnBqZUNQYUpSZW1ic1RWUXdGQzhWenRxS1dobVNZdVVFRUduUnF5MzJlUlF6NXZSRUR0RkhoalBiZHdhYlhLNDJZYk0wT0ZENXE0cV9yQUZiNzUta0V3?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
+        "title": "THE POOL | 50to01 - iceman2058 - Mountain Biking Videos - Vital MTB",
+        "pubDate": "Sun, 27 Dec 2026 14:50:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMN1hEaXI4LUlhczYzQjYxVWF6Mlk2MDl1UENtNFlhV2xDejYxZ0pyWVB2Z01IZ1k4NE9heHJRcjMyMjc0S3pGQk42Zjk1UmVIWkkxeGRmU1k1MVRHZDBj?oc=5",
         "source": "Vital MTB",
         "sourceUrl": "https://www.vitalmtb.com"
       },
@@ -460,13 +467,6 @@
         "link": "https://www.pinkbike.com/news/elise-empey-parts-ways-with-atherton-racing-after-2-years.html?trk=rss",
         "source": "Pinkbike",
         "sourceUrl": ""
-      },
-      {
-        "title": "bulletbass man - Vital MTB",
-        "pubDate": "Sat, 26 Dec 2026 09:00:06 GMT",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84VG4zbTktR0QyM3B4ZVZ3ZXd1ZjRjVHB1QncxSllzak5renh3dWNnSC1RV3B2dldFc2xZVnVZcnJULW03eFVReWx4RGpBd09td0VpZ2cwMUZiNW5jb2kxSXl6NExWVjBDT1M4?oc=5",
-        "source": "Vital MTB",
-        "sourceUrl": "https://www.vitalmtb.com"
       },
       {
         "title": "Top 15 Pinkbike Stories of 2026 - Booby-Trapped Trails, The Most Compliant Handlebars, Triangle Bike Wheels &amp; More",
@@ -528,13 +528,6 @@
         "title": "What Just 1 Second Can Mean at a World Cup Downhill - Vital MTB",
         "pubDate": "Thu, 24 Dec 2026 17:32:00 GMT",
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONW40aFNXSUNKV3lzMnJRRnVhQ1R0al9sd1NCa2VHaENfeU9FbVVJdUJYaERHTXB6NHYtek5kck1zRWhOMnhHTERVWXhwYnVEdkVoeHdxSmp2dHY3WTFtcDZMRG1Ba0pFTzFfblFya1ljck14RnYyWGVYX1pTLU04Vk1kZDkwMWxOMjEyZElJRzY?oc=5",
-        "source": "Vital MTB",
-        "sourceUrl": "https://www.vitalmtb.com"
-      },
-      {
-        "title": "sspomer - Vital MTB",
-        "pubDate": "Thu, 24 Dec 2026 11:09:17 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tTjBtN2hORWVsTGV1SHYyZ2JTWTJxeTlNTi1wT0JEMDMxVDl1U205RFg4NjJBaTVKbzFmOFRYT3hLWEJCTXgzSF9SejNkY1FheEQ5Z1cyQ21LNWp0?oc=5",
         "source": "Vital MTB",
         "sourceUrl": "https://www.vitalmtb.com"
       },
@@ -644,6 +637,13 @@
         "sourceUrl": "https://www.vitalmtb.com"
       },
       {
+        "title": "Geometry Deep Dive: Dakotah Norton's Scott Gambler - Vital MTB",
+        "pubDate": "Tue, 22 Dec 2026 03:39:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcHkwYURFMnFsVFdZR0d3LWNJVWNIcHphb0VrR2pGWHBjNncyamVvU2JWMk1ZSUc2dlQ4ZkszZXgtVk5pams0cmp2NndHdzdJaF9hMjZDOHNKTTVqcWI4X3puNUZTamZPc1VXQW5tZlBhODh5c0VJNzd1TWwxV0t2elRXejliT0RSZXZEUU5kdUZEdzA?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
         "title": "UNpaved Vertigo ST - Vital MTB",
         "pubDate": "Mon, 21 Dec 2026 17:28:00 GMT",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCZTBvaERYcXF3aXpESGxETDYwMDRlenBjcGE0Z0xFRThfUy1MZEdza2JJbFZ5RnRsb0YtangzX0VVenViQzM3NTFjRlhpTFhrdnFEMTVjcE1SeU5Id0M0OW1tcTRYVm5tS196YkhZSQ?oc=5",
@@ -723,13 +723,6 @@
         "sourceUrl": ""
       },
       {
-        "title": "Results Cyclocross Namur 2026 - Women Junior - Cyclocross24.com",
-        "pubDate": "Sat, 26 Dec 2026 17:33:52 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WdGVmX2hGUi12UVpMMk5xSk5nSHZEejhyRmhERTZCRHJiRFlVSHNuMnk4cDkzb1R6OFRyS2k0LTFkeVpTOE1FTS1fN20?oc=5",
-        "source": "Cyclocross24",
-        "sourceUrl": "https://cyclocross24.com"
-      },
-      {
         "title": "‘It was just about surviving’ - Wout van Aert on his fifth place at Gavere Cyclo-cross World Cup",
         "pubDate": "Sat, 26 Dec 2026 17:12:42 +0000",
         "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/it-was-just-about-surviving-wout-van-aert-on-his-fifth-place-at-gavere-cyclo-cross-world-cup/",
@@ -756,13 +749,6 @@
         "link": "https://cyclinguptodate.com/cyclocross/i-took-a-bit-of-a-gamble-thibau-nys-risk-doesnt-pay-off-as-european-champion-pushes-mathieu-van-der-poel-all-the-way-in-boxing-day-belter",
         "source": "CyclingUpToDate",
         "sourceUrl": ""
-      },
-      {
-        "title": "Race Analysis - cyclocross24.com",
-        "pubDate": "Sat, 26 Dec 2026 15:36:46 GMT",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaGFidU92dGJRb0VtNkZIYko5NlB3eHZMdTJrRG9vQ1FvbFY1UzRCNXlZaG1sWExnbmxGcEQ4aDBnTXZubGJtSFZjQUV5aEU4WWVwVWU3S0E2T2EzUTBXSUxRRU5UekV2YThBYUloZE1tNEptYVZrMnZaTlFZcGxoQjc5em12R1ZGd1RyMUphanB2SzcxOWJ4WE9B?oc=5",
-        "source": "Cyclocross24",
-        "sourceUrl": "https://cyclocross24.com"
       },
       {
         "title": "World Cup Gavere: Mathieu van der Poel drops Thibau Nys in thrilling final lap battle to keep winning streak alive",
@@ -812,13 +798,6 @@
         "link": "https://cyclinguptodate.com/cyclocross/results-gavere-cyclocross-world-cup-2026-sara-casasola-delivers-boxing-day-masterclass-as-zoe-backstedt-wins-thrilling-duel-for-2nd-against-lucinda-brand",
         "source": "CyclingUpToDate",
         "sourceUrl": ""
-      },
-      {
-        "title": "Start List - Cyclocross24.com",
-        "pubDate": "Sat, 26 Dec 2026 13:16:34 GMT",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzZEU1aUsxWGJITXRRM1FEYTUwUGJjME1YdTdxZnJtUVdCZHFlVFpEd1ZBVExycmZCQUU3X19FNngtVXZSZzhIU2JqYTVxRXkwVnVUcVdzRjBsWUwwMVRYblVLVWZ5VWhjZ05mbkhlVGZ4dTUzLXJz?oc=5",
-        "source": "Cyclocross24",
-        "sourceUrl": "https://cyclocross24.com"
       },
       {
         "title": "Results Gavere Cyclocross World Cup 2026 - Mathieu van der Poel survives crash and Thibau Nys onslaught to make it 27 wins in a row",
@@ -931,13 +910,6 @@
         "link": "https://www.cxmagazine.com/x2o-badkamers-trofee-plage-cross-2026-results-hofstade-belgium?utm_source=rss&utm_medium=rss&utm_campaign=x2o-badkamers-trofee-plage-cross-2026-results-hofstade-belgium",
         "source": "Cyclocross Magazine",
         "sourceUrl": ""
-      },
-      {
-        "title": "Results X2O Trofee Hofstade - Plage Cross 2026 - Men Elite - Cyclocross24.com",
-        "pubDate": "Tue, 22 Dec 2026 08:00:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Q1BLb0g0aEZiLW9FU0o4eHhzTW5OZG0yYmsxVVdseTA2Nl9kOTJicHhYUkZMVi1QWTdKOF9XRWREb2Ewb3Fjc0oxUUc?oc=5",
-        "source": "Cyclocross24",
-        "sourceUrl": "https://cyclocross24.com"
       },
       {
         "title": "Wout van Aert adds an extra Cyclo-cross World Cup to his calendar – and it's one that Mathieu van der Poel isn't racing",
