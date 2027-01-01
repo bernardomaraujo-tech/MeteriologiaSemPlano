@@ -1,20 +1,41 @@
 {
-  "updatedAt": "2027-01-01T00:41:35.481Z",
+  "updatedAt": "2027-01-01T08:25:02.777Z",
   "disciplines": {
     "road": [
+      {
+        "title": "How much protein should I be eating? A global expert explains in 10 questions",
+        "pubDate": "Fri, 01 Jan 2027 08:00:00 +0000",
+        "link": "https://www.cyclingweekly.com/news/how-much-protein-should-i-be-eating-a-global-expert-explains-in-10-questions",
+        "source": "Cycling Weekly",
+        "sourceUrl": ""
+      },
+      {
+        "title": "From Pogačar's Hardest Win to Niewiadoma's Ventoux Record: Velo's 5 Performances of 2026 - Outside Magazine",
+        "pubDate": "Fri, 01 Jan 2027 07:20:29 GMT",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVlhsR3FRVFBRVlktT3VITEtid2Y2SldUcDhaemVFY3p6Zy1xbldROVY2cWloZ0FxVFpTNi1YWUc3OENGUTMzMW93SGVzWF8wQWZFWnFZeWMwUmhHU3Jfc0x4S1lockhuZ1BhVjZBcnZwVDdYOE9fTTVSM2ZxeDUzMDBVQzNKS1lkZHAwbUtn?oc=5",
+        "source": "VELO",
+        "sourceUrl": "https://velo.outsideonline.com"
+      },
+      {
+        "title": "2027 January challenges - two targets to get your riding started this winter",
+        "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000",
+        "link": "https://www.cyclingweekly.com/news/2027-january-challenges-two-targets-to-get-your-riding-started-this-winter",
+        "source": "Cycling Weekly",
+        "sourceUrl": ""
+      },
+      {
+        "title": "INEOS endure drastic change in transfer window - Can their new American signing kickstart a revival?",
+        "pubDate": "Fri, 01 Jan 2027 06:00:00 +0100",
+        "link": "https://cyclinguptodate.com/cycling/ineos-endure-transfer-window-of-drastic-change-can-this-new-american-signing-kickstart-their-revival",
+        "source": "CyclingUpToDate",
+        "sourceUrl": ""
+      },
       {
         "title": "How the Tour de France keeps its white shirts so very white - Escape Collective",
         "pubDate": "Thu, 31 Dec 2026 20:20:24 GMT",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYlN1Mk52UWxaN0hnR0NmZ0h3a1NERkJtXzNjYkVZWmk1ZHI2Z2laSlFLOGN6SmItS25SVlF5Y0s1ZG9pYTBmSVBWWmY4cFp4TkpOUElZbm9oN2EybGpxNGozYUZIVW1pbjJ0TEhJVEFEaU5tSDZuandBdjdCWllzSTRtejZ0ZEpTeG5uMFl2a1k1X1k?oc=5",
         "source": "Escape Collective",
         "sourceUrl": "https://escapecollective.com"
-      },
-      {
-        "title": "From Pogačar's Hardest Win to Niewiadoma's Ventoux Record: Velo's 5 Performances of 2026 - Outside Magazine",
-        "pubDate": "Thu, 31 Dec 2026 19:20:29 GMT",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVlhsR3FRVFBRVlktT3VITEtid2Y2SldUcDhaemVFY3p6Zy1xbldROVY2cWloZ0FxVFpTNi1YWUc3OENGUTMzMW93SGVzWF8wQWZFWnFZeWMwUmhHU3Jfc0x4S1lockhuZ1BhVjZBcnZwVDdYOE9fTTVSM2ZxeDUzMDBVQzNKS1lkZHAwbUtn?oc=5",
-        "source": "VELO",
-        "sourceUrl": "https://velo.outsideonline.com"
       },
       {
         "title": "Omloop Het Nieuwsblad Women past winners",
@@ -206,14 +227,6 @@
         "sourceUrl": "https://escapecollective.com"
       },
       {
-        "title": "Ezra Caudell extends with Modern Adventure Factor Racing through 2029 - Cyclingnews",
-        "pubDate": "Wed, 30 Dec 2026 16:57:59 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOZWlOWHgzRTdJVlVFQmltRzNpaTlRZTJURTR5ZTBOOVl3OXJXTDNnWlplNmtjQ2hhN0Z5cVNSUVM1dUIwZDdUR3FJcTRUcmxMLXNrMHRRZXlkV1NUQkt5TmtHRy1kUXo1OFYzZ3lMU2xiUkVlQ09RT1FSS1BtN3NFNGRvNG8xS2M1b3lkamZVVUJOR2VWU1VuWktaTlZnMzBKMC0xZjNQeGFFQjl0WDJrZlFFalZjVjlCOWZnWmM5V0MwYll1ZnluVHYzY0Z3SENxeXJuREhsejZIZl9QeEFCdG1FaDdnd2VOay1Jek9xLXMwUnJZWkVjZ1FBZElqVDQ1NmlMeU9ZVFJjVk5LeGFCbnF3SHB0RXNreERnbkZmODRfTkZHQ21LaVR3?oc=5",
-        "source": "Cyclingnews",
-        "sourceUrl": "https://www.cyclingnews.com",
-        "type": "transfers"
-      },
-      {
         "title": "Former MTB world champion praises Pidcock and van der Poel: \"How can you go months without touching a mountain bike and then come down like that?\"",
         "pubDate": "Wed, 30 Dec 2026 16:55:00 +0100",
         "link": "https://cyclinguptodate.com/cycling/former-mtb-world-champion-praises-pidcock-and-van-der-poel-how-can-you-go-months-without-touching-a-mountain-bike-and-then-come-down-like-that",
@@ -260,13 +273,6 @@
         "pubDate": "Wed, 30 Dec 2026 13:29:54 +0000",
         "link": "https://www.cyclingnews.com/pro-cycling/tales-from-the-road-the-cyclingnews-team-share-the-stories-that-didnt-make-it-onto-the-site-this-year/",
         "source": "Cyclingnews",
-        "sourceUrl": ""
-      },
-      {
-        "title": "\"Questions for which I still have no answers\" - From INEOS future to uncertainty in pro cycling within one month",
-        "pubDate": "Wed, 30 Dec 2026 14:21:00 +0100",
-        "link": "https://cyclinguptodate.com/cycling/questions-for-which-i-still-have-no-answers-from-ineos-future-to-uncertainty-in-pro-cycling-within-one-month",
-        "source": "CyclingUpToDate",
         "sourceUrl": ""
       },
       {
@@ -415,16 +421,30 @@
         "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-still-have-a-little-work-to-do-aubin-sparfel-makes-his-mark-with-career-best-fourth-at-namur-world-cup/",
         "source": "Cyclingnews",
         "sourceUrl": ""
-      },
-      {
-        "title": "‘It's even more fun if you can compete to win’ - Wout van Aert on ending nearly two-year cyclo-cross win drought at Namur World Cup",
-        "pubDate": "Sun, 27 Dec 2026 16:54:33 +0000",
-        "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/its-even-more-fun-if-you-can-compete-to-win-wout-van-aert-on-ending-nearly-two-year-cyclo-cross-win-drought-at-namur-world-cup/",
-        "source": "Cyclingnews",
-        "sourceUrl": ""
       }
     ],
     "mtb": [
+      {
+        "title": "Max Hartenstern Joins Unno &amp; Rogue Racing for 2027",
+        "pubDate": "Fri, 1 Jan 2027 00:00:00 PST",
+        "link": "https://www.pinkbike.com/news/max-hartenstern-joins-unno-and-rogue-racing-for-2027.html?trk=rss",
+        "source": "Pinkbike",
+        "sourceUrl": ""
+      },
+      {
+        "title": "Change One Thing About Mountain Biking in 2027 - The Hub - Mountain Biking Forums / Message Boards - Vital MTB",
+        "pubDate": "Thu, 31 Dec 2026 15:32:09 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aaUlKRlRJYktpem1DendTN1ZyUW5KVFhQbTZ2WUdWZjVQSHNkekhIVXp3Nl9OQmVCMWoyTmRLbV8tcFFFZk1RSm9aZXZrSzJ4?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
+        "title": "Stumpjumper EVO 2024 (custom) - Vital MTB",
+        "pubDate": "Thu, 31 Dec 2026 15:27:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCSUxMOGNXRWI1MjNRT3FHbVk4R1BsMXpSRUg5c3B0MlhnLUFKZ2lHeUlYaW5hWTFFYWI5VjBMckNhMlFEaWpIeWFOSlBoc0FLenpTb0dJRElGMmRtWU05VU42dE9kRWxWSmI3c3BZRThIcTdGOGo5TGw0VTRHZkk?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
       {
         "title": "Pinkbike Poll: How Many Days Did You Ride in 2026?",
         "pubDate": "Thu, 31 Dec 2026 00:00:00 PST",
@@ -471,6 +491,13 @@
         "title": "Custom 26\"/24\" mullet bike - Vital MTB",
         "pubDate": "Wed, 30 Dec 2026 09:50:00 GMT",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42LTBRVjB2UFJBVUEyTjBnWUN3bDYxSFRyVS1kN2VyQ0hhXzNuTDV2QlBHUWFaOGRGTmZNcTRFc004RnotQmFGTDNLeTNEeDVVNWQ2QVdjVVdZcEo3N1VnUC1IeVk0OV9YcUpMWmNIMmVwNm10X2c?oc=5",
+        "source": "Vital MTB",
+        "sourceUrl": "https://www.vitalmtb.com"
+      },
+      {
+        "title": "tombola33 - Vital MTB",
+        "pubDate": "Wed, 30 Dec 2026 08:39:48 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CR1lxWGplWjdpYjgtY05iakZIdWtNRFRNQzJzSUY4ZXFPU0pmQzNrZkFXcGJvZEhBZ3ZhVFJoV3RBY2lWaXMxZVJOSG5Rd1o1TmJWdFVMX083STVHZGx3emFKYXI?oc=5",
         "source": "Vital MTB",
         "sourceUrl": "https://www.vitalmtb.com"
       },
@@ -573,13 +600,6 @@
         "sourceUrl": "https://www.vitalmtb.com"
       },
       {
-        "title": "Change One Thing About Mountain Biking in 2027 - The Hub - Mountain Biking Forums / Message Boards - Vital MTB",
-        "pubDate": "Tue, 29 Dec 2026 15:24:49 GMT",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOUhzTFJMYXJCbGRYUTBNRkhXOGV0cnAxV2xUYXcyYVFBNmJSbkJETlRJUFNhZG9BdWMxT3RqTzhBYWp4Z0pMa3FMUUhLLS1RUUdLZGVVOFRDR0lGeTdvUlM3akViOGxTYWFEeG5WcmNwMG9BazRScHI3SFNqSGtKNG11UVRleWEwUVNTdGhmaw?oc=5",
-        "source": "Vital MTB",
-        "sourceUrl": "https://www.vitalmtb.com"
-      },
-      {
         "title": "Matt Beer's Predictions for 2027",
         "pubDate": "Tue, 29 Dec 2026 00:00:00 PST",
         "link": "https://www.pinkbike.com/news/matt-beers-predictions-for-2027.html?trk=rss",
@@ -599,13 +619,6 @@
         "link": "https://www.pinkbike.com/news/2026-pinkbike-awards-performance-of-the-year-winner.html?trk=rss",
         "source": "Pinkbike",
         "sourceUrl": ""
-      },
-      {
-        "title": "Specialized Enduro - Vital MTB",
-        "pubDate": "Mon, 28 Dec 2026 14:09:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOW0tazRIVVczZklWZGhmcHFvLTRvbEdubmRpR1puaGRBcUJOVjR0d0ZXZ1daZ2ExS1hEazNKR1hvTUhnMGR3RXVLVHVYUHFndVhZRl9VS1d5Q3NUQ1V0elVtVFRHZEJwVFdTRlZhUDdjb1VLWHdocllsekF4VThDTkN4a3BPUnFDbHM5YVl1UWNKdw?oc=5",
-        "source": "Vital MTB",
-        "sourceUrl": "https://www.vitalmtb.com"
       },
       {
         "title": "Custom frame up specialized enduro - Vital MTB",
@@ -629,13 +642,6 @@
         "sourceUrl": "https://www.vitalmtb.com"
       },
       {
-        "title": "Forget 32\" Wheels: Here’s What I Want to See in Mountain Biking in 2027",
-        "pubDate": "Mon, 28 Dec 2026 00:00:00 PST",
-        "link": "https://www.pinkbike.com/news/forget-32-wheels-heres-what-i-want-to-see-in-mountain-biking-in-2027.html?trk=rss",
-        "source": "Pinkbike",
-        "sourceUrl": ""
-      },
-      {
         "title": "Nukeproof Reactor v2 - Vital MTB",
         "pubDate": "Sun, 27 Dec 2026 15:28:00 GMT",
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OOW9RQlBzSWJVV0NsU3dxM2hFQkZadDVic2FrQnBqZUNQYUpSZW1ic1RWUXdGQzhWenRxS1dobVNZdVVFRUduUnF5MzJlUlF6NXZSRUR0RkhoalBiZHdhYlhLNDJZYk0wT0ZENXE0cV9yQUZiNzUta0V3?oc=5",
@@ -651,13 +657,6 @@
       }
     ],
     "cyclocross": [
-      {
-        "title": "2027 X2O Badkamers Trofee GP Sven Nys Start List – Baal, Belgium – Elite Men, U23 Men, Junior Men - Cyclocross Magazine",
-        "pubDate": "Thu, 31 Dec 2026 19:35:14 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMlpfMmN3czdrTjN4QmVId3ZJYkQ5RmJwaWpVWDNRUGFYLUFZUjdwYTlyRG9vQTg3ZW1WV2hfanBNVG1rb3JzQktpaGZ6VXU0ZXE2dU9PNG1mTjZNYmZ5ZWpkem1PX2VWVjllczlKa2lDLWpCM0pMT3lWaHRidkMwTGxVamhleHFqYWdVMVBpUXhrVG5OWHQzX3poNlktbDIta3RHd2E0NGRuVGY4QTZmOGFVSUhxV1ZF?oc=5",
-        "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
-      },
       {
         "title": "“My feet are cold” – Wout van Aert averages almost 44km/h training before surprise Mathieu van der Poel showdown",
         "pubDate": "Thu, 31 Dec 2026 18:17:00 +0100",
@@ -699,13 +698,6 @@
         "link": "https://cyclinguptodate.com/cyclocross/it-was-treacherous-wout-van-aert-survives-diegem-to-carry-winning-form-into-crucial-january-cyclocross-climax",
         "source": "CyclingUpToDate",
         "sourceUrl": ""
-      },
-      {
-        "title": "Telenet Superprestige Diegem 2026 Results – Diegem, Belgium – Junior Men, Elite Women, Elite Men - Cyclocross Magazine",
-        "pubDate": "Wed, 30 Dec 2026 22:07:25 GMT",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSTRoZmNfc2wxSEkwRFJoSkthNVkwQ1puU0dya1RWUUJjY25HLVEwb250dFN6QTN5YUI5T1FsMnk1S2lDcUhpVGt4UFkydzVYRHA5ejNacDYyUjRlZVh2UnlTellRMUx6eThvTEgwZDlJTG1tZVAtdU1QOFA4b0NZakpKRnJjY2lEcEJBN3N5TXd1dWpGVjBMMGNvS1dTTVRwOXdJM2hzUFZNR1ZwbHZSRXNEc0JEbFE?oc=5",
-        "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
       },
       {
         "title": "2027 UCI Cyclo-cross World Championships - UCI.ORG",
@@ -757,13 +749,6 @@
         "sourceUrl": ""
       },
       {
-        "title": "2026 UCI Cyclocross World Cup Besançon Results – Besançon, France – Elite Women - Cyclocross Magazine",
-        "pubDate": "Tue, 29 Dec 2026 16:45:38 GMT",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lUldnelFfdHl5cEJ1Mmhobm42anBIMXhQWVdmVVhQb2gxbjhDUTVFcnkwREJRR09VWG9OYjNlV2hub3hHOUM5dDdhMFZtUHBJd0pSNUdiNU1hdy15cF9GeHdyU2NqQ21NM19fempnRHZNUXhOeEdkeg?oc=5",
-        "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
-      },
-      {
         "title": "World Cup Besançon: Tibor Del Grosso pushes away from series leader Michael Vanthourenhout for first series victory and overall lead",
         "pubDate": "Tue, 29 Dec 2026 15:49:43 +0000",
         "link": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-besancon-2026/elite-men/results/",
@@ -785,25 +770,11 @@
         "sourceUrl": ""
       },
       {
-        "title": "- Cyclocross Magazine - Cyclocross and Gravel News, Races, Bikes, Media - Cyclocross Magazine",
-        "pubDate": "Tue, 29 Dec 2026 08:00:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMW5mYXJwUU1xd1h3OUhMalB2MzlwbUJvdFd4TFRrMldkTkJlcHAxalhMekZ5UDM1SzU2RTJ4bjZVSXZMdERtNkRUbERwZzdXbG83c2hMeGxfV25LT0FqcUNpWmZYYnE5UHJFb3NFQnlzQlJXbHBlWnFLM19EaG9XZ094VjIwRmJ1aHZVOTFQZk45dkZrNWJXbWFLYTBfUmdzX09ucW5mc0IzQnRkdUNJN0dBeF9PbEo4RXdIVQ?oc=5",
-        "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
-      },
-      {
         "title": "\"I hadn't had a period for seven years\" - Fem van Empel reveals the real reason behind her cyclocross withdrawal",
         "pubDate": "Tue, 29 Dec 2026 08:57:00 +0100",
         "link": "https://cyclinguptodate.com/cyclocross/i-hadnt-had-a-period-for-seven-years-fem-van-empel-reveals-the-real-reason-behind-her-cyclocross-withdrawal",
         "source": "CyclingUpToDate",
         "sourceUrl": ""
-      },
-      {
-        "title": "2026 UCI Cyclocross World Cup Besançon Start List – Besançon, France – Elite Women, Junior Women - Cyclocross Magazine",
-        "pubDate": "Mon, 28 Dec 2026 13:42:25 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQnF5OThjSXVjTXhnby03R2VzSm5qYlRPSDRKazJZeFdyWjl0eV9oMl93dWZBWEFfTWRDSnRyYlJWNk4zazhfQzRyaTRMQk5XMldGdG9Ocmg3RXpCWk9PalhSdjRrYndUSzhPQ1lBdFNmamZ6THZsWVBGUUtNbU5fcXJ0cmkxalVIV0x3WlhONXIweFB4QnkzeWhXSDNqcm9hQjN3dk5adEMxS2xUR3lzTVhNQmRCS2xC?oc=5",
-        "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
       },
       {
         "title": "\"I’ll find myself racing cyclocross again at some point. But for now...\" - Tadej Pogacar admits CX interest in Slovenia",
@@ -827,25 +798,18 @@
         "sourceUrl": ""
       },
       {
-        "title": "2026 UCI Cyclocross World Cup Namur Results – Namur, Belgium – Elite Men - Cyclocross Magazine",
-        "pubDate": "Sun, 27 Dec 2026 19:45:51 GMT",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZkJ3Zld5OG9VV2EySDVoUThrWlBwUzhMaVR4OUVmVWJVbFBlZXo2N0RUZWZRQzNQSUFaTjhUcFRSaEMxdUZzTXpNY0ZKRXdVOC1oV281NHZncDMyemNsYnB1WUNkdGlpX0F3Vkl5d3dKY05vLXg5RUpoVVhWSmptNXFFUzQ3aEpyS0x1aTF4OHFzQVpsNVVHQ0lR?oc=5",
-        "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
-      },
-      {
-        "title": "2026 UCI Cyclocross World Cup Namur Results – Namur, Belgium – Elite Women - Cyclocross Magazine",
-        "pubDate": "Sun, 27 Dec 2026 19:45:51 GMT",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdFI4MDB3UmN5aG1ESUJVWFhXUGdOeDVYWDJrM3RGVHhDdjF4R2pXM2MtRHJZTFlTQmpPRTBkZFVUVVZROWdKYzZJN0I3ckd1Wktwc3g4MlM5UlRCNmd5MzU5RmZUNDJrMWM1UWVteDJmSWFRanJ0YnB6c0VfWGRETjFiUS1LaEJfQjNFTkNFZGtETndoYlQ0cWRrOHQ?oc=5",
-        "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
-      },
-      {
         "title": "\"The toughest weekend I've ever had\" - Tibor Del Grosso admits weak legs struck in Namur as he finishes second",
         "pubDate": "Sun, 27 Dec 2026 18:12:00 +0100",
         "link": "https://cyclinguptodate.com/cyclocross/the-toughest-weekend-ive-ever-had-tibor-del-grosso-admits-weak-legs-struck-in-namur-as-he-finishes-second",
         "source": "CyclingUpToDate",
         "sourceUrl": ""
+      },
+      {
+        "title": "Félicie Guillaume - Cyclocross24.com",
+        "pubDate": "Sun, 27 Dec 2026 17:06:28 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jRnV5NWpZdTBqOTJxRzhhcDJaYXhwNUQyVjZqay03TnFDX0hMTEh4VDlSbm1SVFNhUVAzaEJzRklnOTM0Y1FtMm9KNWROejB0SXVlUTBuM3RnTFYxUlE?oc=5",
+        "source": "Cyclocross24",
+        "sourceUrl": "https://cyclocross24.com"
       },
       {
         "title": "‘It's even more fun if you can compete to win’ - Wout van Aert on ending nearly two-year cyclo-cross win drought at Namur World Cup",
@@ -904,13 +868,6 @@
         "sourceUrl": "https://cyclocross24.com"
       },
       {
-        "title": "2026 UCI Cyclocross World Cup Gavere Results – Gavere, Belgium – Elite Women - Cyclocross Magazine",
-        "pubDate": "Sat, 26 Dec 2026 19:47:41 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdnpwS3R0bS1Kb3dneVVPbWZjRkNBOWR3QkxVY1BoT0JrVS1DTm13Tk9aZDBlUEhER2N3bmVrUXhnNjk0eVBzMWtCcTVRVjdyMlM2TU1MUjlrYk55SThoZjNCTVg2bjNIX0I0NEZHNTNtU0U0QW9ZZHBBLTBxSk9BdkhSdGk4NVNGaEY4?oc=5",
-        "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
-      },
-      {
         "title": "Results Cyclocross Namur 2026 - Women Junior - Cyclocross24.com",
         "pubDate": "Sat, 26 Dec 2026 17:33:52 GMT",
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WdGVmX2hGUi12UVpMMk5xSk5nSHZEejhyRmhERTZCRHJiRFlVSHNuMnk4cDkzb1R6OFRyS2k0LTFkeVpTOE1FTS1fN20?oc=5",
@@ -925,10 +882,24 @@
         "sourceUrl": ""
       },
       {
+        "title": "2026 UCI Cyclocross World Cup Gavere Results – Gavere, Belgium – Elite Men",
+        "pubDate": "Sat, 26 Dec 2026 16:13:00 +0000",
+        "link": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-gavere-results-elite-men?utm_source=rss&utm_medium=rss&utm_campaign=2026-uci-cyclocross-world-cup-gavere-results-elite-men",
+        "source": "Cyclocross Magazine",
+        "sourceUrl": ""
+      },
+      {
         "title": "World Cup Gavere: Mathieu van der Poel drops Thibau Nys in thrilling final lap battle to keep winning streak alive",
         "pubDate": "Sat, 26 Dec 2026 15:31:23 +0000",
         "link": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-gavere-2026/elite-men/results/",
         "source": "Cyclingnews",
+        "sourceUrl": ""
+      },
+      {
+        "title": "2026 UCI Cyclocross World Cup Gavere Results – Gavere, Belgium – Elite Women",
+        "pubDate": "Sat, 26 Dec 2026 15:16:48 +0000",
+        "link": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-gavere-results-elite-women?utm_source=rss&utm_medium=rss&utm_campaign=2026-uci-cyclocross-world-cup-gavere-results-elite-women",
+        "source": "Cyclocross Magazine",
         "sourceUrl": ""
       },
       {
@@ -939,25 +910,32 @@
         "sourceUrl": ""
       },
       {
-        "title": "2026-2027 UCI Cyclo-cross World Cup #6, Gavere - UCI.ORG",
+        "title": "2026-2027 UCI Cyclo-cross World Cup #6, Gavere - UCI.org",
         "pubDate": "Sat, 26 Dec 2026 08:00:00 GMT",
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZc1pnZlc1c2NKOEx1VXN0V2JuWDRoQk9jRlpCZmdQSk1MNWNsVDg2djhUMXQxbEpHNldabWZwZEtsaE5oUUd3eFExMXk2MXB5aGFoeDMxeUdEZ0NzaXI2aGloOS0?oc=5",
         "source": "UCI",
         "sourceUrl": "https://www.uci.org"
       },
       {
-        "title": "2026 UCI Cyclocross World Cup Gavere Start List – Gavere, Belgium – Elite Men - Cyclocross Magazine",
-        "pubDate": "Fri, 25 Dec 2026 23:39:22 GMT",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc2RtRU4yX3pxbUFmVDk1MnYxYkFGYXRPS1hlTVFmTEFaZk1MNWRQMHpwMDhRRmpENno2enprQnQ5MXlDUUpwaFpyd3Q4SExXeGdmOU94Y1B3RG1nYkcyMHhrNXJIeWdvS1JibzZ5YVkyQTNqUTBtaFZsa29qdXdaMXo2YWQ1Y0d2ZDdkV1pNTkg4MzFaU09oS21GVnhUQldi?oc=5",
+        "title": "2026 UCI Cyclocross World Cup Gavere Start List – Gavere, Belgium – Elite Men",
+        "pubDate": "Fri, 25 Dec 2026 20:00:31 +0000",
+        "link": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-gavere-start-list-gavere-belgium-elite-men?utm_source=rss&utm_medium=rss&utm_campaign=2026-uci-cyclocross-world-cup-gavere-start-list-gavere-belgium-elite-men",
         "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
+        "sourceUrl": ""
       },
       {
-        "title": "Telenet Superprestige 2026 Heusden-Zolder Cyclocross Results – Heusden-Zolder, Belgium – Elite Women, Elite Men, Junior Women, Junior Men - Cyclocross Magazine",
-        "pubDate": "Fri, 25 Dec 2026 16:19:47 GMT",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVDRCd290cG9TU0Y4ZWFlZ3BleTdhemdSYkpHbVVYLTBfR0pKVXNNOTJYYmFCcm9aT0lKLXFyQU1ianVfVmVmX19kb19VN3ZDN0VfMUdfYUVDUFJ6YmFXOU9sM2J0bGNxVmJQdHFrZWdWM205WUU5Z2l6WWNqRFJnR3MyT3E2ZTRjMUlEaURSUzI?oc=5",
+        "title": "2026 UCI Cyclocross World Cup Gavere Start List – Gavere, Belgium – Elite Women",
+        "pubDate": "Fri, 25 Dec 2026 20:00:18 +0000",
+        "link": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-gavere-start-list-gavere-belgium-elite-women?utm_source=rss&utm_medium=rss&utm_campaign=2026-uci-cyclocross-world-cup-gavere-start-list-gavere-belgium-elite-women",
         "source": "Cyclocross Magazine",
-        "sourceUrl": "https://www.cxmagazine.com"
+        "sourceUrl": ""
+      },
+      {
+        "title": "Telenet Superprestige 2026 Heusden-Zolder Cyclocross Results – Heusden-Zolder, Belgium – Elite Women, Elite Men, Junior Women, Junior Men",
+        "pubDate": "Fri, 25 Dec 2026 16:18:16 +0000",
+        "link": "https://www.cxmagazine.com/telenet-superprestige-2026-heusden-zolder-cyclocross-results?utm_source=rss&utm_medium=rss&utm_campaign=telenet-superprestige-2026-heusden-zolder-cyclocross-results",
+        "source": "Cyclocross Magazine",
+        "sourceUrl": ""
       },
       {
         "title": "Superprestige Heusden-Zolder: Aniek van Alphen secures solo victory and overall series lead as Puck Pieterse navigates unlucky flat tire on return to cyclo-cross on Christmas Day",
